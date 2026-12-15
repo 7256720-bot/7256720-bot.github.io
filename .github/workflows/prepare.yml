@@ -1,0 +1,27 @@
+name: Prepare V41
+on:
+  push:
+    branches: [v41-build]
+permissions:
+  contents: write
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and stage site
+        run: |
+          set -eu
+          cat slice?? > "$RUNNER_TEMP/site.zip"
+          echo "fdb9ebaecce278906a49d9629100ce687e10c6129a524b5b3c8b6b6e4c453b96  $RUNNER_TEMP/site.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/site.zip" -d "$RUNNER_TEMP/web"
+          touch "$RUNNER_TEMP/web/.nojekyll"
+          git fetch origin main
+          test "$(git rev-parse FETCH_HEAD)" = ceaa544596ceebde7148c383b847128e047344a1
+          git switch --detach FETCH_HEAD
+          git read-tree --empty
+          git --work-tree="$RUNNER_TEMP/web" add -f --all
+          test "$(git write-tree)" = 08d22175dbe4046bff4ead4ba9853cb387868052
+          git add README.md
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Publish Rong Shi portfolio V41"
+          git push origin HEAD:refs/heads/ready-v41
