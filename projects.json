@@ -1,0 +1,482 @@
+[
+  {
+    "slug": "symphony-of-the-cosmos",
+    "number": "01",
+    "title": "Symphony of the Cosmos",
+    "subtitle": "Explorations on Planetary Molecular Music",
+    "year": "2023",
+    "categories": [
+      "SCI-ART",
+      "PHYSICAL INSTALLATION",
+      "INTERACTION"
+    ],
+    "hero": "sym-hero",
+    "gallery": [
+      "sym-gallery-1",
+      "sym-gallery-2",
+      "sym-gallery-3",
+      "sym-gallery-4"
+    ],
+    "teaser": "An interactive installation translating atmospheric molecular data into a multisensory planetary experience.",
+    "question": "How might the molecular characteristics of distant planets become something people can experience through their bodies?",
+    "overview": "Symphony of the Cosmos uses data sonification, spatial projection, and a kinetic installation to explore the atmospheres of the solar system’s eight planets. Visitors choose a planet and interact with a constellation of objects that respond through vibration.",
+    "process": "Working with Dr. Jian Wen of Imperial College London, I used spectral information on chemical components to explore mappings between molecular vibration frequencies and a human-perceptible range. The installation combines programmed audiovisual responses with physical elements, sensors, and vibration motors.",
+    "role": "Concept, creative direction, data-mapping exploration, interactive installation. Developed in collaboration with Dr. Jian Wen (Imperial College London).",
+    "outcome": "Featured at RCA Show 2023 and the China National Astronomy Exhibition. Documented by China Daily and People’s Daily.",
+    "video": "https://vimeo.com/1254494422",
+    "credit": "Rong Shi; Dr. Jian Wen",
+    "pdf_pages": "1–3",
+    "track": "science",
+    "track_label": "Art × Scientific Phenomena",
+    "featured": true,
+    "display_category": "Interactive installation · Sci-art",
+    "filter": "Art & Science"
+  },
+  {
+    "slug": "symphony-of-the-cosmos-mercury",
+    "number": "02",
+    "title": "Symphony of the Cosmos — Mercury",
+    "subtitle": "Planetary molecular music at Polyphonic, Crypt Gallery",
+    "year": "2023",
+    "categories": [
+      "AUDIOVISUAL WORK",
+      "MOLECULAR MUSIC",
+      "EXHIBITION"
+    ],
+    "hero": "mercury/mercury-exhibition-cover",
+    "gallery": [],
+    "teaser": "An audiovisual composition bringing molecular music and projected imagery together, presented at Polyphonic at the Crypt Gallery, London.",
+    "question": "How can planetary molecular phenomena be encountered through the interplay of sound and projected imagery?",
+    "overview": "Symphony of the Cosmos — Mercury is an audiovisual work combining molecular music with projected imagery. Presented as part of Polyphonic at the Crypt Gallery, London, the work brought its sonic and visual elements together in a shared gallery setting.",
+    "process": "The molecular music was developed as a soundscape and paired with moving-image projections, with sound and image conceived as connected parts of one composition.",
+    "role": "Molecular music and audiovisual composition.",
+    "outcome": "Invited by Juice, Curator of Sound Design at the University of the Arts London, to present at Polyphonic, Crypt Gallery, London, in May 2023.",
+    "video": "https://vimeo.com/1255099572",
+    "credit": "Rong Shi",
+    "track": "science",
+    "track_label": "Art × Scientific Phenomena",
+    "featured": false,
+    "display_category": "Audiovisual work · Exhibition",
+    "filter": "Art & Science"
+  },
+  {
+    "slug": "breathing-light",
+    "number": "03",
+    "title": "Breathing Light",
+    "subtitle": "Embodied sensing through a responsive wearable",
+    "year": "2020",
+    "categories": [
+      "WEARABLE",
+      "PHYSICAL COMPUTING",
+      "INTERACTION"
+    ],
+    "hero": "breathing-hero",
+    "gallery": [
+      "breathing-gallery-1",
+      "breathing-gallery-2",
+      "breathing-gallery-3"
+    ],
+    "teaser": "A wearable light sculpture that makes the rhythm of breathing visible through sensing and illumination.",
+    "question": "Can a responsive wearable make us more aware of the body’s continuous relationship with the physical world?",
+    "overview": "Breathing Light is a wearable device that uses a breathing sensor to translate respiratory rhythms into gradually shifting light. The luminous structure makes an internal bodily process externally perceptible.",
+    "process": "The project developed from speculative sketches and material prototypes into a sensor-driven system using a breathing sensor, microcontroller, and LED light. Iterative tests examined the relationship between respiratory signals and the light response.",
+    "role": "Independent design project: research, concept, form development, making, sensing integration, and prototyping.",
+    "outcome": "Exhibited internationally, including Klimt02 in Spain; nominated for the 2020 Klimt02 Jplus Emerging Talent Award and the Beijing International Design Week technological application award.",
+    "video": "https://vimeo.com/1255159270",
+    "credit": "Rong Shi",
+    "pdf_pages": "13–15",
+    "track": "embodied",
+    "track_label": "Physical Interaction",
+    "featured": true,
+    "display_category": "Wearable · Interaction design",
+    "filter": "Interaction"
+  },
+  {
+    "slug": "coloray",
+    "number": "04",
+    "title": "Coloray",
+    "subtitle": "Interactive silverware for Le Meurice, Paris",
+    "year": "2020",
+    "categories": [
+      "INTERACTIVE TABLEWARE",
+      "PRODUCT DESIGN",
+      "INTERACTION"
+    ],
+    "hero": "coloray/silverware-cover-detail",
+    "gallery": [],
+    "teaser": "Interactive silverware that records dining gestures and turns them into a generative painting.",
+    "question": "How might the movements of dining become part of the visual experience of a meal?",
+    "overview": "Coloray is a dining experience concept for Le Meurice, Paris. It explores how customised silverware can capture diners’ movements and translate them into brush strokes, generating a painting at the end of the meal.",
+    "process": "Research into the venue, diners and tableware informed the visual direction. The concept explored Hall and infrared sensing, wireless gyroscope input and colour recognition before adopting AI object recognition to track utensil movement and generate visual traces.",
+    "role": "Concept development, interaction design, product design and prototyping.",
+    "outcome": "A proposed interactive dining experience documented through research, system exploration, prototyping and final scenario testing.",
+    "credit": "Rong Shi",
+    "track": "embodied",
+    "track_label": "Physical Interaction",
+    "featured": false,
+    "display_category": "Interactive tableware · Product design",
+    "filter": "Interaction"
+  },
+  {
+    "slug": "future-people",
+    "number": "05",
+    "title": "Future People",
+    "subtitle": "Thought Experiments on the Overview Effect",
+    "year": "2023",
+    "categories": [
+      "SPACE FUTURES",
+      "DESIGN FICTION",
+      "COLLABORATION"
+    ],
+    "hero": "future-hero",
+    "gallery": [
+      "future-gallery-1",
+      "future-gallery-2",
+      "future-gallery-3"
+    ],
+    "teaser": "Teaching and building a space capsule with RCA students to explore the overview effect.",
+    "question": "What forms of collective imagination emerge when an experience of space travel is prototyped through embodied, participatory making?",
+    "overview": "Future People engaged students and mentors in producing a low-fidelity capsule environment inspired by the Overview Effect. The collaborative project involved performances, installations, digital imagery, and speculative prototypes.",
+    "process": "Through lectures, workshops, and hands-on construction, participants investigated how speculative space experiences could provoke reflection on the environment and social relationships.",
+    "role": "Teaching assistant, Royal College of Art. I led a TouchDesigner workshop on synchronising stratospheric recordings and imagery, and supported capsule construction and the Trips 4.0 brief.",
+    "outcome": "Student teams staged short journeys inside the shared capsule.",
+    "video": "https://www.instagram.com/p/CxgLVShC-J-/",
+    "credit": "Immersive Studio, Information Experience Design, Royal College of Art.",
+    "pdf_pages": "4–5",
+    "track": "space",
+    "track_label": "Space & Speculation",
+    "featured": true,
+    "display_category": "Immersive installation · Space futures",
+    "filter": "Space"
+  },
+  {
+    "slug": "cycle",
+    "number": "06",
+    "title": "Cycle",
+    "subtitle": "The Alienation of Technology",
+    "year": "2022",
+    "categories": [
+      "IMMERSIVE INSTALLATION",
+      "INTERACTION",
+      "CRITICAL DESIGN"
+    ],
+    "hero": "cycle-hero",
+    "gallery": [
+      "cycle-gallery-1",
+      "cycle-gallery-2",
+      "cycle-gallery-3"
+    ],
+    "teaser": "A responsive light installation and immersive projection that question recurring patterns of technological fascination.",
+    "question": "How might the repetitive cycle of technological fascination be experienced as a bodily interaction?",
+    "overview": "A cyclic LED structure and immersive projection environment together form an installation in which the audience can briefly interrupt the moving pattern with touch, only for the cycle to resume.",
+    "process": "Developed with sensor-triggered lighting and generative visuals in TouchDesigner, the project combined interaction testing, projection mapping, and a three-dimensional installation.",
+    "role": "Co-created with Zhu Weihang. Individual contribution breakdown to confirm before submission.",
+    "outcome": "Published on the interactive virtual exhibition platform New Art City.",
+    "video": "https://youtu.be/NtX0NB3Bu40",
+    "credit": "Rong Shi; Zhu Weihang",
+    "pdf_pages": "8–10",
+    "track": "embodied",
+    "track_label": "Physical Interaction",
+    "featured": false,
+    "display_category": "Interactive installation · New media",
+    "filter": "Interaction"
+  },
+  {
+    "slug": "participatory-ocean-design",
+    "number": "07",
+    "title": "Participatory Ocean Design",
+    "subtitle": "Sandworms × Eels",
+    "year": "2022",
+    "categories": [
+      "COLLABORATIVE DESIGN",
+      "SPECULATIVE NARRATIVE",
+      "EXHIBITION"
+    ],
+    "hero": "ocean-hero",
+    "gallery": [
+      "ocean-gallery-1",
+      "ocean-gallery-2"
+    ],
+    "teaser": "A game, a cabinet of curiosities and a live sand performance tell the story of an alliance between sandworms and eels.",
+    "question": "Can a speculative ecology invite new ways of thinking about the relationship between people, non-human life, and environmental futures?",
+    "overview": "Participatory Ocean Design used fictional relationships between marine organisms, material artifacts, and an archaeological cabinet-of-curiosities format to invite participants to infer a shared history.",
+    "process": "The project developed through speculative narratives, fieldwork, material experiments, models, and a public installation. Artifacts and projection mapping formed a layered environmental story.",
+    "role": "Co-curator of the Participatory Ocean Design exhibition.",
+    "outcome": "Presented at Ocean Leisure in London and online for World Oceans Day in June 2022.",
+    "video": "https://vimeo.com/1255083382",
+    "credit": "Rong Shi, Amy Cutler, Devanshi Rungta, Liao Xirui, Li Tingyu and Finbar Marcel",
+    "pdf_pages": "11–12",
+    "track": "space",
+    "track_label": "Space & Speculation",
+    "featured": false,
+    "display_category": "Participatory design · Exhibition",
+    "filter": "Collaboration"
+  },
+  {
+    "slug": "g-minor-universe",
+    "number": "08",
+    "title": "G Minor Universe",
+    "subtitle": "An audiovisual installation in two movements",
+    "year": "2022",
+    "categories": [
+      "IMMERSIVE EXPERIENCE",
+      "GENERATIVE VISUALS",
+      "SPACE"
+    ],
+    "hero": "gminor-hero",
+    "gallery": [
+      "gminor-gallery-1",
+      "gminor-gallery-2"
+    ],
+    "teaser": "Music for guqin and cello sets a field of stars in motion across the walls and floor of a London studio.",
+    "question": "What if the universe could play a stringed instrument?",
+    "overview": "The Strings of Stars and The Chance bring music and moving images of the night sky into the same room.",
+    "process": "We used AIVA to develop the soundtracks, WZRD to generate moving imagery from the audio, and MadMapper to align four projections across two walls and the floor.",
+    "role": "Co-created with Weihang Zhu.",
+    "outcome": "Presented at the 2022 IRCAM Forum in Paris. Recipient of the HER Power Award at the Asia New Generation Design Exhibition.",
+    "video": "https://vimeo.com/1255080955",
+    "credit": "Rong Shi and Weihang Zhu",
+    "track": "science",
+    "track_label": "Art × Scientific Phenomena",
+    "featured": false,
+    "display_category": "Immersive audiovisual environment",
+    "filter": "Art & Science",
+    "films": [
+      {
+        "title": "The Strings of Stars",
+        "duration": "02:41",
+        "src": "https://player.vimeo.com/video/1255080953",
+        "url": "https://vimeo.com/1255080953"
+      },
+      {
+        "title": "The Chance",
+        "duration": "03:09",
+        "src": "https://player.vimeo.com/video/1255080954",
+        "url": "https://vimeo.com/1255080954"
+      },
+      {
+        "title": "Artist Statement",
+        "duration": "01:53",
+        "src": "https://player.vimeo.com/video/1255080955",
+        "url": "https://vimeo.com/1255080955"
+      }
+    ],
+    "research": "research/g-minor-universe.html"
+  },
+  {
+    "slug": "individual-album-customisation-studio",
+    "number": "09",
+    "title": "Individual Album Customisation Studio",
+    "subtitle": "Speculative personalisation in a world of data dictatorship",
+    "year": "Not stated in source",
+    "categories": [
+      "MEDIA DESIGN",
+      "INTERACTION",
+      "SPECULATIVE DESIGN"
+    ],
+    "hero": "album/hero",
+    "gallery": [
+      "album/exhibit-main",
+      "album/drmodel",
+      "album/visual-archive"
+    ],
+    "teaser": "An interactive studio transforming visitors’ facial input into a fictional personal album to question machine-defined individuality.",
+    "question": "Can a person retain an independent personality in a world where data classification defines identity?",
+    "overview": "Set in 2532, the project imagines a society ruled by Cloud and stages a seven-step studio experience guided by the fictional artist Dr. Invis.",
+    "process": "World-building, visual ideation, 3D virtual character design, interaction flow, documented face scanning and image/audio selection workflow.",
+    "role": "Described throughout the source in the first person, including building the concept, setting up Dr. Invis, modelling the character and designing the experience. Exact production credits not separately specified.",
+    "outcome": "Physical interactive installation documented in the Keynote; no external venue or award details provided.",
+    "video": "https://youtu.be/2H3pGaLZ3eQ",
+    "credit": "Rong Shi",
+    "track": "embodied",
+    "track_label": "Media and Interaction Design",
+    "featured": false,
+    "display_category": "Interactive installation · Speculative design",
+    "filter": "Interaction"
+  },
+  {
+    "slug": "photon-journey",
+    "title": "Photon Journey: The Cold and Hot Universe",
+    "number": "10",
+    "year": "Work in Progress",
+    "categories": [
+      "Space"
+    ],
+    "teaser": "You play a photon travelling from a planet to the cosmic web. Turn two rings to find the hot gas between galaxies.",
+    "overview": "You play a photon travelling from a planet to the cosmic web. Turn two rings to find the hot gas between galaxies. Rong Shi and Qiyun Chen, in collaboration with Professor Junjie Mao. Touch the Universe artist residency, Department of Astronomy, Tsinghua University.",
+    "video": "",
+    "gallery": [
+      "assets/photon/galaxy.webp",
+      "assets/photon/planet.webp",
+      "assets/photon/star.webp",
+      "assets/photon/web.webp",
+      "assets/photon/instrument.webp",
+      "assets/photon/rings.webp"
+    ],
+    "hero": "assets/photon/galaxy.webp"
+  },
+  {
+    "slug": "lunar-resource-station",
+    "title": "Lunar South Pole Resource Station",
+    "number": "11",
+    "year": "2026",
+    "categories": [
+      "Space"
+    ],
+    "teaser": "Two large-scale interactive installations invite visitors to explore sunlight, water ice and the resources a future lunar base might use.",
+    "overview": "Two large-scale interactive installations invite visitors to explore sunlight, water ice and the resources a future lunar base might use.",
+    "video": "",
+    "gallery": []
+  },
+  {
+    "slug": "interference",
+    "title": "Interference: The Sun as a Compass",
+    "number": "12",
+    "year": "Work in Progress",
+    "categories": [
+      "Art & Science"
+    ],
+    "teaser": "A suspended mirror brings two images onto one screen. As Earth’s pattern spreads, it begins to obscure the planet we set out to see.",
+    "overview": "A suspended mirror brings two images onto one screen. As Earth’s pattern spreads, it begins to obscure the planet we set out to see. Rong Shi and Ding Ding, with scientific guidance from Mingxuan Zhao. Touch the Universe artist residency, Department of Astronomy, Tsinghua University.",
+    "video": "",
+    "gallery": [
+      "assets/interference/hero.webp",
+      "assets/interference/detail.webp",
+      "assets/interference/telescope.webp",
+      "assets/interference/seminar.webp"
+    ],
+    "hero": "assets/interference/detail.webp"
+  },
+  {
+    "slug": "enceladus",
+    "title": "Enceladus: The Uncertainty of Observation",
+    "number": "13",
+    "year": "Work in Progress",
+    "categories": [
+      "Art & Science"
+    ],
+    "teaser": "Was the trace already there, or did we bring it with us? Seven veils of mist explore the search for life on Saturn’s moon Enceladus.",
+    "overview": "Was the trace already there, or did we bring it with us? Seven veils of mist explore the search for life on Saturn’s moon Enceladus. Rong Shi and Ding Ding, in collaboration with Associate Professor Xuesong Wang. Touch the Universe artist residency, Department of Astronomy, Tsinghua University.",
+    "video": "",
+    "gallery": [
+      "assets/enceladus/entrance.webp",
+      "assets/enceladus/drop.webp",
+      "assets/enceladus/end.webp",
+      "assets/enceladus/overhead.webp",
+      "assets/enceladus/projection.webp",
+      "assets/enceladus/detail.webp"
+    ],
+    "hero": "assets/enceladus/entrance.webp"
+  },
+  {
+    "slug": "romeo-and-juliet",
+    "title": "Romeo and Juliet under the Stars",
+    "number": "14",
+    "year": "2023",
+    "categories": [
+      "Collaboration"
+    ],
+    "teaser": "Stage artwork for the Coronation Concert at Windsor Castle, broadcast live on BBC One.",
+    "overview": "The Palace and the BBC selected my image of a figure in a blue and gold nebula for the Coronation Concert on 7 May 2023. The artwork appeared on the circular LED screen and on Windsor Castle during The Royal Collaboration.",
+    "video": "https://vimeo.com/1255170322",
+    "gallery": [
+      "romeo-and-juliet/curtain-call",
+      "romeo-and-juliet/cast",
+      "romeo-and-juliet/audience"
+    ],
+    "hero": "romeo-and-juliet/stage",
+    "credit": "Artwork by Rong Shi. Broadcast by BBC One. Audience photograph courtesy of Dr Barbara Brownie.",
+    "role": "Commissioned artwork through the Royal College of Art.",
+    "display_category": "Commissioned artwork · Windsor Castle"
+  },
+  {
+    "slug": "no-one-ever-called-us-we",
+    "title": "No One Ever Called Us “We”",
+    "number": "15",
+    "year": "2023",
+    "categories": [
+      "Collaboration"
+    ],
+    "teaser": "What began as a French fry lamenting heartbreak became an AI-generated expression of love and loss.",
+    "overview": "What began as a French fry lamenting heartbreak became an AI-generated expression of love and loss.",
+    "video": "https://vimeo.com/1254501368",
+    "gallery": [
+      "assets/no-one-ever-called-us-we/waiting.webp",
+      "assets/no-one-ever-called-us-we/we.webp",
+      "assets/no-one-ever-called-us-we/murmur.webp"
+    ]
+  },
+  {
+    "slug": "g-minor-bach",
+    "title": "G Minor Bach",
+    "number": "16",
+    "year": "2021",
+    "categories": [
+      "Art & Science"
+    ],
+    "teaser": "Presented at the 33rd White Noise at the Royal College of Art, London, in November 2021.",
+    "overview": "Presented at the 33rd White Noise at the Royal College of Art, London, in November 2021.",
+    "video": "",
+    "gallery": []
+  },
+  {
+    "slug": "under-the-moon",
+    "title": "Under the Moon",
+    "number": "17",
+    "year": "Forthcoming 2027",
+    "categories": [
+      "Space"
+    ],
+    "teaser": "What if leaving Earth meant returning to the cave? A kinetic sculpture and eight films imagine a civilisation inside lunar lava tubes.",
+    "overview": "What if leaving Earth meant returning to the cave? A kinetic sculpture and eight films imagine a civilisation inside lunar lava tubes. Rong Shi with Xinyu Ding, China Academy of Art. Touch the Universe artist residency, Department of Astronomy, Tsinghua University.",
+    "video": "",
+    "gallery": [
+      "assets/under-the-moon/gallery-front.webp",
+      "assets/under-the-moon/gallery-oblique.webp",
+      "assets/under-the-moon/gallery-detail.webp",
+      "assets/under-the-moon/panorama.webp",
+      "assets/under-the-moon/green.webp",
+      "assets/under-the-moon/headpiece.webp",
+      "assets/under-the-moon/fringe.webp",
+      "assets/under-the-moon/gown.webp",
+      "assets/under-the-moon/closed.webp"
+    ],
+    "hero": "assets/under-the-moon/gallery-front.webp"
+  },
+  {
+    "slug": "music-demise",
+    "title": "The Grave of Symphony",
+    "number": "18",
+    "year": "Web design",
+    "categories": [
+      "Interaction"
+    ],
+    "teaser": "Five sounds of the body bring five recordings together. When the last one fades, will you give the piece a gravestone or let it burn?",
+    "overview": "Five sounds of the body bring five recordings together. When the last one fades, will you give the piece a gravestone or let it burn?",
+    "video": "",
+    "gallery": [
+      "interactive/grave-of-symphony/assets/grave-cover.jpg",
+      "assets/new/music-2.webp",
+      "assets/new/music-3.webp",
+      "assets/new/music-4.webp",
+      "assets/new/music-5.webp"
+    ]
+  },
+  {
+    "slug": "crystalline-time",
+    "status": "Work in progress",
+    "url": "projects/crystalline-time-aurora.html",
+    "title": "Crystalline Time",
+    "year": "2026",
+    "number": "19",
+    "categories": [
+      "Art & Science"
+    ],
+    "teaser": "What if time did not flow linearly? Explore a field of 64 clocks that keep the same time but turn at different rhythms.",
+    "overview": "What if time did not flow linearly? Explore a field of 64 clocks that keep the same time but turn at different rhythms.",
+    "video": "",
+    "gallery": [
+      "assets/crystalline-time/aurora.jpg"
+    ]
+  }
+]

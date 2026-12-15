@@ -1,0 +1,169 @@
+/* Coloray V04 — compact white editorial layout; original PDF spreads remain intact. */
+:root { --site-bg:#fff; --site-fg:#202020; --site-muted:#747474; --site-line:#e7e7e7; color-scheme:light; }
+html:has(body.coloray-light) { background:#fff !important; color-scheme:light !important; }
+body.site-ui.coloray-light { background:#fff !important; color:#202020 !important; font-family:Arial,Helvetica,sans-serif !important; }
+body.site-ui.coloray-light > header.site-header { background:rgba(255,255,255,.97) !important; color:#202020 !important; border-bottom:1px solid #e8e8e8 !important; box-shadow:none !important; }
+body.site-ui.coloray-light .site-logo { color:#171717 !important; }
+body.site-ui.coloray-light .site-primary-nav a { color:#777 !important; }
+body.site-ui.coloray-light .site-primary-nav a:hover,
+body.site-ui.coloray-light .site-primary-nav a:focus-visible,
+body.site-ui.coloray-light .site-primary-nav a.is-active,
+body.site-ui.coloray-light .site-primary-nav a[aria-current="page"] { color:#111 !important; border-bottom-color:#111 !important; }
+body.site-ui.coloray-light > main.case-page,
+body.site-ui.coloray-light .case-page,
+body.site-ui.coloray-light .coloray-case { background:#fff !important; color:#202020 !important; }
+body.site-ui.coloray-light .coloray-case { max-width:1500px; padding-bottom:22px; }
+body.site-ui.coloray-light .site-return,
+body.site-ui.coloray-light .back { color:#666 !important; border-bottom-color:#d2d2d2 !important; }
+body.site-ui.coloray-light .site-return:hover,
+body.site-ui.coloray-light .back:hover { color:#111 !important; border-bottom-color:#111 !important; }
+body.site-ui.coloray-light .coloray-hero { margin:0 0 66px; }
+body.site-ui.coloray-light .coloray-hero-top { display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr); gap:clamp(28px,3.8vw,54px); align-items:center; padding:0 0 22px; }
+body.site-ui.coloray-light .coloray-eyebrow { color:#91836e; font-size:10px; letter-spacing:.12em; text-transform:uppercase; }
+body.site-ui.coloray-light .coloray-hero-copy h1 { color:#171717 !important; font-weight:400; font-size:clamp(58px,6.2vw,88px); line-height:.98; letter-spacing:-.075em; margin:13px 0 16px; }
+body.site-ui.coloray-light .coloray-lead { max-width:680px; color:#292929 !important; font-size:clamp(21px,2vw,28px); line-height:1.25; letter-spacing:-.03em; margin:0 0 13px; }
+body.site-ui.coloray-light .coloray-intro { max-width:660px; color:#555 !important; font-size:15px; line-height:1.58; margin:0 0 22px; }
+body.site-ui.coloray-light .coloray-meta { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px 22px; border-top:1px solid #e5e5e5; padding:15px 0 0; margin:0; }
+body.site-ui.coloray-light .coloray-meta div { min-width:0; }
+body.site-ui.coloray-light .coloray-meta dt { color:#8a8a8a; font-size:9px; letter-spacing:.12em; margin:0 0 5px; }
+body.site-ui.coloray-light .coloray-meta dd { color:#303030; font-size:12px; line-height:1.45; margin:0; }
+body.site-ui.coloray-light .coloray-cover { margin:0; min-width:0; }
+body.site-ui.coloray-light .coloray-cover img { display:block; width:100%; height:auto; max-height:410px; object-fit:contain; background:transparent !important; }
+body.site-ui.coloray-light .coloray-cover figcaption,
+body.site-ui.coloray-light .coloray-video figcaption,
+body.site-ui.coloray-light .coloray-spread figcaption { color:#898989 !important; font-size:10px; line-height:1.45; letter-spacing:.015em; padding:7px 0 0; }
+body.site-ui.coloray-light .coloray-process { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; border-top:1px solid #e5e5e5; border-bottom:1px solid #e5e5e5; padding:13px 0 14px; }
+body.site-ui.coloray-light .coloray-process > div { display:grid; grid-template-columns:25px auto; column-gap:8px; align-items:baseline; }
+body.site-ui.coloray-light .coloray-process span { color:#ad9875; font-size:10px; letter-spacing:.05em; }
+body.site-ui.coloray-light .coloray-process strong { color:#222; font-size:13px; font-weight:500; }
+body.site-ui.coloray-light .coloray-process small { grid-column:2; color:#777; font-size:11px; line-height:1.4; margin-top:3px; }
+body.site-ui.coloray-light .coloray-video { width:100%; max-width:1080px; margin:24px auto 0; padding:0; border:0 !important; background:transparent !important; box-shadow:none !important; }
+body.site-ui.coloray-light .coloray-video video { display:block; width:100%; height:auto; max-height:none; aspect-ratio:16 / 9; margin:0; padding:0; border:0 !important; outline:0 !important; border-radius:0 !important; box-shadow:none !important; background:transparent !important; object-fit:contain; }
+body.site-ui.coloray-light .coloray-chapter { margin:0 0 66px; }
+body.site-ui.coloray-light .coloray-chapter-head { display:grid; grid-template-columns:minmax(240px,.72fr) minmax(0,1.28fr); gap:34px; border-top:1px solid #e5e5e5; padding:17px 0 15px; margin:0 0 16px; align-items:start; }
+body.site-ui.coloray-light .coloray-chapter-head h2 { color:#1d1d1d !important; font-size:clamp(27px,3vw,39px); font-weight:400; letter-spacing:-.05em; line-height:1.08; margin:0; }
+body.site-ui.coloray-light .coloray-chapter-head p { max-width:760px; color:#555 !important; font-size:14px; line-height:1.58; margin:2px 0 0; }
+body.site-ui.coloray-light .coloray-spread-stack { display:grid; grid-template-columns:1fr; gap:20px; }
+body.site-ui.coloray-light .coloray-spread { min-width:0; margin:0; padding:0; background:transparent !important; border:0 !important; box-shadow:none !important; }
+body.site-ui.coloray-light .coloray-spread img { display:block; width:100%; height:auto; max-height:none; aspect-ratio:auto; object-fit:contain; background:#fff !important; border:0 !important; box-shadow:none !important; }
+/* Keep image hover neutral; only the small expand hint appears on hover. */
+body.site-ui.coloray-light .zoom-trigger { display:block; position:relative; width:100%; margin:0; padding:0; background:transparent !important; border:0 !important; box-shadow:none !important; cursor:zoom-in; }
+body.site-ui.coloray-light .zoom-trigger img,
+body.site-ui.coloray-light .zoom-trigger:hover img,
+body.site-ui.coloray-light .zoom-trigger:focus-visible img { filter:none !important; opacity:1 !important; transform:none !important; }
+body.site-ui.coloray-light .zoom-trigger .zoom-cue { background:rgba(255,255,255,.96) !important; border:1px solid #ddd !important; color:#333 !important; box-shadow:none !important; }
+body.site-ui.coloray-light .zoom-trigger:focus-visible { outline:2px solid #9a896d !important; outline-offset:3px; }
+body.site-ui.coloray-light .project-lightbox { background:#fff !important; color:#222 !important; }
+body.site-ui.coloray-light .project-lightbox::backdrop { background:rgba(255,255,255,.97) !important; }
+body.site-ui.coloray-light .lb-label,
+body.site-ui.coloray-light .lb-caption,
+body.site-ui.coloray-light .lb-index { color:#444 !important; }
+body.site-ui.coloray-light .lb-instructions { color:#777 !important; }
+body.site-ui.coloray-light .lb-close,
+body.site-ui.coloray-light .lb-nav { background:#fff !important; color:#222 !important; border:1px solid #ccc !important; }
+body.site-ui.coloray-light .lb-close:hover,
+body.site-ui.coloray-light .lb-nav:hover { background:#f5f5f5 !important; border-color:#888 !important; }
+body.site-ui.coloray-light .lb-thumb { opacity:.72; }
+body.site-ui.coloray-light .lb-thumb[aria-current="true"] { border-color:#333 !important; opacity:1; }
+body.site-ui.coloray-light .case-progress { background:#333 !important; }
+body.site-ui.coloray-light .site-detail-next-wrap { background:#fff !important; }
+body.site-ui.coloray-light a.site-detail-next { color:#222 !important; border-top-color:#e5e5e5 !important; border-bottom-color:#e5e5e5 !important; }
+body.site-ui.coloray-light a.site-detail-next > span { color:#888 !important; }
+body.site-ui.coloray-light a.site-detail-next strong { color:#222 !important; }
+body.site-ui.coloray-light a.site-detail-next:hover strong { color:#777 !important; }
+body.site-ui.coloray-light > footer.site-footer { background:#fff !important; color:#777 !important; border-top:1px solid #e5e5e5 !important; }
+body.site-ui.coloray-light .site-footer-name,
+body.site-ui.coloray-light .site-footer-nav a,
+body.site-ui.coloray-light .site-footer-bottom a { color:#444 !important; }
+body.site-ui.coloray-light .site-footer-brand span { color:#999 !important; }
+body.site-ui.coloray-light .site-footer-nav a:hover,
+body.site-ui.coloray-light .site-footer-bottom a:hover { color:#111 !important; }
+@media(max-width:900px) {
+  body.site-ui.coloray-light .coloray-hero-top { grid-template-columns:1fr 1fr; gap:24px; }
+  body.site-ui.coloray-light .coloray-cover img { max-height:330px; }
+  body.site-ui.coloray-light .coloray-chapter-head { grid-template-columns:1fr; gap:9px; }
+}
+@media(max-width:700px) {
+  body.site-ui.coloray-light .coloray-case { padding-left:20px !important; padding-right:20px !important; }
+  body.site-ui.coloray-light .coloray-hero { margin-bottom:48px; }
+  body.site-ui.coloray-light .coloray-hero-top { grid-template-columns:1fr; gap:18px; }
+  body.site-ui.coloray-light .coloray-hero-copy h1 { font-size:58px; margin:10px 0 13px; }
+  body.site-ui.coloray-light .coloray-lead { font-size:22px; }
+  body.site-ui.coloray-light .coloray-intro { font-size:14px; margin-bottom:18px; }
+  body.site-ui.coloray-light .coloray-meta { grid-template-columns:1fr 1fr; gap:12px 14px; }
+  body.site-ui.coloray-light .coloray-meta dd { font-size:11px; }
+  body.site-ui.coloray-light .coloray-cover img { max-height:260px; }
+  body.site-ui.coloray-light .coloray-process { gap:10px; padding:11px 0; }
+  body.site-ui.coloray-light .coloray-process > div { grid-template-columns:20px 1fr; column-gap:5px; }
+  body.site-ui.coloray-light .coloray-process strong { font-size:12px; }
+  body.site-ui.coloray-light .coloray-process small { font-size:10px; }
+  body.site-ui.coloray-light .coloray-video { margin-top:18px; }
+  body.site-ui.coloray-light .coloray-chapter { margin-bottom:48px; }
+  body.site-ui.coloray-light .coloray-chapter-head { padding:13px 0 12px; margin-bottom:12px; }
+  body.site-ui.coloray-light .coloray-chapter-head h2 { font-size:29px; }
+  body.site-ui.coloray-light .coloray-chapter-head p { font-size:13px; }
+  body.site-ui.coloray-light .coloray-spread-stack { gap:14px; }
+  body.site-ui.coloray-light .coloray-spread figcaption { font-size:9px; }
+}
+
+
+/* V06: hero cover image is reserved for a new user-selected image; the former cover is moved to the final spread. */
+body.site-ui.coloray-light .coloray-hero-top.coloray-hero-no-cover { grid-template-columns:minmax(0,1fr) !important; }
+body.site-ui.coloray-light .coloray-hero-top.coloray-hero-no-cover .coloray-hero-copy { max-width:1080px; }
+
+
+/* V07: hero video mirrors the home-page right-side placement; letterbox bars are cropped in the media file. */
+body.site-ui.coloray-light .coloray-hero-top.coloray-hero-with-video {
+  grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr) !important;
+  gap:clamp(18px,2.4vw,32px);
+  align-items:center;
+}
+body.site-ui.coloray-light .coloray-hero-media {
+  display:block;
+  width:100%;
+  min-width:0;
+  aspect-ratio:16 / 9;
+  margin:0;
+  padding:0;
+  overflow:hidden;
+  border:0 !important;
+  outline:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+}
+body.site-ui.coloray-light .coloray-hero-video {
+  display:block;
+  width:100%;
+  height:100%;
+  aspect-ratio:16 / 9;
+  margin:0;
+  padding:0;
+  border:0 !important;
+  outline:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  object-fit:cover;
+  object-position:center;
+}
+@media(max-width:900px) {
+  body.site-ui.coloray-light .coloray-hero-top.coloray-hero-with-video {
+    grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr) !important;
+    gap:18px;
+  }
+}
+@media(max-width:700px) {
+  body.site-ui.coloray-light .coloray-hero-top.coloray-hero-with-video {
+    grid-template-columns:1fr !important;
+    gap:18px;
+  }
+  body.site-ui.coloray-light .coloray-hero-media {
+    width:100%;
+    max-width:none;
+  }
+}
+
+
+/* V08: enlarge hero video further. */
+body.site-ui.coloray-light .coloray-hero-copy { max-width: none; }

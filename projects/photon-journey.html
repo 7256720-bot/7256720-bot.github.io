@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000"><title>Photon Journey · The Cold and Hot Universe — Rong Shi</title>
+<meta name="description" content="A playable journey from a planet to the cosmic web, made by Rong Shi and Qiyun Chen in collaboration with Professor Junjie Mao.">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../residency.css"><link rel="stylesheet" href="../site-unified.css"><link rel="stylesheet" href="../studies.css">
+</head><body id="top" class="site-ui site-breathing project40 photon-journey"><header class="site-header" id="site-top">
+  <div class="site-header-inner">
+    <a class="site-logo" href="../index.html">Rong Shi</a>
+    <nav class="site-primary-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a class="is-active" aria-current="page" href="../projects.html">Projects</a><a href="../research.html">Research</a><a href="../cv.html">CV</a></nav>
+  </div>
+</header><div class="site-return-wrap"><a class="site-return" href="../projects.html">← All projects</a></div>
+<main><section class="hero" id="project"><div class="hero-wrap">
+<div class="topline"><span>Immersive game &amp; installation · Work in Progress</span><span>Rong Shi &amp; Qiyun Chen</span></div>
+<div class="hero-body"><div class="hero-photo fullgame"><a href="#play" class="pj-start" aria-label="Play Photon Journey"><img src="../assets/photon/galaxy.webp" alt="Act III in the game, a photon crossing a spiral galaxy above the two dials." fetchpriority="high" width="1600" height="1000"></a></div>
+<div class="hero-text"><h1>Photon Journey</h1><p class="subtitle">The Cold and Hot Universe</p>
+<p class="summary">Fly from a planet to the cosmic web as a single photon. Two rings change the scale of the journey and the temperature of the matter you can see.</p><div class="meta">Touch the Universe · Artist Residency<br>Department of Astronomy, Tsinghua University<br>In collaboration with Professor Junjie Mao</div>
+<div class="statement"><span>The idea</span><p>A galaxy glows with starlight. What fills the dark space between galaxies, and how could a player find it?</p></div></div></div></div></section><section id="game" aria-label="Play Photon Journey"><div class="gamebar"><h2>Play Photon Journey</h2><a href="photon-play.html" target="_blank" rel="noopener">Open full game</a></div>
+<iframe id="play" title="Play Photon Journey in English or Chinese" src="photon-play.html" allow="fullscreen; autoplay" allowfullscreen></iframe>
+<div class="instructions"><p>Turn the blue inner ring to travel. At the cosmic web, use the amber outer ring to find hot gas. Tap the photon for a guided flight, or use the arrow keys.</p><a href="#narrative">Game narrative</a></div></section><div class="paper40"><div class="sheet-inner"><section class="chapter" id="design-implementation"><div class="chapter-head">
+<div><span class="eyebrow">Scientific collaboration</span><h2>What does starlight leave out?</h2></div>
+<p>During the <em>Touch the Universe</em> residency at Tsinghua University, we worked with Professor Junjie Mao on the idea of a cosmic ecosystem. He suggested a comparison. If galaxies are cities, what plays the part of the air between them?</p></div>
+<div class="pj-pair pj-science">
+<figure><img width="688" height="492" loading="lazy" decoding="async" src="../assets/photon/density.webp" alt="A simulated network of gas with successive magnifications from a node to a galaxy.">
+<figcaption><strong>Density changes with scale</strong><span>Follow the inset from a junction in the web to an individual galaxy. A cluster can contain hundreds or thousands of galaxies. As the field of view expands, the vast distances between them begin to matter as much as the objects themselves. We translated this change in average density into a journey through scale.</span></figcaption></figure>
+<figure><img width="1022" height="492" loading="lazy" decoding="async" src="../assets/photon/temperature.webp" alt="Two simulated volumes contrast bright concentrations of matter with a denser pattern of connecting strands.">
+<figcaption><strong>Temperature changes what we see</strong><span>Compare the bright knots on the left with the fine strands on the right. Cool material, stars and hot plasma can occupy the same cluster. Some of that diffuse plasma emits X-rays. Professor Mao’s work on hot plasma with DIXE and HUBS informed the second control. It lets players bring that gas into view.</span></figcaption></figure>
+</div>
+<p class="pj-process">Simulation references from the original project proposal. Our visual research included <a href="https://www.tng-project.org/media/" target="_blank" rel="noopener noreferrer">IllustrisTNG</a> and <a href="https://eagle.strw.leidenuniv.nl/wordpress/index.php/eagle-visualisation/" target="_blank" rel="noopener noreferrer">EAGLE</a>. The game uses an artistic interpretation of these structures.</p>
+</section><section class="chapter" id="narrative"><div class="chapter-head" id="system">
+<div><span class="eyebrow">Game narrative</span><h2>From a planet to the cosmic web</h2></div>
+<p>A single point of light stays near the centre as the universe moves past it. For the first four acts you travel outwards. In the fifth, the journey pauses. To see any further, you have to change how you look.</p></div>
+<div class="pj-pair pj-scenes"><figure><img width="1600" height="1000" loading="lazy" decoding="async" src="../assets/photon/planet.webp" alt="A blue planet seen from orbit with a bright rim of atmospheric light.">
+<figcaption><div class="act-line"><span>Act 01</span><span>1 AU · 300 K</span></div><strong>Planet</strong><span>Begin above the night side of a planet. A gold point lifts from the blue horizon. Follow it as you turn the inner ring. The first mark spans the distance from Earth to the Sun, about eight minutes of travel for light.</span></figcaption></figure>
+<figure><img width="1600" height="1000" loading="lazy" decoding="async" src="../assets/photon/star.webp" alt="A golden star with an active surface and a luminous corona.">
+<figcaption><div class="act-line"><span>Act 02</span><span>1 light-year · 6,000 K</span></div><strong>Star</strong><span>The horizon slips out of sight. The star that lit its edge now fills your field of view. Keep turning until the texture of its surface collapses into a single point.</span></figcaption></figure>
+<figure><img width="1600" height="1000" loading="lazy" decoding="async" src="../assets/photon/galaxy.webp" alt="A tilted spiral galaxy with blue arms and a luminous core.">
+<figcaption><div class="act-line"><span>Act 03</span><span>100,000 light-years · 4,100 K</span></div><strong>Galaxy</strong><span>Try to keep track of that point as the camera pulls through a spiral arm. Around it, thousands of other points resolve into the shape of a galaxy. What looked like an entire world now contributes a speck of light.</span></figcaption></figure>
+<figure><img width="1600" height="1000" loading="lazy" decoding="async" src="../assets/photon/cluster.webp" alt="A group of spiral and elliptical galaxies at several scales.">
+<figcaption><div class="act-line"><span>Act 04</span><span>5 million light-years · 10,000 K</span></div><strong>Galaxy cluster</strong><span>The spiral joins a group of galaxies. At this distance, more of the frame is dark than bright. Look at the gaps between the galaxies. How much of this cluster can starlight show you?</span></figcaption></figure>
+<figure><img width="1600" height="1000" loading="lazy" decoding="async" src="../assets/photon/web.webp" alt="The X-ray view of hot gas branching out from a galaxy cluster.">
+<figcaption><div class="act-line"><span>Act 05</span><span>300 million light-years · 1–10 million K</span></div><strong>Cosmic web</strong><span>X-ray mode unlocks. Keep the scale fixed and turn the outer ring until strands of gas appear between clusters. As the dial approaches 100 million kelvin they fade. Turn back to find them again.</span></figcaption></figure>
+<figure><img width="1600" height="1000" loading="lazy" decoding="async" src="../assets/photon/convergence.webp" alt="The visible-light and X-ray views combined in the final scene.">
+<figcaption><div class="act-line"><span>Act 06</span><span>Same field of view · Visible light + X-rays</span></div><strong>Convergence</strong><span>Hold the filaments in view and select <em>Merge views</em>. The points of light return, this time along the strands and at their intersections. The galaxies have stayed in place. You can now see what connects them.</span></figcaption></figure></div>
+<p class="pj-process">The scale measures the width of the view. The temperature is a game setting. A galaxy contains material at many temperatures, so no single reading describes the entire galaxy.</p></section><section class="chapter" id="production-and-effect-tests">
+<div class="chapter-head"><div><span class="eyebrow">Interaction &amp; spatial studies</span><h2>Where should the player stand?</h2></div>
+<p>We wanted players to feel a change in scale through their hands while keeping their eyes on the photon. The position of the controller, the curvature of the screen and the height of the projected image became one design problem.</p></div>
+<div class="pj-pair early">
+<figure><img width="1600" height="1112" loading="lazy" decoding="async" src="../assets/photon/wall.webp" alt="Architectural model with curved transparent walls around a central viewing position.">
+<figcaption><strong>Curved wall · 8 m diameter</strong><span>Clear acrylic with projection film follows a circular arc. The open side lets a visitor approach the instrument and look straight ahead.</span></figcaption></figure>
+<figure><img width="1600" height="1112" loading="lazy" decoding="async" src="../assets/photon/dome.webp" alt="Architectural model with a transparent hemispherical screen in front of the visitor.">
+<figcaption><strong>Dome · 5 m diameter</strong><span>In the alternative model, a smaller transparent hemisphere brings the image closer to the floor and places the player just outside its edge.</span></figcaption></figure>
+<figure><img width="1388" height="964" loading="lazy" decoding="async" src="../assets/photon/controller.webp" alt="Close-up of a proposed armillary sphere controller mounted on a stand.">
+<figcaption><strong>First controller study</strong><span>We considered a joystick with two axes and a pair of independent sliders. With concentric rings, one hand can make the same circular movement at two different radii.</span></figcaption></figure>
+<figure><img loading="lazy" src="../assets/photon/installation.webp" width="1600" height="929" alt="Early concept model of a visitor at the brass controller facing a curved projection of the cosmic web.">
+<figcaption><strong>Sightline study</strong><span>In the early projection model, the player faces a single curved wall. We kept this arrangement so the photon could stay at eye level throughout the flight.</span></figcaption></figure>
+</div></section><section class="chapter" id="design"><div class="chapter-head">
+<div><span class="eyebrow">Physical interaction</span><h2>One gesture, two dimensions</h2></div>
+<p>We kept the rotation of the armillary sphere and changed what the rings measure. The blue dial controls distance on a logarithmic scale. The amber dial reveals matter by temperature.</p></div>
+<div class="pairedText"><div><h3>Reading the sky with a ring</h3><p>A Chinese armillary sphere (浑天仪) models the sky as a set of intersecting circles. An observer could aim a sighting tube at a star and read its position from the graduations on the rings. The instrument gave us a way to put an astronomical question in a player’s hands.</p><p>We first tried separating the controls into horizontal and vertical movements. With concentric rings a player can make the same gesture twice, once to move across space and once to search a range of temperatures.</p><a class="inlineLink" target="_blank" rel="noopener" href="https://english.beijing.gov.cn/specials/beijingmagazine/list/202502/P020250225398587149475.pdf#page=19">Beijing Ancient Observatory · Historical instruments</a></div><figure class=""><img src="../assets/photon/armillary.png" alt="An armillary instrument with nested bronze rings held up by sculpted dragons." decoding="async" loading="lazy" width="640" height="427"><figcaption>The armillary sphere · Design reference from the project proposal</figcaption></figure></div><div class="pj-pair pj-finish">
+<figure>
+<img width="1122" height="1402" loading="lazy" decoding="async" src="../assets/photon/instrument.webp" alt="Three-quarter view of the inclined brass instrument on a slender tripod and circular base.">
+
+<figcaption><strong>The armillary controller</strong><span>A three-legged brass stand tilts the dial towards a standing player, leaving the centre of the projection unobstructed.</span></figcaption></figure>
+<figure>
+<img width="1536" height="1024" loading="lazy" decoding="async" src="../assets/photon/rings.webp" alt="Brass armillary controller with a blue inner scale ring and a dark outer temperature ring.">
+
+<figcaption><strong>Scale and temperature</strong><span>The blue inner track is graduated in astronomical units and light-years. Its amber neighbour carries a logarithmic temperature scale from 300 to 100 million kelvin.</span></figcaption></figure>
+</div><p class="pj-process">Instrument studies rendered in Blender with AI-assisted surface and lighting refinements.</p>
+
+<div class="note-grid"><h3>Cold and hot in the same sky</h3><p>We drew on the relationship between yin and yang when we designed the final scene. Even when one view dominates, the other remains present. At the end of the game, light from stars and the glow of hot gas share a single image. The player can separate them again with a touch.</p></div>
+</section></div></div><section class="outcome documentation"><div class="outcome-inner"><section id="projections" class="chapter" data-active="visitor">
+<div class="chapter-head"><div><span class="eyebrow">Installation simulation</span><h2>One wall, four viewpoints</h2></div>
+<p>In Blender, we mapped four moments from the game onto the curved wall. Seen from the entrance, the galaxy stretches across the room. At the instrument, the player sees the photon just above their hands.</p></div>
+<div class="pj-switchbar"><div role="group" aria-label="Projection view">
+<button type="button" data-mode="visitor" aria-controls="pj-arcgrid" aria-pressed="true">With visitor</button>
+<button type="button" data-mode="model" aria-controls="pj-arcgrid" aria-pressed="false">Model only</button>
+</div><small>Blender simulations with AI-assisted visitor compositing.</small></div>
+<div id="pj-arcgrid" class="pj-pair pj-arcgrid"><figure>
+ 
+ <img data-version="visitor" width="1672" height="941" src="../assets/photon/planet-visitor.webp" alt="Visitor visualisation. A blue planet and a trail of gold light appear above the brass dial." loading="lazy" decoding="async">
+ <img hidden data-version="model" width="1920" height="1080" src="../assets/photon/planet-model.webp" alt="Blender render. A blue planet and a trail of gold light appear above the brass dial." loading="lazy" decoding="async">
+ 
+ <figcaption><strong>Planet · Over the shoulder</strong><span>The inner ring sits just below the path of the photon.</span></figcaption>
+</figure><figure>
+ 
+ <img data-version="visitor" width="1672" height="941" src="../assets/photon/star-visitor.webp" alt="Visitor visualisation. The orange surface of a star fills the left half of the curved wall." loading="lazy" decoding="async">
+ <img hidden data-version="model" width="1920" height="1080" src="../assets/photon/star-model.webp" alt="Blender render. The orange surface of a star fills the left half of the curved wall." loading="lazy" decoding="async">
+ 
+ <figcaption><strong>Star · Left side</strong><span>From the side, the edge of the screen curves around the instrument.</span></figcaption>
+</figure><figure>
+ 
+ <img data-version="visitor" width="1672" height="941" src="../assets/photon/galaxy-visitor.webp" alt="Visitor visualisation. The entire arc is visible from the entrance, with a spiral galaxy above the controller." loading="lazy" decoding="async">
+ <img hidden data-version="model" width="1920" height="1080" src="../assets/photon/galaxy-model.webp" alt="Blender render. The entire arc is visible from the entrance, with a spiral galaxy above the controller." loading="lazy" decoding="async">
+ 
+ <figcaption><strong>Galaxy · Entrance</strong><span>The spiral arms span the full width of the projection.</span></figcaption>
+</figure><figure>
+ 
+ <img data-version="visitor" width="1672" height="941" src="../assets/photon/web-visitor.webp" alt="Visitor visualisation. An elevated view of amber filaments on the wall and floor, with the instrument near the centre." loading="lazy" decoding="async">
+ <img hidden data-version="model" width="1920" height="1080" src="../assets/photon/web-model.webp" alt="Blender render. An elevated view of amber filaments on the wall and floor, with the instrument near the centre." loading="lazy" decoding="async">
+ 
+ <figcaption><strong>Cosmic web · From above</strong><span>Light spills from the curved screen onto the floor around the player.</span></figcaption>
+</figure></div>
+
+<div class="note-grid"><h3>Proposed projection system</h3><p>The design calls for a 4K laser projector rated at 5,000–10,000 lumens, a signal processor and projection film on clear acrylic. Ambient light would follow the temperature setting, extending the change in colour beyond the edge of the screen.</p></div>
+</section></div></section><section class="recognition-standalone"><div class="recognition-inner"><h2>Credits</h2><div class="recognition-board"><div class="recognition-column"><h3>Art &amp; design</h3><ul><li><strong>Artists</strong><span>Rong Shi &amp; Qiyun Chen</span></li><li><strong>Concept &amp; interaction design lead</strong><span>Rong Shi</span></li></ul></div><div class="recognition-column"><h3>Scientific collaboration</h3><ul><li><strong>Professor Junjie Mao</strong><span>Department of Astronomy, Tsinghua University</span></li><li><strong>Artist residency</strong><span>Touch the Universe</span></li></ul></div></div></div></section></main><nav class="siblings"><span>More from the residency</span><div><a href="under-the-moon.html">Under the Moon</a><a href="interference.html">Interference</a><a href="enceladus.html">Enceladus</a></div></nav><footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-main">
+      <div class="site-footer-brand">
+        <a class="site-footer-name" href="../index.html">Rong Shi</a>
+        <span>© 2026 Rong Shi. All rights reserved.</span>
+      </div>
+      <nav class="site-footer-nav" aria-label="Footer navigation"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../research.html">Research</a><a href="../cv.html">CV</a><a href="mailto:rongshi@network.rca.ac.uk">Email</a></nav>
+    </div>
+
+    <div class="site-footer-bottom"><a href="#site-top">Back to top ↑</a></div>
+  </div>
+</footer>
+<dialog id="enlarge40" aria-label="Image viewer"><div class="art40"><img alt=""></div><div class="gallerytools"><span id="cap40"></span><div><button data-do="prev">Previous</button><button data-do="next">Next</button><button data-do="zoom">Zoom in</button><button data-do="close">Close</button></div></div></dialog>
+<script defer src="../studies.js"></script><script>(()=>{
+ const el=document.getElementById('projections');
+ const modes=Array.from(el.querySelectorAll('[data-mode]'));
+ function change(mode) {
+  modes.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.mode===mode)));
+  el.querySelectorAll('[data-version]').forEach(img=>img.hidden=img.dataset.version!==mode);
+  el.dataset.active=mode;
+ }
+ modes.forEach((button,i)=>{
+  button.addEventListener('click',()=>change(button.dataset.mode));
+  button.addEventListener('keydown',e=>{
+    if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
+    e.preventDefault();const target=modes[1-i];target.focus();target.click();
+  });
+ });
+})();
+</script></body></html>

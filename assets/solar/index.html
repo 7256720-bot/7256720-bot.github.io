@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interference · Torsion balance</title>
+<style>
+*{box-sizing:border-box}
+:root{font:14px/1.2 Arial,sans-serif;color-scheme:dark;background:#0a0a0e;color:#fff}
+body{margin:0;position:fixed;inset:0;display:flex;flex-direction:column;overflow:hidden}
+button,input{font:inherit;color:inherit;margin:0}
+button{padding:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;background:none;border:0;cursor:pointer;letter-spacing:-.012em}
+button svg{fill:none;stroke:currentColor;stroke-width:1.45;width:18px;height:18px;stroke-linecap:round;stroke-linejoin:round}
+button:hover{color:#efd6ac}button:focus-visible,input:focus-visible,canvas:focus-visible{outline:1px solid #fff;outline-offset:-3px}
+#stage{position:relative;flex:1;min-height:0;isolation:isolate;user-select:none;--split:36%}
+#stage::before,#stage::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 42% 48%,#303134 0,#18191d 44%,#0a0a0e 86%);pointer-events:none}
+#stage::before{right:calc(100% - var(--split))}
+#stage::after{left:var(--split);border-left:1px solid #ffffff1a;background:radial-gradient(ellipse at 48% 55%,#2e2f33 0,#18191d 45%,#0a0a0e 85%)}
+canvas{display:block;height:100%;width:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.views{position:absolute;pointer-events:none;inset:0;font-size:clamp(12px,1.1vw,15px);color:#ececee;letter-spacing:-.01em}
+.views span{position:absolute;top:clamp(15px,3vh,25px);left:clamp(17px,1.8vw,32px)}
+.views span+span{left:calc(var(--split) + clamp(17px,1.8vw,32px))}
+.views span,.hint{text-shadow:0 1px 4px #000}
+.toolbar,.group,.hint{display:flex;align-items:center}
+.toolbar{background:#0a0a0e;flex:none;border-top:1px solid #ffffff1f;height:clamp(52px,10vh,70px);padding:0 clamp(15px,1.9vw,34px);justify-content:space-between;gap:24px}
+.group{gap:clamp(14px,2.5vw,42px)}
+.hint{color:#b8bbc1;gap:9px}
+.hint svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round}
+#switch,#mobileHeading,.paused .pause,.play{display:none}
+.paused .play{display:block}
+.timeline{display:flex;gap:15px;align-items:center;flex:1;max-width:340px;color:#b8bbc1}
+input{width:100%;appearance:none;cursor:pointer;background:transparent;min-width:34px;height:38px;accent-color:#e3d0b6}
+input::-webkit-slider-runnable-track{height:2px;background:#5a5b5c}input::-moz-range-track{height:2px;background:#5a5b5c}
+input::-webkit-slider-thumb{appearance:none;background:#f5efe6;box-shadow:0 0 0 1px #171719;border-radius:50%;width:11px;height:11px;margin-top:-4.5px}
+input::-moz-range-thumb{background:#f5efe6;border:1px solid #171719;border-radius:50%;width:11px;height:11px}
+#pause{min-width:65px;justify-content:start}
+@media(max-width:750px){:root{font-size:13px}.toolbar{gap:12px}.hint svg{display:none}.timeline{gap:10px}}
+#stage.compact::before,#stage.compact .views span:not(#mobileHeading){display:none}
+#stage.compact::after{left:0;border:0}
+#stage.compact~.toolbar .timeline{display:none}
+#stage.compact~.toolbar #switch{display:flex}
+#stage.compact #mobileHeading{display:block;left:15px;top:15px}
+@media(pointer:coarse){canvas{touch-action:pan-y}}
+@media(max-width:550px){.toolbar{gap:8px}.hint{display:none}.group{justify-content:space-between;flex:1}button svg{width:16px;height:16px}button{gap:5px}.toolbar{padding:0 14px}}
+@media(max-width:320px){.toolbar{padding:0 10px}button{gap:3px}.group{gap:8px}#pause{min-width:55px}}
+</style>
+</head>
+<body>
+<div id="stage">
+<canvas tabindex="0" role="img" aria-label="Animated three-dimensional torsion balance. The blue weights turn with the suspended mirror, deflecting light along a brass scale. Drag or use arrow keys to orbit. Press space to pause and Home to reset."></canvas>
+<div class="views" aria-hidden="true"><span>Full assembly</span><span>Mirror and scale</span><span id="mobileHeading">Drag to rotate</span></div>
+</div>
+<div class="toolbar">
+ <div class="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 13-4 3-2-4M3 16a10 5.7 0 1 1 7 3.4"/><path d="M12 4v10"/></svg>Drag to rotate</div>
+ <label class="timeline">Deflection<input type="range" id="arc" min="0" max="1000" step="1" value="0" aria-label="Mirror position within the illustrated sweep"></label>
+ <div class="group">
+  <button type="button" id="switch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/></svg><span>Full view</span></button>
+  <button type="button" id="pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M7 4h2v16H7zm8 0h2v16h-2z" fill="currentColor"/><path class="play" d="M6 4l13 8-13 8z" fill="currentColor"/></svg><span>Pause</span></button>
+  <button type="button" id="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 11a8.5 8.5 0 1 1 2.9 7.4M3.6 4.5V11H10"/></svg>Reset</button>
+ </div>
+</div>
+<script src="balance.js"></script>
+</body>
+</html>

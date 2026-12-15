@@ -1,0 +1,21 @@
+
+.site-projects-index .section-line h1 {
+  margin: 0; font-size: clamp(24px, 3vw, 38px); line-height: 1.15;
+  font-weight: 500; letter-spacing: -.035em;
+}
+.site-projects-index .section-line sup { font-size: 12px; vertical-align: super; }
+@media (max-width: 600px) {
+  .site-projects-index .controls .chips {
+    display: grid; grid-template-columns: repeat(3, max-content);
+    gap: 0 1rem; align-items: center; justify-content: start;
+  }
+  .site-projects-index .controls .chip { min-height: 44px; justify-self: start; margin: 0; }
+}
+
+@media (max-width: 600px) {
+  body.site-ui .site-primary-nav { gap: clamp(2px, 1.4vw, 8px) !important; }
+  body.site-ui .site-primary-nav a {
+    justify-content: center; min-width: 33px; min-height: 44px;
+    padding-inline: 4px !important; font-size: 12px !important;
+  }
+}

@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>The Cycle — Rong Shi</title>
+<meta name="description" content="The Cycle (2022) by Rong Shi and Weihang Zhu explores the limits of human control through a sensor-driven light ring and a continuous ocean projection.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site-unified.css">
+<style>
+/* The Cycle shares Breathing Light's split introduction and full-width process chapters. */
+* {box-sizing:border-box}
+.site-cycle {--gutter:clamp(24px,4vw,68px);--rule:#d8deea;--copy:#586273;--accent:#2e51bd}
+.site-cycle :is(h1,h2,h3,p,figure,dl,dd){margin:0}
+.site-cycle :is(h1,h2,h3){font-weight:400;text-wrap:balance}
+.site-cycle :is(section,details)[id]{scroll-margin-top:calc(var(--site-header-height,68px) + 10px)}
+.site-cycle a{color:inherit;text-decoration:none}
+.site-cycle button{cursor:pointer;font:inherit;color:inherit;background:none;border:0;padding:0}
+.site-cycle img{display:block;width:100%;height:auto}
+.site-cycle .wrap{width:min(1600px,100% - 2 * var(--gutter));margin-inline:auto}
+.site-cycle .photo{display:block;cursor:zoom-in;overflow:hidden}
+.photo img{transition:filter .25s}
+.photo:hover img{filter:brightness(1.07)}
+.hero{padding:14px 0 24px;color:white}
+.topline,.meta,.statement span,.venues dt,.eyebrow,.lab-label{font-size:11px;letter-spacing:.12em;text-transform:uppercase;line-height:1.4}
+.topline{display:flex;justify-content:space-between;gap:18px;color:#abafbd;padding:17px 0 25px}
+.topline span+span{text-align:right}
+.hero-body{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(340px,.75fr);gap:clamp(30px,4vw,78px);align-items:center}
+.hero-photo img{aspect-ratio:1.45;object-fit:cover;object-position:74% center}
+.hero-text h1{font-size:clamp(29px,3.7vw,61px);line-height:1.02;letter-spacing:-.065em;margin-bottom:22px}
+.hero-text .summary{font-size:clamp(20px,2.1vw,31px);line-height:1.28;letter-spacing:-.035em;max-width:510px;margin-bottom:16px}
+.hero-text .summary,.hero-text .statement p{text-wrap:balance}
+.hero-text .overview{text-wrap:pretty;font-size:clamp(16px,1.22vw,19px);line-height:1.48;color:#d1d5df;letter-spacing:-.01em;margin:0 0 19px;max-width:52ch}
+@media(min-width:761px) and (max-width:1100px){
+ .hero .hero-body{grid-template-columns:1fr 1fr;gap:28px}
+ .hero .hero-photo img{aspect-ratio:1.12;object-position:68% center}
+ .hero .hero-text h1{margin-bottom:14px}
+ .hero .hero-text .statement{margin-top:16px;padding-top:14px}
+}
+@media(min-width:761px) and (max-width:900px){
+ .hero .hero-body{grid-template-columns:1fr}
+ .hero .hero-photo img{aspect-ratio:16/9}
+ .hero .hero-text{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+ .hero .hero-text .overview{grid-column:2;grid-row:1/4}
+ .hero .hero-text .meta{grid-column:1}
+ .hero .hero-text .statement{grid-column:1/-1}
+ .hero .hero-text .statement p{max-width:70ch}
+}
+.meta{color:#afb2c1;line-height:1.85;letter-spacing:.07em}
+.statement{margin-top:22px;padding-top:18px;border-top:1px solid #30313b}
+.statement span{display:block;color:#a1a6b7}
+.statement p{font-size:clamp(17px,1.5vw,21px);line-height:1.38;letter-spacing:-.022em;margin-top:10px;max-width:42ch}
+.venues{border-block:1px solid #262930;padding:18px 0}
+.venues .wrap,.venues dl{display:grid;gap:clamp(16px,2.4vw,34px);align-items:start}
+.venues .wrap{grid-template-columns:minmax(185px,240px) minmax(0,1fr)}
+.venues h2{font-size:clamp(20px,1.75vw,25px);line-height:1.1;letter-spacing:-.04em}
+.venues dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+.venues dt{font-weight:600;color:#aebbd3;font-size:10px;letter-spacing:.1em;border-bottom:1px solid #333744;padding-bottom:6px}
+.venues dd{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:13px;padding-top:7px;line-height:1.4}
+.venues dd span{color:#b8c1d0;font-size:11px;text-align:right}
+.venues a:hover,.film-link:hover{text-decoration:underline;text-underline-offset:4px;color:#fff}
+.outcome{background:#0a0b10;padding:30px 0 46px}
+.strip-heading{display:flex;align-items:baseline;justify-content:space-between;gap:15px;margin-bottom:16px}
+.strip-heading h2{font-size:clamp(23px,2.1vw,32px);line-height:1.08;letter-spacing:-.04em}
+.film-link{color:#b8c1d0!important;font-size:13px;line-height:1.6}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1vw,16px)}
+.strip .photo{height:100%;position:relative}
+.strip .photo img{position:absolute;inset:0;height:100%;object-fit:cover}
+.player{position:relative;aspect-ratio:16/9;background:#030511;overflow:hidden}
+.strip .player{grid-column:span 2}
+.player iframe{display:block;position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.process{background:white;color:#18202b;color-scheme:light}
+.chapter{padding:54px 0 62px}
+.chapter+.chapter{border-top:1px solid var(--rule)}
+.chapter-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.68fr);gap:22px 46px;align-items:end;border-bottom:1px solid var(--rule);padding-bottom:24px;margin-bottom:27px}
+.eyebrow{color:var(--accent);display:block;font-size:12px;letter-spacing:.115em;font-weight:700;margin-bottom:9px}
+.chapter-head h2{font-size:clamp(39px,4.5vw,64px);line-height:1;letter-spacing:-.055em}
+.chapter-head p{font-size:clamp(16px,1.25vw,19px);line-height:1.43;color:var(--copy);max-width:660px}
+.pair,.trio,.making-grid,.lab,.digital-grid,.making{display:grid;gap:clamp(14px,1.6vw,26px);align-items:start}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+.making{grid-template-columns:minmax(0,1.21fr) minmax(0,1fr)}
+.making-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+.making .making-film{color:#3155af;text-decoration:underline;text-underline-offset:3px}
+.film-links{display:flex;gap:18px;align-items:center}
+.site-cycle figcaption{font-size:12px;line-height:1.5;color:var(--copy);margin:8px 0 0}
+.site-cycle :is(.trio,.making-grid) img{aspect-ratio:16/9;object-fit:cover}
+.site-cycle .plans img{aspect-ratio:1.55;object-fit:contain;background:#f0f2f6}
+.site-cycle .plans figure:first-child img{background:#000}
+.site-cycle .plans figure:nth-child(2) img{background:#565656}
+.chapter h3{font-size:clamp(24px,2.2vw,34px);letter-spacing:-.045em;line-height:1.12}
+.subhead{display:flex;align-items:baseline;gap:18px 34px;padding:20px 0 18px;margin-top:34px;border-top:1px solid var(--rule)}
+.subhead h3{flex-shrink:0;font-size:clamp(22px,1.8vw,29px)}
+.subhead p,.lab-copy p{font-size:clamp(15px,1.14vw,18px);line-height:1.53;color:var(--copy);max-width:74ch}
+.lab{grid-template-columns:minmax(0,1.35fr) minmax(275px,.75fr);align-items:center;gap:clamp(28px,4vw,74px)}
+.lab-copy{max-width:455px}
+.lab-copy .lab-label{display:block;margin-bottom:12px;color:var(--accent);font-weight:bold}
+.lab-copy p{margin-top:14px}
+.lab-picture{position:relative;aspect-ratio:100/68;background:#061329;overflow:hidden}
+.lab-picture canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair;user-select:none;-webkit-touch-callout:none}
+.site-cycle .motion{display:block;color:#475575;font-size:13px;margin-top:16px;padding:6px 0;border-bottom:1px solid #bac5d8}
+.site-cycle .lab-copy .status{font-variant-numeric:tabular-nums}
+@media(max-width:760px){.lab-copy .motion{display:inline-block;margin-top:10px}}
+.site-cycle .hold{display:inline-flex;align-items:center;gap:16px;min-height:48px;border:1px solid #243755;padding:13px 19px;margin-top:24px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;font-size:15px;background:white;color:#152e60;letter-spacing:-.01em}
+.hold::before{content:"";height:10px;width:10px;border-radius:100%;background:#1856ff;box-shadow:0 0 8px #659eff}
+.site-cycle .hold[aria-pressed=true]{color:white;background:#142444}
+.hold[aria-pressed=true]::before{background:transparent;box-shadow:0 0 0 1px white}
+.lab-copy .status{font-size:13px;line-height:1.4;margin-top:12px;color:#59677e}
+.room-row{margin-top:24px}
+
+.final{--rule:#333744;--accent:#aabde8;--copy:#b8c1d0;background:#0a0b10;color:#f8f8fb}
+.final .chapter{padding-bottom:45px}
+.final .chapter-head h2{font-size:clamp(36px,3.7vw,57px)}
+
+.film{max-width:1152px;margin-inline:auto}
+.digital-grid{grid-template-columns:1fr 1.5fr}
+.digital-grid img{aspect-ratio:5/3;object-fit:cover}
+.digital-grid .room-row{margin-top:16px}
+.digital-grid .pair{gap:10px}
+.digital-grid .pair img{aspect-ratio:1.65}
+.archive{border-top:1px solid #333744;padding-bottom:26px}
+.archive summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none;font-size:18px;letter-spacing:-.025em;padding:24px 0}
+.archive summary::-webkit-details-marker{display:none}
+.archive summary::after{content:"+";font-size:24px;font-weight:300}
+.archive[open] summary::after{content:"−"}
+.site-cycle .archive img{aspect-ratio:4125/2917;object-fit:contain}
+.site-cycle .viewer{color:white;background:#08090b;border:none;padding:0;margin:auto;width:min(97vw,1900px);max-width:none;max-height:98dvh}
+.viewer::backdrop{background:#010203f5}
+body:has(.viewer[open]){overflow:hidden}
+.site-cycle .viewer img{height:calc(100vh - 134px);height:calc(100dvh - 134px);object-fit:contain}
+.viewer nav,.viewer .foot{padding:4px 14px;display:flex;gap:14px;align-items:center;justify-content:space-between;font-size:14px;line-height:1.35}
+.viewer .foot{padding-block:10px;min-height:52px}
+.viewer a{white-space:nowrap;color:#b8c8ec}
+.viewer button{font-size:16px;min-height:44px;min-width:44px}
+.viewer button:hover{color:#a9c5ff}
+@media(max-width:1080px){
+ .hero-body{grid-template-columns:1.1fr minmax(310px,.75fr)}
+ .hero-photo img{aspect-ratio:1.24;object-position:70% center}
+ .venues .wrap{display:block}.venues h2{margin-bottom:12px}
+ .lab{grid-template-columns:1.22fr 1fr}
+ .subhead{align-items:flex-start}
+}
+@media(max-width:760px){
+ .site-cycle{--gutter:20px}
+ .hero{padding:0 0 28px}.hero .wrap{width:100%}
+ .topline{padding:17px 20px;font-size:10px;gap:10px}
+ .hero-body{grid-template-columns:1fr;gap:24px}.hero-photo img{aspect-ratio:1.43;object-position:74% center}
+ .hero-text{padding:0 22px}.hero-text h1{font-size:clamp(28px,7vw,48px);margin-bottom:16px}
+ .hero-text .summary{font-size:22px;margin-bottom:18px}.meta{font-size:10.5px}
+ .statement{margin-top:21px;padding-top:16px}.statement p{font-size:19px}
+ .venues dd{display:block;font-size:12px}.venues dd span{display:block;text-align:left;margin-top:3px}
+ .outcome{padding:24px 0 32px}.strip-heading{gap:10px;align-items:center}
+ .strip-heading h2{font-size:22px}.film-link{font-size:12px;white-space:nowrap}.film-links{flex-direction:column;gap:2px;align-items:end}.venues dd span a{display:inline-block;padding-block:3px}
+ .strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .strip .photo{aspect-ratio:1.28;height:auto}.strip .player{grid-column:1/-1}
+ .chapter,.final .chapter{padding:36px 0 46px}
+ .chapter-head{grid-template-columns:minmax(0,1fr);gap:14px;padding-bottom:18px;margin-bottom:20px}
+ .chapter-head h2,.final .chapter-head h2{font-size:clamp(34px,8.6vw,47px)}
+ .eyebrow{font-size:11px}.chapter-head p{font-size:16px}
+ .pair,.making,.lab,.digital-grid{grid-template-columns:minmax(0,1fr);gap:20px}
+ .trio,.making-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+ .trio:not(.archive-grid) figure:last-child{grid-column:1/-1}
+ .site-cycle .making-grid img{aspect-ratio:1.42}
+ .subhead{display:block;padding-top:18px;margin-top:26px}
+ .subhead p{margin-top:8px}.room-row{margin-top:20px}
+ .lab-copy{max-width:none}.lab-copy p{margin-top:10px}.site-cycle .hold{margin-top:16px}
+ .lab-copy .lab-label{margin-bottom:8px}
+ 
+ .digital-grid .pair{grid-template-columns:1fr 1fr}
+ .archive .trio{grid-template-columns:1fr}
+ .viewer .foot{font-size:12px}.viewer nav{padding-inline:6px}
+ .site-cycle .viewer img{height:calc(100dvh - 175px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.photo img{transition:none}}
+
+#new-art-city .chapter-head{margin-bottom:0}
+
+.site-cycle .gallery-title{font-size:clamp(21px,1.9vw,28px);line-height:1.2;letter-spacing:-.035em;margin:22px 0 0}
+.gallery-tools,.gallery-modes,.gallery-utilities{display:flex;align-items:center;gap:12px 24px}
+.gallery-tools{justify-content:space-between;padding:12px 0 15px;font-size:14px;line-height:1.4}
+.gallery-tools a,.site-cycle .gallery-tools button{display:inline-flex;align-items:center;justify-content:center;color:#b8c1d0;gap:7px;min-height:35px;border-bottom:1px solid transparent}
+.site-cycle .gallery-tools a:hover,.site-cycle .gallery-tools button:hover{color:white}
+.site-cycle .gallery-tools a[aria-current="true"]{color:white;border-color:#e1e5ed}
+.gallery-tools [hidden]{display:none!important}
+.gallery-frame{display:block;width:100%;height:clamp(630px,52vw,850px);border:0;background:#000}
+.site-cycle .gallery-notice{font-size:13px;line-height:1.5;color:#c9d3e8;margin:0 0 14px}
+.site-cycle .gallery-notice a{text-decoration:underline;text-underline-offset:3px}
+.gallery-help{font-size:13px;line-height:1.55;color:#b8c1d0;padding:13px 0 26px}
+.gallery-help .touch{display:none}
+@media(pointer:coarse){.gallery-help .desktop{display:none}.gallery-help .touch{display:inline}}
+@media(max-width:900px){
+ .gallery-tools{padding:9px 0 12px;font-size:13px;gap:8px 15px}
+ .gallery-modes,.gallery-utilities{gap:13px}
+ .gallery-frame{height:clamp(570px,76svh,720px)}
+}
+@media(max-width:540px){
+ .gallery-frame{height:clamp(530px,74svh,690px)}
+ .gallery-tools{font-size:12px;flex-wrap:wrap}
+ .gallery-modes,.gallery-utilities{gap:10px}
+ .site-cycle .gallery-tools a,.site-cycle .gallery-tools button{gap:4px}
+ .gallery-help,.site-cycle .gallery-notice{font-size:12px}
+ .gallery-help{padding-bottom:22px}
+}
+@media(max-width:365px){.gallery-tools{font-size:11px;column-gap:8px}.gallery-modes,.gallery-utilities{gap:8px}}
+html:has(.gallery-stage.is-expanded),body:has(.gallery-stage.is-expanded){overflow:hidden}
+.gallery-stage.is-expanded{position:fixed;inset:0;display:flex;flex-direction:column;background:#0a0b10;z-index:10050}
+.gallery-stage.is-expanded .gallery-frame{flex:1;min-height:0;height:100%}
+.gallery-stage.is-expanded .gallery-tools{padding:6px 14px;flex-shrink:0}
+.gallery-stage.is-expanded .gallery-notice{display:none}
+.gallery-stage.is-expanded .gallery-help{display:none}
+</style>
+</head>
+<body class="site-ui site-cycle">
+<header class="site-header" id="site-top">
+  <div class="site-header-inner">
+    <a class="site-logo" href="../index.html">Rong Shi</a>
+    <nav class="site-primary-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a class="is-active" aria-current="page" href="../projects.html">Projects</a><a href="../research.html">Research</a><a href="../cv.html">CV</a></nav>
+  </div>
+</header>
+<div class="site-return-wrap"><a class="site-return" href="../projects.html">← All projects</a></div>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="topline"><span>Interactive installation · 2022</span><span>Rong Shi &amp; Weihang Zhu</span></div>
+    <div class="hero-body">
+      <figure class="hero-photo"><a class="photo" href="../assets/cycle/study/installation.webp" aria-label="Enlarge A visitor beneath the suspended light ring in a room filled with blue projections"><img src="../assets/cycle/study/installation.webp" srcset="../assets/cycle/study/installation-sm.webp 1200w, ../assets/cycle/study/installation.webp 3200w" sizes="(max-width: 760px) 115vw, (min-width: 1800px) 1170px, 73vw" alt="A visitor beneath the suspended light ring in a room filled with blue projections" width="3200" height="1800" fetchpriority="high" decoding="async"></a></figure>
+      <div class="hero-text">
+        <h1>The Cycle.</h1>
+        <p class="summary">How much control do we have over a system that responds to us?</p>
+        <p class="overview">We built an immersive installation around two loops. Light travels around a suspended ring while a digital ocean flows across three walls and the floor. When a visitor holds a hand over an infrared sensor, the ring goes dark. The ocean keeps moving.</p>
+        <div class="meta">Immersive projection / Physical interaction<br>Royal College of Art · London</div>
+        <div class="statement"><span>The idea</span><p>To keep the light off, the visitor must keep a hand in place. In trying to control the installation, the visitor begins to follow its rules.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="venues">
+  <div class="wrap">
+    <h2>Installation &amp; exhibition.</h2>
+    <dl>
+      <div><dt>Physical installation</dt><dd><a href="#mapping">Garden House, GH003 ↓</a><span><a href="#spatial-projection">Spatial projection ↓</a></span></dd></div>
+      <div><dt>Virtual exhibition</dt><dd><a href="#new-art-city">New Art City ↓</a><span><a href="https://newart.city/show/rca-diffracted-sensibilities-artificial-gaze-space-2" target="_blank" rel="noopener noreferrer">Open gallery <svg aria-hidden="true" width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 10 10 2M2 2h8v8" stroke="currentColor" stroke-width="1.35"/></svg></a></span></dd></div>
+    </dl>
+  </div>
+</section>
+<section class="outcome" id="documentation">
+  <div class="wrap">
+    <div class="strip-heading"><h2>Installation film</h2><div class="film-links"><a class="film-link" href="https://vimeo.com/1255094317" target="_blank" rel="noopener noreferrer">01:07 · Vimeo ↗︎</a><a class="film-link" href="https://youtu.be/NtX0NB3Bu40" target="_blank" rel="noopener noreferrer">YouTube ↗︎</a></div></div>
+    <div class="strip">
+      <figure><a class="photo" href="../assets/cycle/study/light.webp" aria-label="Enlarge A line of blue light follows the edge of the clear ring"><img src="../assets/cycle/study/light.webp" srcset="../assets/cycle/study/light-sm.webp 1200w, ../assets/cycle/study/light.webp 3200w" sizes="(max-width: 760px) 100vw, 46vw" alt="A line of blue light follows the edge of the clear ring" width="3200" height="1800" loading="lazy" decoding="async"></a></figure>
+      <figure><a class="photo" href="../assets/cycle/study/hand.webp" aria-label="Enlarge A hand reaching towards the sensor on the plinth"><img src="../assets/cycle/study/hand.webp" srcset="../assets/cycle/study/hand-sm.webp 1200w, ../assets/cycle/study/hand.webp 3200w" sizes="(max-width: 760px) 100vw, 46vw" alt="A hand reaching towards the sensor on the plinth" width="3200" height="1800" loading="lazy" decoding="async"></a></figure>
+      <div class="player"><iframe src="https://player.vimeo.com/video/1255094317?autoplay=1&amp;muted=1&amp;loop=1&amp;playsinline=1&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" title="The Cycle — Installation film" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    </div>
+  </div>
+</section>
+<div class="process">
+<div class="wrap">
+  <section class="chapter" id="context">
+    <div class="chapter-head"><div><span class="eyebrow">Context / Critical design</span><h2>The alienation of technology</h2></div><p>In 2022, companies were selling the “metaverse” as a new way to be together. We recognised a familiar cycle of excitement around each new technology. Marx’s account of alienated labour gave us a question to bring into the room. When does a tool we make to connect with one another begin to dictate how we spend our time together?</p></div>
+    <div class="pair">
+      <figure><a class="photo" href="../assets/cycle/study/room.webp" aria-label="Enlarge The suspended ring and plinth in the empty projection space"><img src="../assets/cycle/study/room.webp" srcset="../assets/cycle/study/room-sm.webp 1200w, ../assets/cycle/study/room.webp 3200w" sizes="(max-width: 760px) 100vw, 46vw" alt="The suspended ring and plinth in the empty projection space" width="3200" height="1800" loading="lazy" decoding="async"></a><figcaption>Light travels around the ring as a blue current moves across the room.</figcaption></figure>
+      <figure><a class="photo" href="../assets/cycle/study/visitor.webp" aria-label="Enlarge A participant raises a hand beneath the unlit ring"><img src="../assets/cycle/study/visitor.webp" srcset="../assets/cycle/study/visitor-sm.webp 1200w, ../assets/cycle/study/visitor.webp 2080w" sizes="(max-width: 760px) 100vw, 46vw" alt="A participant raises a hand beneath the unlit ring" width="2080" height="1170" loading="lazy" decoding="async"></a><figcaption>A visitor can interrupt the light. The projected current continues.</figcaption></figure>
+    </div>
+  </section>
+  <section class="chapter" id="interaction">
+    <div class="chapter-head"><div><span class="eyebrow">Interaction / Infrared sensing</span><h2>Interrupting the loop</h2></div><p>We connected an infrared sensor on the plinth to a microcontroller that switches the LED strip off while a hand is present. We programmed the light to resume its path the moment the hand withdraws. This makes the duration of the interruption depend on a sustained gesture.</p></div>
+    <div class="lab" id="sensor-demo">
+      <div class="lab-picture"><canvas width="1000" height="680" role="img" aria-label="A simulation of the suspended light ring above an infrared sensor. The projected water keeps moving when the ring goes dark." aria-describedby="sensor-instructions">Hold the button to interrupt the ring.</canvas></div>
+      <div class="lab-copy">
+        <span class="lab-label">Interactive simulation</span>
+        <h3>Interrupt the light.</h3>
+        <p id="sensor-instructions">Move the hand over the glowing sensor beneath the ring, or press and hold the button. Watch what keeps moving when the light goes out.</p>
+        <button class="hold" type="button" aria-pressed="false" aria-describedby="sensor-status">Hold to interrupt</button>
+        <p class="status" id="sensor-status" aria-live="polite">Sensor clear · Light on</p>
+        <button class="motion" type="button">Pause motion</button>
+      </div>
+    </div>
+    <div class="subhead"><h3>Making the ring</h3><p>We heated and shaped clear plastic by hand, then fitted a flexible LED strip along its irregular edge.</p></div>
+    <div class="making">
+    <figure>
+      <div class="player"><iframe src="https://player.vimeo.com/video/1255093628?playsinline=1&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" title="Making of The Cycle" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <figcaption><a class="making-film" href="https://vimeo.com/1255093628" target="_blank" rel="noopener noreferrer">Making of The Cycle · 01:01 · Vimeo ↗︎</a></figcaption>
+    </figure>
+    <div class="making-grid">
+      <figure><a class="photo" href="../assets/cycle/study/forming.webp" aria-label="Enlarge A heat gun softening a sheet of clear plastic"><img src="../assets/cycle/study/forming.webp" alt="A heat gun softening a sheet of clear plastic" width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>Softening the plastic with heat.</figcaption></figure>
+      <figure><a class="photo" href="../assets/cycle/study/bench.webp" aria-label="Enlarge Hands folding clear plastic across a workshop bench"><img src="../assets/cycle/study/bench.webp" alt="Hands folding clear plastic across a workshop bench" width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>Forming the rippled surface.</figcaption></figure>
+      <figure><a class="photo" href="../assets/cycle/study/plastic.webp" aria-label="Enlarge The white LED strip curving around the transparent material"><img src="../assets/cycle/study/plastic.webp" srcset="../assets/cycle/study/plastic-sm.webp 1200w, ../assets/cycle/study/plastic.webp 3200w" sizes="(max-width: 760px) 100vw, 46vw" alt="The white LED strip curving around the transparent material" width="3200" height="2133" loading="lazy" decoding="async"></a><figcaption>Fitting the LED strip.</figcaption></figure>
+      <figure><a class="photo" href="../assets/cycle/study/floor-test.webp" aria-label="Enlarge The illuminated ring laid flat on the studio floor"><img src="../assets/cycle/study/floor-test.webp" srcset="../assets/cycle/study/floor-test-sm.webp 1200w, ../assets/cycle/study/floor-test.webp 2560w" sizes="(max-width: 760px) 100vw, 46vw" alt="The illuminated ring laid flat on the studio floor" width="2560" height="1440" loading="lazy" decoding="async"></a><figcaption>Testing the full ring before suspension.</figcaption></figure>
+    </div>
+    </div>
+  </section>
+  <section class="chapter" id="mapping">
+    <div class="chapter-head"><div><span class="eyebrow">Spatial design / Garden House</span><h2>Projection mapping</h2></div><p>We blocked the windows of GH003 with nine A0 foam boards. Three projectors carried the ocean across three walls and the floor. We set up the speakers and tested where the projections overlapped around the suspended ring.</p></div>
+    <div class="pair plans">
+      <figure><a class="photo" href="../assets/cycle/study/plan.webp" aria-label="Enlarge Plan view of projector positions and ring placement"><img src="../assets/cycle/study/plan.webp" srcset="../assets/cycle/study/plan-sm.webp 1200w, ../assets/cycle/study/plan.webp 2664w" sizes="(max-width: 760px) 100vw, 46vw" alt="Plan view of projector positions and ring placement" width="2664" height="1890" loading="lazy" decoding="async"></a><figcaption>Plan of the 5.65 × 3.30 m room.</figcaption></figure>
+      <figure><a class="photo" href="../assets/cycle/study/coverage.webp" aria-label="Enlarge Three-dimensional model showing projection coverage in red"><img src="../assets/cycle/study/coverage.webp" srcset="../assets/cycle/study/coverage-sm.webp 1200w, ../assets/cycle/study/coverage.webp 2936w" sizes="(max-width: 760px) 100vw, 46vw" alt="Three-dimensional model showing projection coverage in red" width="2936" height="1868" loading="lazy" decoding="async"></a><figcaption>Simulation of light coverage across the walls and floor.</figcaption></figure>
+    </div>
+    <div class="trio room-row">
+      <figure><a class="photo" href="../assets/cycle/study/garden-house.webp" aria-label="Enlarge Garden House studio before the installation"><img src="../assets/cycle/study/garden-house.webp" srcset="../assets/cycle/study/garden-house-sm.webp 1200w, ../assets/cycle/study/garden-house.webp 3200w" sizes="(max-width: 760px) 100vw, 46vw" alt="Garden House studio before the installation" width="3200" height="2395" loading="lazy" decoding="async"></a><figcaption>GH003 before installation.</figcaption></figure>
+      <figure><a class="photo" href="../assets/cycle/study/simulation.webp" aria-label="Enlarge The room model on a computer monitor"><img src="../assets/cycle/study/simulation.webp" srcset="../assets/cycle/study/simulation-sm.webp 1200w, ../assets/cycle/study/simulation.webp 2080w" sizes="(max-width: 760px) 100vw, 46vw" alt="The room model on a computer monitor" width="2080" height="1170" loading="lazy" decoding="async"></a><figcaption>Checking the image against the model.</figcaption></figure>
+      <figure><a class="photo" href="../assets/cycle/study/test.webp" aria-label="Enlarge Projected blue waves meeting at the corner of the studio"><img src="../assets/cycle/study/test.webp" srcset="../assets/cycle/study/test-sm.webp 1200w, ../assets/cycle/study/test.webp 2080w" sizes="(max-width: 760px) 100vw, 46vw" alt="Projected blue waves meeting at the corner of the studio" width="2080" height="1170" loading="lazy" decoding="async"></a><figcaption>Testing alignment across adjoining walls.</figcaption></figure>
+    </div>
+  </section>
+  <section class="chapter" id="ocean">
+    <div class="chapter-head"><div><span class="eyebrow">Moving image / TouchDesigner</span><h2>A technological ocean</h2></div><p>We built a slow loop in TouchDesigner. The currents change shape continuously, so it takes time to realise that the image has returned to its starting point.</p></div>
+    <div class="trio">
+      <figure><a class="photo" href="../assets/cycle/study/nodes.webp" aria-label="Enlarge TouchDesigner operators linked over the generative image"><img src="../assets/cycle/study/nodes.webp" alt="TouchDesigner operators linked over the generative image" width="848" height="538" loading="lazy" decoding="async"></a><figcaption>The TouchDesigner network.</figcaption></figure>
+      <figure><a class="photo" href="../assets/cycle/study/nodes-motion.webp" aria-label="Enlarge A closer view of the connections in the TouchDesigner patch"><img src="../assets/cycle/study/nodes-motion.webp" alt="A closer view of the connections in the TouchDesigner patch" width="696" height="478" loading="lazy" decoding="async"></a><figcaption>Detail of the image processing chain.</figcaption></figure>
+      <figure><a class="photo" href="../assets/cycle/study/surface.webp" aria-label="Enlarge The rippled plastic catching the blue projection"><img src="../assets/cycle/study/surface.webp" srcset="../assets/cycle/study/surface-sm.webp 1200w, ../assets/cycle/study/surface.webp 3200w" sizes="(max-width: 760px) 100vw, 46vw" alt="The rippled plastic catching the blue projection" width="3200" height="1800" loading="lazy" decoding="async"></a><figcaption>The projected image on the clear plastic.</figcaption></figure>
+    </div>
+  </section>
+</div>
+</div>
+<div class="final">
+<div class="wrap">
+  <section class="chapter" id="spatial-projection">
+    <div class="strip-heading"><h2>Spatial projection</h2><a class="film-link" href="https://vimeo.com/1255086734" target="_blank" rel="noopener noreferrer">02:16 · Vimeo ↗︎</a></div>
+    <div class="player film"><iframe src="https://player.vimeo.com/video/1255086734?playsinline=1&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" title="The Cycle — Spatial projection" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  </section>
+  <section class="chapter" id="new-art-city">
+    <div class="chapter-head">
+      <div><span class="eyebrow">Virtual exhibition / April 2022</span><h2>New Art City</h2></div>
+      <p>We exhibited <em>The Cycle</em> in the Royal College of Art’s <em>Diffracted Sensibilities. Artificial Gaze</em>. Visitors follow photographs of the installation and its making into a digital version of the suspended ring.</p>
+    </div>
+    <h3 class="gallery-title">Coevolution with Technology</h3>
+    <div class="gallery-stage">
+      <div class="gallery-tools">
+        <nav class="gallery-modes" aria-label="Exhibition view">
+          <a href="https://newart.city/show/rca-diffracted-sensibilities-artificial-gaze-space-2" target="nac-space" id="show-link" aria-controls="nac-gallery" aria-current="true">3D gallery</a>
+          <a href="https://newart.city/catalog/rca-diffracted-sensibilities-artificial-gaze-space-2" target="nac-space" id="catalog-link" aria-controls="nac-gallery">2D catalogue</a>
+        </nav>
+        <div class="gallery-utilities">
+          <button type="button" hidden id="gallery-full" aria-controls="nac-gallery" aria-expanded="false"><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 6V1H6 M10 1H15V6 M15 10V15H10 M6 15H1V10" stroke="currentColor" stroke-width="1.5" fill="none"/></svg><span>Expand</span></button>
+          <a id="nac-original" href="https://newart.city/show/rca-diffracted-sensibilities-artificial-gaze-space-2" target="_blank" rel="noopener noreferrer" aria-label="Open the original exhibition in New Art City">New Art City <svg aria-hidden="true" width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 10 10 2M2 2h8v8" stroke="currentColor" stroke-width="1.35"/></svg></a>
+        </div>
+      </div>
+      <p class="gallery-notice" role="status" hidden>WebGL is unavailable in this browser. You can browse the exhibition in 2D or <a href="https://newart.city/show/rca-diffracted-sensibilities-artificial-gaze-space-2" target="_blank" rel="noopener noreferrer">open the original 3D gallery</a>.</p>
+      <iframe name="nac-space" id="nac-gallery" class="gallery-frame" title="The Cycle in Coevolution with Technology — New Art City 3D exhibition" src="https://newart.city/show/rca-diffracted-sensibilities-artificial-gaze-space-2" loading="lazy" allow="autoplay; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p class="gallery-help" id="nac-movement"><span class="desktop">Click inside the gallery to enter. Move with W, A, S, D or the arrow keys. Press Esc to open the menu.</span><span class="touch">Tap inside the gallery to enter. For a larger view, open the exhibition in New Art City.</span></p>
+      <p class="gallery-help" id="nac-index" hidden>Scroll inside the catalogue to find <em>The Cycle</em> by Rong Shi and Weihang Zhu.</p>
+    </div>
+    <div class="digital-grid">
+      <div>
+        <figure><a class="photo" href="../assets/cycle/study/new-art-city.webp" aria-label="Enlarge A virtual gallery lined with photographs of the making process"><img src="../assets/cycle/study/new-art-city.webp" alt="A virtual gallery lined with photographs of the making process" width="1117" height="670" loading="lazy" decoding="async"></a><figcaption>01 / The physical installation and its making.</figcaption></figure>
+        <div class="pair room-row"><figure><a class="photo" href="../assets/cycle/study/inside.webp" aria-label="Enlarge A view up at the digital ring from inside the virtual space"><img src="../assets/cycle/study/inside.webp" alt="A view up at the digital ring from inside the virtual space" width="1244" height="746" loading="lazy" decoding="async"></a></figure><figure><a class="photo" href="../assets/cycle/study/overhead.webp" aria-label="Enlarge Overhead view through the suspended virtual ring"><img src="../assets/cycle/study/overhead.webp" alt="Overhead view through the suspended virtual ring" width="1248" height="749" loading="lazy" decoding="async"></a></figure></div>
+      </div>
+      <figure><a class="photo" href="../assets/cycle/study/digital.webp" aria-label="Enlarge Inside the digital installation, looking along the undulating blue ring"><img src="../assets/cycle/study/digital.webp" alt="Inside the digital installation, looking along the undulating blue ring" width="1243" height="746" loading="lazy" decoding="async"></a><figcaption>02 / Inside the digital installation.</figcaption></figure>
+    </div>
+  </section>
+  <details class="archive" id="boards">
+    <summary>Original project boards · 3</summary>
+    <div class="trio archive-grid">
+      <figure><a class="photo" href="../assets/cycle/page-1.webp" aria-label="Enlarge Original board with the project statement and credits"><img src="../assets/cycle/page-1.webp" alt="Original board with the project statement and credits" width="4125" height="2917" loading="lazy" decoding="async"></a><figcaption>01 / The Alienation of Technology</figcaption></figure>
+      <figure><a class="photo" href="../assets/cycle/page-2.webp" aria-label="Enlarge Original board with electronics, fabrication and final tests"><img src="../assets/cycle/page-2.webp" alt="Original board with electronics, fabrication and final tests" width="4125" height="2917" loading="lazy" decoding="async"></a><figcaption>02 / Making and testing</figcaption></figure>
+      <figure><a class="photo" href="../assets/cycle/page-3.webp" aria-label="Enlarge Original board with projection plans and New Art City views"><img src="../assets/cycle/page-3.webp" alt="Original board with projection plans and New Art City views" width="4125" height="2917" loading="lazy" decoding="async"></a><figcaption>03 / Projection and exhibition</figcaption></figure>
+    </div>
+  </details>
+</div>
+</div>
+<div class="site-detail-next-wrap"><a class="v6-next site-detail-next" href="participatory-ocean-design.html"><span>NEXT PROJECT</span><strong>Participatory Ocean Design <span aria-hidden="true">↗</span></strong></a></div>
+</main><footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-main">
+      <div class="site-footer-brand">
+        <a class="site-footer-name" href="../index.html">Rong Shi</a>
+        <span>© 2026 Rong Shi. All rights reserved.</span>
+      </div>
+      <nav class="site-footer-nav" aria-label="Footer navigation"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../research.html">Research</a><a href="../cv.html">CV</a><a href="mailto:rongshi@network.rca.ac.uk">Email</a></nav>
+    </div>
+
+    <div class="site-footer-bottom"><a href="#site-top">Back to top ↑</a></div>
+  </div>
+</footer>
+<dialog class="viewer" aria-label="Project photographs">
+  <nav aria-label="Image navigation"><button type="button" class="prev" aria-label="Previous photograph">←</button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Next photograph">→</button><button type="button" class="close" aria-label="Close viewer">Close ×</button></nav>
+  <img alt="">
+  <div class="foot"><span class="caption"></span><a target="_blank" rel="noopener">Full size ↗︎</a></div>
+</dialog>
+<script>
+(() => {
+  // Load the original exhibition in-place, with its accessible catalogue on non-WebGL devices.
+  const stage = document.querySelector('.gallery-stage');
+  const galleryFrame = document.getElementById('nac-gallery');
+  const expandGallery = document.getElementById('gallery-full');
+  const gallery3D = document.getElementById('show-link');
+  const gallery2D = document.getElementById('catalog-link');
+  const galleryNotice = stage.querySelector('.gallery-notice');
+  function hasWebGL() {
+    try {
+      const test = document.createElement('canvas');
+      const gl = test.getContext('webgl2') || test.getContext('webgl');
+      if (!gl) return false;
+      gl.getExtension('WEBGL_lose_context')?.loseContext();
+      return true;
+    } catch { return false; }
+  }
+  const supported = hasWebGL();
+  function selectGallery(link) {
+    const catalogue = link === gallery2D;
+    for (const item of [gallery3D, gallery2D]) {
+      item.setAttribute('aria-current', String(item === link));
+    }
+    galleryNotice.hidden = supported || !catalogue;
+    document.getElementById('nac-movement').hidden = catalogue;
+    document.getElementById('nac-index').hidden = !catalogue;
+    galleryFrame.title = 'The Cycle in Coevolution with Technology — New Art City ' + (catalogue ? '2D catalogue' : '3D exhibition');
+    if (galleryFrame.src !== link.href) galleryFrame.src = link.href;
+  }
+  for (const link of [gallery3D, gallery2D]) {
+    link.addEventListener('click', e => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      selectGallery(link);
+    });
+  }
+  if (!supported) selectGallery(gallery2D);
+  expandGallery.hidden = false;
+  function expand(open) {
+    stage.classList.toggle('is-expanded', open);
+    expandGallery.setAttribute('aria-expanded', String(open));
+    expandGallery.querySelector('span').textContent = open ? 'Close' : 'Expand';
+    expandGallery.focus({preventScroll:true});
+  }
+  expandGallery.addEventListener('click', () => expand(!stage.classList.contains('is-expanded')));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && stage.classList.contains('is-expanded')) expand(false);
+  });
+
+  const dialog = document.querySelector('.viewer');
+  if (!dialog.showModal) return;
+  const links = Array.from(document.querySelectorAll('a.photo'));
+  const image = dialog.querySelector('img'), count = dialog.querySelector('.count');
+  let index = 0, origin, startX;
+  function show(i) {
+    index = (i + links.length) % links.length;
+    const source = links[index];
+    image.src = source.href;
+    image.alt = source.querySelector('img').alt;
+    count.textContent = (index + 1) + ' / ' + links.length;
+    dialog.querySelector('.caption').textContent = source.parentElement.querySelector('figcaption')?.textContent || image.alt;
+    dialog.querySelector('a').href = source.href;
+  }
+  links.forEach((link, i) => link.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    origin = link;
+    show(i);
+    dialog.showModal();
+    dialog.querySelector('.close').focus();
+  }));
+  dialog.querySelector('.prev').onclick = () => show(index - 1);
+  dialog.querySelector('.next').onclick = () => show(index + 1);
+  dialog.querySelector('.close').onclick = () => dialog.close();
+  dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+  dialog.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      show(index + (e.key === 'ArrowLeft' ? -1 : 1));
+    }
+  });
+  image.addEventListener('touchstart', e => { startX = e.touches.length === 1 ? e.touches[0].clientX : null; }, {passive:true});
+  image.addEventListener('touchend', e => {
+    if (startX == null) return;
+    const delta = e.changedTouches[0].clientX - startX;
+    if (Math.abs(delta) > 55) show(index + (delta > 0 ? -1 : 1));
+    startX = null;
+  }, {passive:true});
+  dialog.addEventListener('close', () => { image.removeAttribute('src'); origin?.focus({preventScroll:true}); });
+})();
+</script>
+<script>
+(() => {
+ const lab=document.querySelector('.lab'), canvas=lab.querySelector('canvas'), ctx=canvas.getContext('2d');
+ const hold=lab.querySelector('.hold'), state=lab.querySelector('.status'), pause=lab.querySelector('.motion');
+ const tau=Math.PI*2,{sin,cos,abs,exp}=Math;
+ const water=document.createElement('canvas');water.width=320;water.height=216;
+ const w=water.getContext('2d'), pixels=w.createImageData(320,216);
+ // Draw continuous caustics in the room, independently of the LED circuit.
+ function sea(t){
+  let k=0;
+  for(let j=0;j<216;j++){
+   let y=j/216;
+   const floor=y>.75,depth=floor?(y-.75)*3:0;
+   const v=floor?4.5+depth*3:y*6;
+   for(let i=0;i<320;i++){
+    let x=i/320,u=(x-.5)*8.6/(1+depth);
+    if(!floor&&abs(x-.5)>.34)u+=(abs(x-.5)-.34)*Math.sign(x-.5)*6;
+    let a=u+.47*sin(v*1.57+t)+.2*cos(2*u+v-t*.4);
+    let b=v+.56*sin(u*1.32-t*.7)+.23*sin(2*v-u+t*.56);
+    a+=.19*sin(b*3.1+a*2.2-t*.4);b+=.13*cos(a*4.9-b+t*.8);
+    const f=sin(a*1.6+b*.55+t*.56)+cos(b*1.8-a*.75-t*.32)+.44*sin(3*b+2*a+t*.84)+.09*cos(8*a-5*b+t);
+    const n=abs(f),light=(.12+.29/(1+n*2)+.24/(1+18*n*n)+.41/(1+430*n*n)+.07*sin(b+t))*(floor?.56:(abs(x-.5)>.34?.64:1));
+    pixels.data[k++]=4+light*light*125;pixels.data[k++]=11+light*135;pixels.data[k++]=28+light*226;pixels.data[k++]=255;
+   }
+  }
+  w.putImageData(pixels,0,0);
+ }
+ function line(points,stroke,width,fill){
+  ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));
+  if(fill){ctx.closePath();ctx.fillStyle=fill;ctx.fill()}
+  if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=width;ctx.stroke()}
+ }
+ function oval(x,y,rx,ry,fill,stroke,width=1){
+  ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,tau);
+  if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=width;ctx.stroke()}
+ }
+ function point(a,h=0){
+  const z=sin(a),s=1/(1-.14*z),r=316+7*sin(6*a)+5*cos(9*a);
+  return [500+s*r*cos(a),234+s*(79*z+5*sin(4*a)-h)];
+ }
+ const segments=360,step=tau/segments;
+ function ring(start,on,phase,t){
+  let trace=[];
+  const ridge=(a)=>38+7*sin(a*7)+6*cos(a*13)+4*sin(a*61)+3*cos(a*113);
+  for(let i=0;i<segments/2;i++){
+   const a=start+i*step,b=a+step;
+   const p=point(a),q=point(b),r=point(a,ridge(a)),s=point(b,ridge(b));
+   const shine=(.5+.5*cos(3*a+t+.72*sin(45*a)+.35*cos(81*a)))**4;
+   line([p,q,s,r],null,0,'rgba(5,15,43,.68)');
+   line([p,s,r],null,0,'rgba(169,212,255,'+(.08+shine*.52)+')');
+   line([p,q,s],null,0,'rgba(75,138,220,'+(.05+.3*(.5+.5*sin(76*a+t)))+')');
+   line([r,s],'rgba(206,232,255,.75)',1.35);
+   if(i%3===0)line([p,s],'rgba(180,211,255,.22)',1);
+   trace.push(p);
+  }
+  trace.push(point(start+Math.PI));
+  line(trace,'#06102c',9);line(trace,'#66799c',2);
+  if(!on)return;
+  ctx.save();ctx.globalCompositeOperation='lighter';ctx.shadowColor='#366bff';ctx.shadowBlur=16;
+  line(trace,'#0c38c9',6);ctx.shadowBlur=6;line(trace,'#397add',2.5);
+  ctx.shadowBlur=0;
+  for(let i=0;i<trace.length-1;i++){
+   let a=start+i*step,d=((phase-a)*3%tau+tau)%tau;
+   let light=exp(-d*1.55);
+   if(light>.02){
+    ctx.globalAlpha=light;line([trace[i],trace[i+1]],'#93dfff',12);
+    line([trace[i],trace[i+1]],'#fff',4);
+    if(d<.06)oval(...trace[i],6,5,'white');
+   }
+  }
+  ctx.restore()
+ }
+ let hover=false,press=false,key=false,hit=false,pointer=false,px=765,py=485;
+ let paused=matchMedia('(prefers-reduced-motion: reduce)').matches,visible=false,raf=0,last=0,t=0,phase=0;
+ const hand=new Path2D('M 49 108 C 39 98 26 92 19 74 L 2 31 Q -2 21 6 19 Q 12 17 17 27 L 26 44 L 22 5 Q 21 -5 30 -6 Q 37 -6 39 5 L 44 36 L 45 -10 Q 45 -20 54 -20 Q 62 -19 62 -10 L 63 34 L 70 0 Q 72 -9 80 -7 Q 87 -5 85 5 L 81 43 L 90 24 Q 95 16 102 19 Q 109 22 105 32 L 98 62 Q 96 80 88 98 L 89 119 L 49 119 Z');
+ function paint(){
+  const ratio=Math.min(2,window.devicePixelRatio||1);
+  const width=Math.min(1800,Math.round(canvas.clientWidth*ratio));
+  if(!width)return;
+  if(canvas.width!==width){canvas.width=width;canvas.height=Math.round(width*.68)}
+  ctx.setTransform(width/1000,0,0,width/1000,0,0);
+  ctx.drawImage(water,0,0,1000,680);
+  const shade=ctx.createRadialGradient(490,357,65,500,332,580);
+  shade.addColorStop(0,'rgba(0,3,23,.06)');shade.addColorStop(1,'rgba(0,2,15,.87)');
+  ctx.fillStyle=shade;ctx.fillRect(0,0,1000,680);
+  line([[0,680],[160,510],[840,510],[1000,680]],'#172744',2);
+  for(const x of [160,840])line([[x,0],[x,510]],'#0a1e46',1.5);
+  for(const a of [.68,2.44,3.9,5.48]){
+   const [x,y]=point(a,35);line([[x,0],[x,y]],'#081224',2);line([[x+1,0],[x+1,y]],'#90afd2',.55)
+  }
+  ring(Math.PI,!hit,phase,t);ring(0,!hit,phase,t);
+  line([[575,307],[575,376],[571,430],[572,509],[529,535]],'rgba(9,19,43,.84)',2);
+  line([[397,564],[603,564],[603,686],[397,686]],null,0,'#0c1930');
+  line([[429,496],[571,496],[603,564],[397,564]],'#7c9eca',1.5,'#233757');
+  oval(500,534,24,10,'#050d1a','#91aacd',2);
+  ctx.save();ctx.shadowBlur=14;ctx.shadowColor='#559bff';
+  oval(500,530,12,5,hit?'#a9b5c6':'#d5fbff');ctx.restore();
+  if(!hit){
+   const wave=paused?.45:(t*1.1)%1;
+   oval(500,531,41+wave*46,14+wave*18,null,'rgba(178,220,255,'+(1-wave)+')',2);
+   oval(500,531,58,20,null,'rgba(212,237,255,.8)',1.6);
+  }
+  ctx.textAlign='center';ctx.fillStyle='#d0def5';ctx.font='18px Arial';ctx.fillText('IR  SENSOR',500,614);
+  ctx.save();ctx.translate(press||key?500:px,press||key?500:py);ctx.rotate(-.87);ctx.translate(-55,-40);
+  ctx.fillStyle=hit?'rgba(126,177,237,.74)':'rgba(125,160,214,.38)';
+  ctx.strokeStyle='#eef8ff';ctx.lineWidth=2.7;ctx.fill(hand);ctx.stroke(hand);ctx.restore();
+ }
+ function frame(now){
+  raf=0;if(!visible||paused||document.hidden)return;
+  const dt=Math.min(80,now-last);
+  if(dt>=33){last=now;t+=dt*.00037;if(!hit)phase+=dt*.00125;sea(t);paint()}
+  raf=requestAnimationFrame(frame)
+ }
+ function loop(){
+  if(visible&&!paused&&!document.hidden&&!raf)raf=requestAnimationFrame(frame);
+  pause.textContent=paused?'Play motion':'Pause motion';
+ }
+ function update(){
+  hit=hover||press||key;
+  lab.classList.toggle('active',hit);hold.setAttribute('aria-pressed',String(hit));
+  const text=hit?'Hand detected · Light off':'Sensor clear · Light on';
+  if(state.textContent!==text)state.textContent=text;
+  paint()
+ }
+ function track(e){
+  if(!e.isPrimary)return;
+  const b=canvas.getBoundingClientRect();
+  px=Math.max(40,Math.min(960,(e.clientX-b.left)*1000/b.width));
+  py=Math.max(45,Math.min(627,(e.clientY-b.top)*680/b.height));
+  hover=((px-500)/112)**2+((py-504)/97)**2<=1;update()
+ }
+ function reset(){hover=false;px=765;py=485;update()}
+ canvas.addEventListener('pointermove',track);
+ canvas.addEventListener('pointerdown',e=>{if(e.isPrimary){canvas.setPointerCapture(e.pointerId);track(e)}});
+ for(const ev of ['pointerleave','pointerup','pointercancel'])canvas.addEventListener(ev,reset);
+ hold.addEventListener('pointerdown',e=>{if(!e.isPrimary||e.button!==0)return;hold.setPointerCapture(e.pointerId);press=true;update()});
+ for(const ev of ['pointerup','pointercancel','lostpointercapture','blur'])hold.addEventListener(ev,()=>{press=false;key=false;update()});
+ for(const ev of ['keydown','keyup'])hold.addEventListener(ev,e=>{if([' ','Enter'].includes(e.key)){e.preventDefault();key=ev==='keydown';update()}});
+ hold.addEventListener('click',e=>{if(!e.detail){key=!key;update()}});
+ hold.addEventListener('contextmenu',e=>e.preventDefault());
+ pause.addEventListener('click',()=>{paused=!paused;loop()});
+ window.addEventListener('blur',()=>{press=key=false;reset()});
+ document.addEventListener('visibilitychange',loop);
+ new ResizeObserver(paint).observe(canvas);
+ new IntersectionObserver(([e])=>{visible=e.isIntersecting;loop()}).observe(canvas);
+ sea(0);update();loop()
+})();
+</script>
+</body></html>

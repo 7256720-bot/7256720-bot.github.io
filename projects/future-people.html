@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Future People — Rong Shi</title><meta name="theme-color" content="#000000">
+<meta name="description" content="Thought Experiments on the Overview Effect. Rong Shi’s teaching and prototyping work in the Royal College of Art’s Immersive Studio, September 2023.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../site-unified.css">
+<style>*{box-sizing:border-box}
+html{scroll-padding-top:86px}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:auto}
+figure,p,h1,h2,h3,dl,dd{margin:0}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid #698beb;outline-offset:4px}
+main{--rail:clamp(24px,4vw,68px);--gap:clamp(7px,.85vw,15px)}
+.wrap{max-width:1600px;margin:auto}
+.hero,.course,.chapter,.credits{padding-inline:var(--rail)}
+.hero{padding-top:14px;padding-bottom:52px}
+.topline{display:flex;justify-content:space-between;gap:18px;color:#abafbd;text-transform:uppercase;letter-spacing:.12em;font-size:11px;line-height:1.45;padding:17px 0 25px}
+.topline span+span{text-align:right}
+.hero-body{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(340px,.75fr);gap:clamp(30px,4vw,78px);align-items:center}
+.hero-text h1{font-size:clamp(34px,3.7vw,61px);font-weight:400;line-height:1.02;letter-spacing:-.065em;margin-bottom:22px}
+.summary{font-size:clamp(20px,2.1vw,31px);line-height:1.28;letter-spacing:-.035em;margin-bottom:26px;max-width:510px}
+.meta,.kicker{font-size:12px;color:#afb2c1;line-height:1.75;letter-spacing:.07em;text-transform:uppercase}
+.statement{margin-top:22px;padding-top:18px;border-top:1px solid #30313b}
+.statement p{font-size:clamp(17px,1.5vw,21px);line-height:1.38;letter-spacing:-.022em;margin-top:10px;max-width:42ch}
+.actions{display:flex;gap:24px;align-items:baseline;flex-wrap:wrap}
+.actions a,.actions button{display:inline-block;font-size:14px;line-height:1.4;margin-top:22px;padding-bottom:5px;border-bottom:1px solid #777}
+.actions :hover{color:#c9d6ff;border-color:currentColor}
+.course{border-top:1px solid #2e3038;padding-block:26px 38px}
+.course .wrap,.credits .wrap{display:grid;grid-template-columns:minmax(180px,230px) 1.1fr 1fr;gap:clamp(20px,2vw,35px)}
+.course h2,.credits h2{font-size:clamp(22px,1.75vw,26px);line-height:1.1;letter-spacing:-.04em;font-weight:400}
+.course h3,.credits h3{font-size:11px;color:#afbdd5;line-height:1.35;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+dl div{display:flex;justify-content:space-between;gap:15px;font-size:14px;line-height:1.38;border-top:1px solid #302f34;padding:7px 0}
+dd{color:#b8c1d0;text-align:right}
+.chapter{padding-block:54px 62px;border-bottom:1px solid #292a30;--accent:#abbffa;--secondary:#c3c7d0;--rule:#353642}
+.light{background:white;color:#18202b;--accent:#2e51bd;--secondary:#505c6e;--rule:#dee3ec;border-color:var(--rule)}
+.chapter-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.72fr);gap:22px 46px;align-items:end;border-bottom:1px solid var(--rule);padding-bottom:24px;margin-bottom:27px}
+.eyebrow{display:block;text-transform:uppercase;color:var(--accent);font-size:12px;letter-spacing:.115em;font-weight:700;margin-bottom:9px}
+.chapter-head h2{font-size:clamp(39px,4.5vw,64px);line-height:1.02;letter-spacing:-.055em;font-weight:400;text-wrap:balance}
+.chapter-head p,.subhead p,.credits p{font-size:clamp(16px,1.22vw,19px);line-height:1.5;color:var(--secondary);max-width:64ch}
+.subhead{display:grid;grid-template-columns:1fr 1.25fr;align-items:baseline;gap:12px 30px;margin:40px 0 20px}
+.subhead h3,.work h3{font-size:clamp(24px,2.3vw,34px);font-weight:400;letter-spacing:-.04em;line-height:1.15}
+.strip,.teach,.paired,.work-grid{display:flex;align-items:center;gap:var(--gap)}
+.strip+.strip,.work-grid+.work-grid,.teach+.strip{margin-top:var(--gap)}
+.photo{display:block;cursor:zoom-in;flex:var(--ratio) 1 0%;min-width:0;position:relative}
+.photo img{transition:filter .25s}
+.photo:hover img{filter:brightness(.9)}
+.photo:focus-visible{outline-offset:1px}
+.teach{align-items:stretch}
+.teach>.photo{flex:.75}
+.teach .stack{flex:1.45;display:grid;gap:var(--gap);grid-template-columns:1fr 1fr}
+.teach img{position:absolute;inset:0;height:100%;object-fit:cover}
+.teach{aspect-ratio:2.19}
+.caption{font-size:14px;color:var(--secondary);margin-top:11px;line-height:1.5}
+.work{margin-top:40px;padding-top:20px;border-top:1px solid var(--rule)}
+.work h3{margin-bottom:16px}
+.paired{align-items:stretch;gap:clamp(15px,2vw,36px)}
+.paired .work{flex:1;min-width:0}
+.work-grid{align-items:stretch}
+.work-grid .stack{display:grid;gap:var(--gap);flex:.74}
+.work-grid .stack img,.work-grid>.photo img{height:100%;width:100%;object-fit:cover;position:absolute;inset:0}
+.work-grid{aspect-ratio:2.25}
+.credits{padding-block:38px;--secondary:#c0c3cb}
+.credits p{font-size:15px}
+.credits p+p{margin-top:.9em}
+dialog{position:fixed;inset:0;border:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;background:#070707;color:white;padding:0;overscroll-behavior:contain}
+dialog::backdrop{background:#000d}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+html:has(dialog[open]){overflow:hidden}
+.bar{display:flex;align-items:center;gap:16px;justify-content:space-between;padding:10px max(14px,3vw);font-size:14px;line-height:1.4}
+.bar :is(a,button){min-height:44px;display:inline-flex;align-items:center;justify-content:center;min-width:44px;flex-shrink:0}
+.bar :is(a,button):hover{color:#bacdff}
+.bar small{font-size:14px;color:#b8bfd0;flex:1;font-variant-numeric:tabular-nums}
+.bar p{text-align:center;max-width:72ch}
+.arrow{font-size:26px}
+#stage{overflow:auto;display:flex;align-items:safe center;justify-content:safe center;cursor:zoom-in}
+#stage img{height:100%;object-fit:contain;flex:none}
+#stage.zoomed{cursor:zoom-out;display:block}
+#stage.zoomed img{max-width:none;width:auto;height:auto;margin:auto}
+@media(max-width:1050px){
+.hero-body{grid-template-columns:minmax(0,1.2fr) minmax(290px,.8fr);gap:28px}
+.course .wrap,.credits .wrap{grid-template-columns:1fr 1fr}
+.course h2,.credits h2{grid-column:1/-1}
+.chapter-head{grid-template-columns:1fr 1fr;gap:20px}
+}
+@media(max-width:760px){
+main{--rail:20px}
+.hero{padding:0 0 37px}
+.topline{font-size:10px;padding:16px 20px}
+.hero-body,.chapter-head,.subhead,.course .wrap,.credits .wrap{grid-template-columns:1fr}
+.hero-body{gap:20px}
+.hero-text{padding-inline:20px}
+.hero-text h1{font-size:clamp(36px,9vw,50px);margin-bottom:12px}
+.summary{margin-bottom:15px}
+.statement{margin-top:16px;padding-top:12px}
+.chapter{padding-block:36px 44px}
+.chapter-head{gap:13px;margin-bottom:18px;padding-bottom:18px}
+.chapter-head h2{font-size:clamp(36px,9vw,50px)}
+.subhead{margin:28px 0 16px}
+.teach{aspect-ratio:1.47}
+.teach .stack{display:contents}
+.teach{display:grid;grid-template-columns:1fr 1.42fr;grid-template-rows:1fr 1fr auto auto;aspect-ratio:auto}
+.teach>.photo{grid-row:span 2}
+.teach .stack .photo{aspect-ratio:1.5}
+.teach .stack .photo:nth-child(n+3){grid-column:1/-1}
+.trio{display:grid;grid-template-columns:1fr 1fr}
+.trio .photo:first-child{grid-column:span 2}
+.paired,.wide-pair{display:grid;grid-template-columns:1fr}
+.paired{gap:0}
+.work{margin-top:26px;padding-top:16px}
+.work-grid{display:grid;grid-template-columns:1fr;aspect-ratio:auto}
+.work-grid .stack{grid-template-columns:1fr 1fr}
+.work-grid .photo{aspect-ratio:1.5}
+.work-grid>.photo img{position:static;height:auto}
+.work-grid>.photo{aspect-ratio:auto}
+.bar{gap:8px;font-size:13px}
+.bar small{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.photo img{transition:none}}
+.work+.strip{margin-top:var(--gap)}
+@media(min-width:761px){
+.paired .work:first-child{flex:1.1152}
+.paired .work:last-child{flex:1.5078}
+}
+.external{display:inline-block;width:.8em;height:.8em;vertical-align:baseline;margin-left:.1em}
+ 
+.hero-text h1{margin-bottom:12px}
+.hero-text .summary{font-size:clamp(21px,1.85vw,29px);line-height:1.2;margin-bottom:18px;text-wrap:balance}
+.hero-text .meta{font-size:11px;line-height:1.6}
+.hero-text .statement{margin-top:16px;padding-top:16px}
+.hero-text .statement p{font-size:clamp(16px,1.15vw,18px);line-height:1.47;color:#d7d9e0;letter-spacing:-.009em;max-width:56ch;margin:0}
+.hero-text .kicker{font-weight:500;font-size:12px;letter-spacing:.1em;color:#bfcbef;margin:19px 0 5px}
+.hero-text .statement i{color:#fff}
+@media(min-width:761px){.hero-body{grid-template-columns:minmax(0,1.56fr) minmax(355px,1fr);gap:clamp(28px,3.25vw,60px)}}
+@media(min-width:761px) and (max-width:970px){
+.hero-body{grid-template-columns:1fr 1fr;align-items:center;gap:24px}
+.hero-body>.photo{grid-row:1;grid-column:1}
+.hero-text{display:contents}
+.hero-text .intro{grid-column:2;grid-row:1}
+.hero-text .statement{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;column-gap:24px;margin:0}
+.hero-text .statement p:first-child{grid-row:1/3}
+.hero-text .kicker{margin:0 0 5px}
+.hero-text .actions{grid-column:1/-1}
+.hero-text .actions a{margin-top:0}
+}
+#trips .screening{display:grid;grid-template-columns:minmax(0,1fr) minmax(325px,33%);gap:clamp(18px,3vw,48px);align-items:center;margin-bottom:36px}
+#trips .screening .chapter-head{display:block;margin-bottom:20px;padding-bottom:0;border:0}
+#trips .screening p{margin-top:16px;max-width:63ch}
+
+.screening iframe{display:block;width:100%;height:clamp(560px,51vw,800px);border:0}
+.screening figcaption{margin-top:12px;font-size:14px;line-height:1.45;color:#bfc1cd}
+.screening a{border-bottom:1px solid #747581;padding-bottom:3px}
+@media(max-width:800px){#trips .screening{grid-template-columns:1fr;gap:28px}.screening figure:last-child{width:min(100%,460px);margin:auto}.screening iframe{height:clamp(520px,150vw,780px)}}#instagram-film{scroll-margin-top:86px}
+ @media(min-width:801px){#trips .screening{grid-template-columns:minmax(0,1.7fr) minmax(330px,1fr)}#trips .screening iframe{height:clamp(530px,45vw,720px)}}
+ </style></head>
+<body class="site-ui site-future"><header class="site-header" id="site-top">
+  <div class="site-header-inner">
+    <a class="site-logo" href="../index.html">Rong Shi</a>
+    <nav class="site-primary-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a class="is-active" aria-current="page" href="../projects.html">Projects</a><a href="../research.html">Research</a><a href="../cv.html">CV</a></nav>
+  </div>
+</header>
+
+<div class="site-return-wrap"><a class="site-return" href="../projects.html">← All projects</a></div>
+<main><section class="hero"><div class="wrap">
+<div class="topline"><span>Design fiction · Immersive studio · 2023</span><span>Teaching assistant / Rong Shi</span></div>
+<div class="hero-body"><a class="photo" style="--ratio:1.44796" href="../assets/future-people/cabin.webp" aria-label="Enlarge image. Ozone. A performer stands inside the capsule as projected colour moves across its three windows."><img src="../assets/future-people/cabin-2100.webp" srcset="../assets/future-people/cabin-950.webp 950w, ../assets/future-people/cabin-2100.webp 2100w" sizes="(max-width:760px) 95vw, 61vw" width="3840" height="2652" alt="Ozone. A performer stands inside the capsule as projected colour moves across its three windows." fetchpriority="high" decoding="async"></a>
+<div class="hero-text"><div class="intro"><h1>Future People.</h1>
+<p class="summary">Thought Experiments on the Overview Effect</p>
+<div class="meta">Royal College of Art · Information Experience Design<br>White City, London · September 2023</div>
+</div><div class="statement">
+<p>What would it feel like to look back at Earth from a London classroom? As a teaching assistant, I helped students build a walk-in space capsule and stage short journeys using sound, moving images and live performance.</p>
+<h2 class="kicker">TouchDesigner workshop</h2>
+<p>I led <i>The Sounds of the Stratosphere</i>, where I taught students to use sound as a control signal in TouchDesigner. We used a recording from a balloon-borne infrasound sensor to animate a photograph of Earth taken at an altitude of 21 km. The image changed in sync with the sound.</p>
+</div>
+<div class="actions"><a href="#trips">Explore Trips 4.0 ↓</a><a href="#instagram-film">Instagram film ↓</a></div></div></div></div></section>
+<section class="course"><div class="wrap"><h2>Studio &amp; brief.</h2>
+<div><h3>Teaching team</h3><dl><div><dt>Nestor Pestana &amp; Barbara Brownie</dt><dd>Studio leads</dd></div><div><dt>Rong Shi</dt><dd>Teaching assistant</dd></div><div><dt>Gian Luca Amadei</dt><dd>Trips 4.0 tutor</dd></div></dl></div>
+<div><h3>Capsule prototype</h3><dl><div><dt>Timber frame and cardboard</dt><dd>230 H × 350 W × 300 D cm</dd></div><div><dt>Three screens and two speakers</dt><dd>Image and sound</dd></div><div><dt>Student-led journeys</dt><dd>5–10 minutes each</dd></div></dl></div>
+</div></section>
+<section id="teaching" class="chapter light"><div class="wrap"><header class="chapter-head"><div><span class="eyebrow">Immersive studio / Teaching</span><h2>A view of Earth</h2></div><p>Some astronauts describe a shift in perspective when they see Earth from space. Frank White called it the <i>overview effect</i>. We asked students to imagine what a passenger might feel on seeing how fragile Earth looks from above. Who shares responsibility for looking after it?</p></header>
+<div class="teach"><a class="photo" style="--ratio:0.75007" href="../assets/future-people/p2-01.webp" aria-label="Enlarge image. Rong Shi presenting to students at the Royal College of Art."><img src="../assets/future-people/p2-01-1500.webp" srcset="../assets/future-people/p2-01-720.webp 720w, ../assets/future-people/p2-01-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="2578" height="3437" alt="Rong Shi presenting to students at the Royal College of Art." loading="lazy" decoding="async"></a><div class="stack">
+<a class="photo" style="--ratio:1.33333" href="../assets/future-people/p2-02.webp" aria-label="Enlarge image. Eight planetary visualisations from Symphony of the Cosmos in the studio presentation."><img src="../assets/future-people/p2-02-1500.webp" srcset="../assets/future-people/p2-02-720.webp 720w, ../assets/future-people/p2-02-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="4032" height="3024" alt="Eight planetary visualisations from Symphony of the Cosmos in the studio presentation." loading="lazy" decoding="async"></a>
+<a class="photo" style="--ratio:1.50013" href="../assets/future-people/p2-03.webp" aria-label="Enlarge image. Students gather for a session on World View’s capsule."><img src="../assets/future-people/p2-03-1500.webp" srcset="../assets/future-people/p2-03-720.webp 720w, ../assets/future-people/p2-03-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="5615" height="3743" alt="Students gather for a session on World View’s capsule." loading="lazy" decoding="async"></a>
+<a class="photo" style="--ratio:1.50000" href="../assets/future-people/img_6881.webp" aria-label="Enlarge image. The teaching team discusses plans pinned to the studio wall."><img src="../assets/future-people/img_6881-1500.webp" srcset="../assets/future-people/img_6881-720.webp 720w, ../assets/future-people/img_6881-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="4095" height="2730" alt="The teaching team discusses plans pinned to the studio wall." loading="lazy" decoding="async"></a>
+<a class="photo" style="--ratio:1.50000" href="../assets/future-people/p2-07.webp" aria-label="Enlarge image. Rong Shi listening to a student presentation during the studio."><img src="../assets/future-people/p2-07-1500.webp" srcset="../assets/future-people/p2-07-720.webp 720w, ../assets/future-people/p2-07-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="4224" height="2816" alt="Rong Shi listening to a student presentation during the studio." loading="lazy" decoding="async"></a>
+</div></div>
+<div class="subhead"><h3>My role in the studio</h3><p>I assisted Nestor Pestana and Barbara Brownie with teaching and workshops. I presented my work on planetary sound, led a TouchDesigner workshop and helped introduce the <i>Trips 4.0</i> brief. We asked teams to decide what their passengers would see, hear and do on the journey.</p></div>
+<div class="strip trio"><a class="photo" style="--ratio:1.49986" href="../assets/future-people/p2-04.webp" aria-label="Enlarge image. A guest speaker joins the studio by video."><img src="../assets/future-people/p2-04-1500.webp" srcset="../assets/future-people/p2-04-720.webp 720w, ../assets/future-people/p2-04-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="5365" height="3577" alt="A guest speaker joins the studio by video." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.49986" href="../assets/future-people/p2-05.webp" aria-label="Enlarge image. Students ask questions during a remote talk."><img src="../assets/future-people/p2-05-1500.webp" srcset="../assets/future-people/p2-05-720.webp 720w, ../assets/future-people/p2-05-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="5275" height="3517" alt="Students ask questions during a remote talk." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.50000" href="../assets/future-people/p2-06.webp" aria-label="Enlarge image. A group gathers around an illuminated tabletop prototype."><img src="../assets/future-people/p2-06-1500.webp" srcset="../assets/future-people/p2-06-720.webp 720w, ../assets/future-people/p2-06-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="3909" height="2606" alt="A group gathers around an illuminated tabletop prototype." loading="lazy" decoding="async"></a></div>
+<p class="caption">The RCA studio collaborated with NASA on scientific ballooning, World View on capsule design and Scene Everything on set construction.</p>
+</div></section>
+<section id="build" class="chapter light"><div class="wrap"><header class="chapter-head"><div><span class="eyebrow">Physical prototyping / Workshop</span><h2>Building the capsule</h2></div><p>Using PriestmanGoode’s renderings for World View as a reference, students and tutors built a shared cabin. We cut cardboard panels to fit a timber frame and placed screens behind three circular openings.</p></header>
+<div class="strip trio"><a class="photo" style="--ratio:1.50038" href="../assets/future-people/p2-08.webp" aria-label="Enlarge image. Rong Shi and students laying out cardboard panels."><img src="../assets/future-people/p2-08-1500.webp" srcset="../assets/future-people/p2-08-720.webp 720w, ../assets/future-people/p2-08-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="3925" height="2616" alt="Rong Shi and students laying out cardboard panels." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.50019" href="../assets/future-people/p2-09.webp" aria-label="Enlarge image. Marking a panel against a timber guide."><img src="../assets/future-people/p2-09-1500.webp" srcset="../assets/future-people/p2-09-720.webp 720w, ../assets/future-people/p2-09-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="4031" height="2687" alt="Marking a panel against a timber guide." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.50000" href="../assets/future-people/p2-10.webp" aria-label="Enlarge image. Students assembling the frame on the studio floor."><img src="../assets/future-people/p2-10-1500.webp" srcset="../assets/future-people/p2-10-720.webp 720w, ../assets/future-people/p2-10-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="4224" height="2816" alt="Students assembling the frame on the studio floor." loading="lazy" decoding="async"></a></div>
+<div class="strip trio"><a class="photo" style="--ratio:1.49987" href="../assets/future-people/p2-13.webp" aria-label="Enlarge image. The timber structure standing in the studio."><img src="../assets/future-people/p2-13-1500.webp" srcset="../assets/future-people/p2-13-720.webp 720w, ../assets/future-people/p2-13-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="5686" height="3791" alt="The timber structure standing in the studio." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.50000" href="../assets/future-people/p2-12.webp" aria-label="Enlarge image. Checking the openings in the frame."><img src="../assets/future-people/p2-12-1500.webp" srcset="../assets/future-people/p2-12-720.webp 720w, ../assets/future-people/p2-12-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="5781" height="3854" alt="Checking the openings in the frame." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.50013" href="../assets/future-people/p2-11.webp" aria-label="Enlarge image. Fitting the angled cardboard panels."><img src="../assets/future-people/p2-11-1500.webp" srcset="../assets/future-people/p2-11-720.webp 720w, ../assets/future-people/p2-11-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="5573" height="3715" alt="Fitting the angled cardboard panels." loading="lazy" decoding="async"></a></div>
+<div class="subhead"><h3>Three windows, three screens</h3><p>With the lights on, the joints and edges of the set remained visible. In the dark, the three screens became the brightest objects in the room. Each team could change the view without rebuilding the cabin.</p></div>
+<div class="strip wide-pair"><a class="photo" style="--ratio:1.33333" href="../assets/future-people/img_2054.webp" aria-label="Enlarge image. The finished cardboard cabin and tables under the studio lights."><img src="../assets/future-people/img_2054-1500.webp" srcset="../assets/future-people/img_2054-720.webp 720w, ../assets/future-people/img_2054-1500.webp 1500w" sizes="(max-width:760px) 95vw, 48vw" width="4032" height="3024" alt="The finished cardboard cabin and tables under the studio lights." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.33333" href="../assets/future-people/img_2052.webp" aria-label="Enlarge image. Testing the three screens with the room lights off."><img src="../assets/future-people/img_2052-1500.webp" srcset="../assets/future-people/img_2052-720.webp 720w, ../assets/future-people/img_2052-1500.webp 1500w" sizes="(max-width:760px) 95vw, 48vw" width="4032" height="3024" alt="Testing the three screens with the room lights off." loading="lazy" decoding="async"></a></div>
+<p class="caption">Screen tests · 16 September 2023</p>
+</div></section>
+<section id="trips" class="chapter "><div class="wrap"><div class="screening"><div><header class="chapter-head"><div><span class="eyebrow">Student work / Trips 4.0</span><h2>Inside the capsule</h2></div><p>Each team scripted a five- to ten-minute journey from Earth into space. The brief invited students to work with atmospheric data, speculative interfaces or passenger rituals. Over four days of presentations, teams transformed the same cabin with sound installations, moving images, sculptural prototypes and live performance.</p></header><div class="strip wide-pair"><a class="photo" style="--ratio:1.50000" href="../assets/future-people/studio-41.webp" aria-label="Enlarge image. Passengers gather in front of the capsule before a presentation."><img src="../assets/future-people/studio-41-1500.webp" srcset="../assets/future-people/studio-41-720.webp 720w, ../assets/future-people/studio-41-1500.webp 1500w" sizes="(max-width:760px) 95vw, 50vw" width="5184" height="3456" alt="Passengers gather in front of the capsule before a presentation." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.50000" href="../assets/future-people/studio-36.webp" aria-label="Enlarge image. The audience in silhouette as the three windows light up."><img src="../assets/future-people/studio-36-1500.webp" srcset="../assets/future-people/studio-36-720.webp 720w, ../assets/future-people/studio-36-1500.webp 1500w" sizes="(max-width:760px) 95vw, 50vw" width="5184" height="3456" alt="The audience in silhouette as the three windows light up." loading="lazy" decoding="async"></a></div></div>
+ <figure id="instagram-film"><iframe src="https://www.instagram.com/p/CxgLVShC-J-/embed/?autoplay=1&amp;muted=1" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Future People on Instagram"></iframe><figcaption><a href="https://www.instagram.com/p/CxgLVShC-J-/" target="_blank" rel="noopener">Watch the original on Instagram ↗</a></figcaption></figure></div>
+
+<div class="paired">
+<section class="work"><h3>Inwards</h3><a class="photo" style="--ratio:1.11519" href="../assets/future-people/p3-07.webp" aria-label="Enlarge image. Inwards. The audience sits in blue light facing the three circular windows."><img src="../assets/future-people/p3-07-1500.webp" srcset="../assets/future-people/p3-07-720.webp 720w, ../assets/future-people/p3-07-1500.webp 1500w" sizes="(max-width:760px) 95vw, 48vw" width="2488" height="2231" alt="Inwards. The audience sits in blue light facing the three circular windows." loading="lazy" decoding="async"></a></section>
+<section class="work"><h3>Explorers</h3><a class="photo" style="--ratio:1.50780" href="../assets/future-people/p3-06.webp" aria-label="Enlarge image. Explorers. A passenger leans towards a field of stars."><img src="../assets/future-people/p3-06-1500.webp" srcset="../assets/future-people/p3-06-720.webp 720w, ../assets/future-people/p3-06-1500.webp 1500w" sizes="(max-width:760px) 95vw, 48vw" width="3382" height="2243" alt="Explorers. A passenger leans towards a field of stars." loading="lazy" decoding="async"></a></section>
+</div>
+<section class="work"><h3>Ozone</h3><div class="work-grid"><a class="photo" style="--ratio:1.50000" href="../assets/future-people/p3-03.webp" aria-label="Enlarge image. Ozone. Red and green projections cover the cabin and performer."><img src="../assets/future-people/p3-03-1500.webp" srcset="../assets/future-people/p3-03-720.webp 720w, ../assets/future-people/p3-03-1500.webp 1500w" sizes="(max-width:760px) 95vw, 62vw" width="3135" height="2090" alt="Ozone. Red and green projections cover the cabin and performer." loading="lazy" decoding="async"></a><div class="stack"><a class="photo" style="--ratio:1.50000" href="../assets/future-people/p3-04.webp" aria-label="Enlarge image. Ozone. Light falling across the performer’s clothing."><img src="../assets/future-people/p3-04-1500.webp" srcset="../assets/future-people/p3-04-720.webp 720w, ../assets/future-people/p3-04-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="3135" height="2090" alt="Ozone. Light falling across the performer’s clothing." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.50000" href="../assets/future-people/studio-84.webp" aria-label="Enlarge image. Ozone. Projected colour surrounding a striped planet in a circular display."><img src="../assets/future-people/studio-84-1500.webp" srcset="../assets/future-people/studio-84-720.webp 720w, ../assets/future-people/studio-84-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="5184" height="3456" alt="Ozone. Projected colour surrounding a striped planet in a circular display." loading="lazy" decoding="async"></a></div></div></section>
+<div class="strip "><a class="photo" style="--ratio:0.75000" href="../assets/future-people/p3-05.webp" aria-label="Enlarge image. Ozone. A ringed planet reaches across the ceiling of the cabin."><img src="../assets/future-people/p3-05-1500.webp" srcset="../assets/future-people/p3-05-720.webp 720w, ../assets/future-people/p3-05-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="3024" height="4032" alt="Ozone. A ringed planet reaches across the ceiling of the cabin." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.50000" href="../assets/future-people/studio-4.webp" aria-label="Enlarge image. Light trails extend beyond the edge of a circular screen."><img src="../assets/future-people/studio-4-1500.webp" srcset="../assets/future-people/studio-4-720.webp 720w, ../assets/future-people/studio-4-1500.webp 1500w" sizes="(max-width:760px) 95vw, 57vw" width="5184" height="3456" alt="Light trails extend beyond the edge of a circular screen." loading="lazy" decoding="async"></a></div>
+<section class="work"><h3>Space Bastille</h3><div class="work-grid"><a class="photo" style="--ratio:1.50000" href="../assets/future-people/studio-63.webp" aria-label="Enlarge image. Space Bastille. A live performance unfolds across the entrance to the cabin."><img src="../assets/future-people/studio-63-1500.webp" srcset="../assets/future-people/studio-63-720.webp 720w, ../assets/future-people/studio-63-1500.webp 1500w" sizes="(max-width:760px) 95vw, 62vw" width="5184" height="3456" alt="Space Bastille. A live performance unfolds across the entrance to the cabin." loading="lazy" decoding="async"></a><div class="stack"><a class="photo" style="--ratio:1.50080" href="../assets/future-people/p3-01.webp" aria-label="Enlarge image. Space Bastille. Visitors gather around the entrance."><img src="../assets/future-people/p3-01-1500.webp" srcset="../assets/future-people/p3-01-720.webp 720w, ../assets/future-people/p3-01-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="4693" height="3127" alt="Space Bastille. Visitors gather around the entrance." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.50000" href="../assets/future-people/studio-58.webp" aria-label="Enlarge image. Space Bastille. A red screen within a striped set."><img src="../assets/future-people/studio-58-1500.webp" srcset="../assets/future-people/studio-58-720.webp 720w, ../assets/future-people/studio-58-1500.webp 1500w" sizes="(max-width:760px) 95vw, 33vw" width="5184" height="3456" alt="Space Bastille. A red screen within a striped set." loading="lazy" decoding="async"></a></div></div></section>
+<div class="strip wide-pair"><a class="photo" style="--ratio:1.50000" href="../assets/future-people/studio-73.webp" aria-label="Enlarge image. Rong Shi and a fellow passenger holding their tickets."><img src="../assets/future-people/studio-73-1500.webp" srcset="../assets/future-people/studio-73-720.webp 720w, ../assets/future-people/studio-73-1500.webp 1500w" sizes="(max-width:760px) 95vw, 48vw" width="5184" height="3456" alt="Rong Shi and a fellow passenger holding their tickets." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.50810" href="../assets/future-people/p3-02.webp" aria-label="Enlarge image. Space Bastille. The group poses with the printed tickets."><img src="../assets/future-people/p3-02-1500.webp" srcset="../assets/future-people/p3-02-720.webp 720w, ../assets/future-people/p3-02-1500.webp 1500w" sizes="(max-width:760px) 95vw, 48vw" width="4096" height="2716" alt="Space Bastille. The group poses with the printed tickets." loading="lazy" decoding="async"></a></div>
+</div></section>
+<section id="windows" class="chapter "><div class="wrap"><header class="chapter-head"><div><span class="eyebrow">Studio documentation / Details</span><h2>Beyond the windows</h2></div><p>The circular screens gave each passenger a fixed view. Students extended the images onto the cardboard walls, the floor and the people inside, moving the scene beyond the window frames.</p></header>
+<div class="strip wide-pair"><a class="photo" style="--ratio:1.33333" href="../assets/future-people/studio-23.webp" aria-label="Enlarge image. A seated viewer watches three different images across the cabin."><img src="../assets/future-people/studio-23-1500.webp" srcset="../assets/future-people/studio-23-720.webp 720w, ../assets/future-people/studio-23-1500.webp 1500w" sizes="(max-width:760px) 95vw, 50vw" width="4032" height="3024" alt="A seated viewer watches three different images across the cabin." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.33333" href="../assets/future-people/studio-18.webp" aria-label="Enlarge image. Three luminous screens seen from inside the darkened cabin."><img src="../assets/future-people/studio-18-1500.webp" srcset="../assets/future-people/studio-18-720.webp 720w, ../assets/future-people/studio-18-1500.webp 1500w" sizes="(max-width:760px) 95vw, 50vw" width="4032" height="3024" alt="Three luminous screens seen from inside the darkened cabin." loading="lazy" decoding="async"></a></div>
+<div class="strip wide-pair"><a class="photo" style="--ratio:1.50000" href="../assets/future-people/studio-13.webp" aria-label="Enlarge image. A close view of a star field on one of the circular displays."><img src="../assets/future-people/studio-13-1500.webp" srcset="../assets/future-people/studio-13-720.webp 720w, ../assets/future-people/studio-13-1500.webp 1500w" sizes="(max-width:760px) 95vw, 40vw" width="5184" height="3456" alt="A close view of a star field on one of the circular displays." loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.77778" href="../assets/future-people/img_7490.webp" aria-label="Enlarge image. Red planets and projected textures spread across the interior walls."><img src="../assets/future-people/img_7490-1500.webp" srcset="../assets/future-people/img_7490-720.webp 720w, ../assets/future-people/img_7490-1500.webp 1500w" sizes="(max-width:760px) 95vw, 53vw" width="3520" height="1980" alt="Red planets and projected textures spread across the interior walls." loading="lazy" decoding="async"></a></div>
+</div></section>
+<section class="credits"><div class="wrap"><h2>Credits.</h2><div><h3>Immersive Studio</h3>
+<p>Royal College of Art, Information Experience Design, London, 2023.</p>
+<p>With support from Danielle Barrios-O’Neill, Sophie Clements, Angus Main, Charlotte Jarvis, Carolina Ramirez-Figueroa, David Meckin and Nirit Binyamini Ben Meir.</p></div>
+<div><h3>Trips 4.0</h3><p>Brief by Nestor Pestana and Gian Luca Amadei with Barbara Brownie and Rong Shi.</p>
+<p>Performances and installations by the participating student teams. Photographs from the studio archive and Rong Shi’s portfolio.</p>
+<div class="actions"><a href="https://www.instagram.com/p/CxgLVShC-J-/" target="_blank" rel="noopener">View on Instagram <svg class="external" aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M1 11 11 1 M2 1H11V10"/></svg></a></div></div></div></section>
+<div class="site-detail-next-wrap"><a class="v6-next site-detail-next" href="cycle.html"><span>NEXT PROJECT</span><strong>The Cycle <span aria-hidden="true"><svg class="external" aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M1 11 11 1 M2 1H11V10"/></svg></span></strong></a></div>
+</main><footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-main">
+      <div class="site-footer-brand">
+        <a class="site-footer-name" href="../index.html">Rong Shi</a>
+        <span>© 2026 Rong Shi. All rights reserved.</span>
+      </div>
+      <nav class="site-footer-nav" aria-label="Footer navigation"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../research.html">Research</a><a href="../cv.html">CV</a><a href="mailto:rongshi@network.rca.ac.uk">Email</a></nav>
+    </div>
+
+    <div class="site-footer-bottom"><a href="#site-top">Back to top ↑</a></div>
+  </div>
+</footer>
+<dialog id="viewer" aria-label="Photograph viewer"><div class="bar"><small id="counter"></small><button id="zoom">Actual size</button><a id="original" target="_blank" rel="noopener">Open HD <svg class="external" aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M1 11 11 1 M2 1H11V10"/></svg></a><button data-close>Close</button></div>
+<div id="stage"><img id="large" alt=""></div>
+<div class="bar"><button class="arrow" aria-label="Previous image" id="prev">←</button><p id="legend" aria-live="polite"></p><button class="arrow" aria-label="Next image" id="next">→</button></div></dialog>
+
+<script>(()=>{
+ const q=s=>document.querySelector(s), links=[...document.querySelectorAll('a.photo')], box=q('#viewer'), stage=q('#stage'), view=q('#large'), zoom=q('#zoom');
+ if(typeof box.showModal!=='function')return;
+ let current=0, token=0;
+ function scale(on,x=.5,y=.5){
+   stage.classList.toggle('zoomed',on);
+   zoom.textContent=on?'Fit to screen':'Actual size';
+   stage.scrollLeft=on?view.offsetWidth*x-stage.clientWidth/2:0;
+   stage.scrollTop=on?view.offsetHeight*y-stage.clientHeight/2:0;
+ }
+ function show(i){
+   current=(i+links.length)%links.length;
+   const link=links[current], img=link.querySelector('img'),id=++token;
+   view.src=img.currentSrc||img.src;view.alt=img.alt;
+   q('#counter').textContent=(current+1)+' / '+links.length;
+   q('#legend').textContent=img.alt;
+   q('#original').href=link.href;zoom.disabled=true;
+   scale(false);
+   const hd=new Image();
+   hd.onload=()=>{if(id===token){view.src=hd.src;zoom.disabled=false}};
+   hd.src=link.href;
+ }
+ links.forEach((a,i)=>a.addEventListener('click',e=>{
+  if(e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;
+  e.preventDefault();box.showModal();show(i);box.querySelector('[data-close]').focus();
+ }));
+ q('#prev').onclick=()=>show(current-1);q('#next').onclick=()=>show(current+1);
+ box.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current+(e.key==='ArrowLeft'?-1:1))}
+ });
+ zoom.onclick=()=>scale(!stage.classList.contains('zoomed'));
+ view.onclick=e=>{
+  if(zoom.disabled)return;
+  const r=view.getBoundingClientRect(),s=Math.min(r.width/view.naturalWidth,r.height/view.naturalHeight);
+  scale(!stage.classList.contains('zoomed'),.5+(e.clientX-r.x-r.width/2)/(s*view.naturalWidth),.5+(e.clientY-r.y-r.height/2)/(s*view.naturalHeight));
+ };
+ let start;
+ stage.addEventListener('touchstart',e=>{start=e.touches.length===1?e.touches[0]:null},{passive:true});
+ stage.addEventListener('touchend',e=>{
+  if(!start||stage.classList.contains('zoomed'))return;
+  const dx=e.changedTouches[0].clientX-start.clientX,dy=e.changedTouches[0].clientY-start.clientY;
+  if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*2)show(current+(dx>0?-1:1));
+  start=null;
+ },{passive:true});
+ document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+ box.onclose=()=>{token++;view.removeAttribute('src')};
+
+})();</script></body></html>

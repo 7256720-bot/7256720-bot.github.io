@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#ffffff" name="theme-color"/>
+<meta content="Coloray — interactive silverware for Le Meurice, turning dining gestures into a generative painting." name="description"/>
+<title>Coloray — Rong Shi</title>
+<link href="../style.css" rel="stylesheet"/>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../site-unified.css" rel="stylesheet"/>
+<link href="../assets/coloray/coloray-light.css" rel="stylesheet"/>
+<link rel="stylesheet" href="../hero-vimeo.css">
+<script defer src="../hero-vimeo.js"></script>
+<style>
+  .coloray-case .coloray-film-link { display:inline-block; margin-top:14px; padding-block:4px; color:#514735; font-size:13px; text-decoration:underline; text-underline-offset:4px; }
+  .coloray-case .coloray-film-link:hover { color:#121212; }
+  body.site-ui.coloray-light .coloray-spread figcaption { color:#65615b !important; font-size:clamp(12px,1vw,14px); line-height:1.5; padding-top:10px; }
+</style>
+</head>
+<body class="site-ui site-project-detail coloray-light" id="top">
+<header class="site-header" id="site-top">
+<div class="site-header-inner">
+<a class="site-logo" href="../index.html">Rong Shi</a>
+<nav aria-label="Main navigation" class="site-primary-nav">
+<a href="../index.html">Home</a>
+<a aria-current="page" class="is-active" href="../projects.html">Projects</a>
+<a href="../research.html">Research</a>
+<a href="../cv.html">CV</a>
+</nav>
+</div>
+</header>
+<main class="case-page v6-case coloray-case">
+<a class="site-return back" href="../projects.html">← All projects</a>
+<section aria-labelledby="coloray-title" class="coloray-hero">
+<div class="coloray-hero-top coloray-hero-with-video">
+<div class="coloray-hero-copy">
+<span class="coloray-eyebrow">INTERACTION DESIGN · PRODUCT DESIGN</span>
+<h1 id="coloray-title">Coloray</h1>
+<p class="coloray-lead">Interactive silverware for Le Meurice, Paris.</p>
+<p class="coloray-intro">What would a meal look like if the cutlery could paint? A camera follows each movement of the silverware. As diners eat, their gestures build up into a painting on screen.</p>
+<dl class="coloray-meta">
+<div><dt>YEAR</dt><dd>2020</dd></div>
+<div><dt>CONTEXT</dt><dd>Le Meurice · Paris</dd></div>
+<div><dt>DESIGN WORK</dt><dd>Concept development, interaction design, customised silverware and prototype testing</dd></div>
+<div><dt>TECHNICAL APPROACH</dt><dd>Camera-based tracking, Processing and AI object recognition</dd></div>
+</dl>
+<a class="coloray-film-link" href="https://youtu.be/qcag4iwWhxw" target="_blank" rel="noopener">Watch the demonstration on YouTube ↗</a>
+</div>
+<figure class="coloray-hero-media"><div class="vimeo-hero coloray-hero-video" data-vimeo="1255069903">
+<img class="vimeo-still" alt="" src="../assets/coloray/coloray-hero-poster.webp">
+<iframe title="Coloray" tabindex="-1" src="https://player.vimeo.com/video/1255069903?autoplay=1&amp;muted=1&amp;loop=1&amp;playsinline=1&amp;autopause=0&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1&amp;controls=0&amp;background=1" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<a class="vimeo-open" hidden href="https://vimeo.com/1255069903" target="_blank" rel="noopener">Watch on Vimeo ↗</a></div></figure></div>
+<div aria-label="The three stages of the Coloray experience" class="coloray-process">
+<div><span>01</span><strong>Capture</strong><small>Observe silverware movement</small></div>
+<div><span>02</span><strong>Record</strong><small>Translate movement into brush strokes</small></div>
+<div><span>03</span><strong>Generate</strong><small>Create a painting after the meal</small></div>
+</div>
+</section>
+<section class="coloray-chapter" id="research">
+<header class="coloray-chapter-head">
+<h2>Research &amp; Dining Personas</h2>
+<p>I looked at what brought people to Le Meurice and how they moved at the table. A couple might offer each other a bite. A family might share a dish or raise a toast. At a business dinner, familiarity could change how formally people behaved. I wanted the little differences between these meals to leave a visible trace.</p>
+</header>
+<div class="coloray-spread-stack">
+<figure class="case-image coloray-spread"><img alt="Original research spread showing Le Meurice location, restaurant identity, reviews, tableware references and human research" decoding="async" loading="lazy" src="../assets/coloray/research-context-and-diner-study.webp"/><figcaption>Couples accounted for 45.87% of the travellers in the sample. Families and friends accounted for another 39.53%.</figcaption></figure>
+<figure class="case-image coloray-spread"><img alt="Original persona spread showing couples, family and business diners together" decoding="async" loading="lazy" src="../assets/coloray/dining-personas.webp"/><figcaption>The three scenarios follow a couple on a date, a mother and son who rarely eat together, and a designer hosting clients.</figcaption></figure>
+</div>
+</section>
+<section class="coloray-chapter" id="design">
+<header class="coloray-chapter-head">
+<h2>Design Concept &amp; Development</h2>
+<p>I chose to record gestures people already make during a meal. Switching from a fork to a spoon changes the brush on screen. The spray of colour in each stroke came from the ceiling mural at Le Meurice, and the palette drew on the warm gold, silver and white of the table settings.</p>
+</header>
+<div class="coloray-spread-stack">
+<figure class="case-image coloray-spread"><img alt="Original design spread showing design core, design goal, technology, storyboard and the capture-record-generate workflow" decoding="async" loading="lazy" src="../assets/coloray/design-concept-and-interaction.webp"/><figcaption>The storyboard follows the first movement of the cutlery through to the finished painting.</figcaption></figure>
+<figure class="case-image coloray-spread"><img alt="Original design spread showing brush colour and stroke experiments alongside silverware references, sketches and paper models" decoding="async" loading="lazy" src="../assets/coloray/brush-and-silverware-design.webp"/><figcaption>I tested the pattern on paper models of the handles and varied the mix of strokes to reflect how often each utensil was used.</figcaption></figure>
+</div>
+</section>
+<section class="coloray-chapter" id="system">
+<header class="coloray-chapter-head">
+<h2>System Exploration &amp; Prototyping</h2>
+<p>Metal interfered with the Hall sensor in my first setup, which also used infrared to measure distance. A wireless gyroscope was too bulky for a handle. A camera could pick up a pink coral inlay, but colour alone could only distinguish a few tools. I chose camera-based object recognition so that the system could tell all five pieces of silverware apart.</p>
+</header>
+<div class="coloray-spread-stack">
+<figure class="case-image coloray-spread"><img alt="Original system exploration spread showing Hall and infrared sensors, wireless gyroscope, colour recognition, device layouts, summary and practical tests" decoding="async" loading="lazy" src="../assets/coloray/system-exploration-and-tests.webp"/><figcaption>Three early tests used a magnet in the handle, a wireless motion sensor and a colour marker.</figcaption></figure>
+<figure class="case-image coloray-spread"><img alt="Original final concept spread showing AI object recognition, product making and model testing, and Processing coding logic" decoding="async" loading="lazy" src="../assets/coloray/recognition-making-and-coding.webp"/><figcaption>I trained the system on images of the cutlery. In Processing, the utensil selects the brush and its coordinates guide the stroke. Gently shaking a knife let me check where the tracking needed to be smoother.</figcaption></figure>
+</div>
+</section>
+<section class="coloray-chapter" id="outcome">
+<header class="coloray-chapter-head">
+<h2>Final Testing &amp; Outcome</h2>
+<p>I compared three tests. With the main course, the knife and fork drew two paths at once. For soup, I followed the spoon alone. The smaller dessert fork added a different stroke. I saved the image after each course to see how the marks changed with the cutlery.</p>
+</header>
+<div class="coloray-spread-stack">
+<figure class="case-image coloray-spread"><img alt="Original final testing spread showing main course, soup and dessert tests, final silverware and proposed next step" decoding="async" loading="lazy" src="../assets/coloray/final-testing-and-next-step.webp"/><figcaption>The next question is how to trace a gesture shared between diners, such as passing food across the table.</figcaption></figure>
+</div>
+</section>
+<div class="site-detail-next-wrap">
+<a class="v6-next site-detail-next" href="future-people.html"><span>NEXT PROJECT</span><strong>Future People <span aria-hidden="true">↗</span></strong></a>
+</div>
+</main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<div class="site-footer-main">
+<div class="site-footer-brand">
+<a class="site-footer-name" href="../index.html">Rong Shi</a>
+<span>© 2026 Rong Shi. All rights reserved.</span>
+</div>
+<nav aria-label="Footer navigation" class="site-footer-nav"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../research.html">Research</a><a href="../cv.html">CV</a><a href="mailto:rongshi@network.rca.ac.uk">Email</a></nav>
+</div>
+<div class="site-footer-bottom"><a href="#site-top">Back to top ↑</a></div>
+</div>
+</footer>
+<script src="../script.js"></script>
+</body>
+</html>

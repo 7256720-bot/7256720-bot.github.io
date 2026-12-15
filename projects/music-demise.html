@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-offline>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14120f">
+  <title>The Grave of Symphony — Rong Shi</title>
+  <base href="../interactive/grave-of-symphony/">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="project.css">
+  <style>
+    .case-note .note-copy p + p { margin-top: .85em; }
+    .case-note .prototype-film { display:inline-block; margin-top:8px; color:var(--brass); text-decoration:underline; text-underline-offset:4px; }
+    .case-note .timbre-key { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:16px; margin:0 0 clamp(24px,3vw,42px); }
+    .timbre-key > div { border-top:1px solid var(--line); padding-top:12px; }
+    .timbre-key dt { margin-bottom:8px; font:400 clamp(21px,2vw,26px)/1.1 var(--serif); color:var(--brass); }
+    .timbre-key dd { margin:0 0 5px; font:400 13px/1.5 var(--sans); color:var(--muted); }
+    .timbre-key dd span { color:var(--ink); }
+    @media(max-width:1040px) { .case-note .timbre-key { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+    @media(max-width:700px) {
+      .case-note .timbre-key { grid-template-columns:1fr; gap:9px; }
+      .timbre-key > div { display:grid; grid-template-columns:33% 1fr; }
+      .timbre-key dt { grid-column:1; grid-row:1; }
+      .timbre-key dd { grid-column:2; }
+      .timbre-key dd:first-of-type { grid-row:1; }
+    }
+  </style>
+</head>
+<body class="project-edition">
+  <header class="masthead project-header">
+    <div class="portfolio-nav"><a href="../../index.html">Rong Shi</a><span aria-hidden="true"></span><a href="../../projects.html">← Projects</a></div>
+    <a class="story-link" href="../../projects/music-demise.html#project-notes">Project notes</a>
+  </header>
+    <section class="cover" id="overview" aria-label="Project overview">
+      <div class="cover-art"><img src="assets/grave-cover.jpg" alt="A wooden cross with paper remnants hanging from its horizontal beam." fetchpriority="high"></div>
+      <div class="cover-copy">
+        <p class="medium">Web design · Information experience design</p>
+        <h1>The Grave<br><em>of</em> Symphony</h1>
+        <p class="description">What happens to the traces we leave online after we die? In 2018, I found the everyday posts of a young woman who had died. Her words were still there. I wondered who could decide when they should disappear.</p>
+        <p class="description process">Describe your voice, whistle, nasal tone, cry and heartbeat. Each choice brings one of fifteen recordings into the orchestra. AI can balance their volumes as they play. When the last sound fades, give the piece a gravestone or let it burn.</p>
+        <div class="home-actions"><button class="btn primary" data-go="choose">Make your symphony</button><button class="link" data-go="archive">Visit the graveyard</button></div>
+      </div>
+    </section>
+  <section class="interactive-screen" id="experience" aria-label="Interactive symphony">
+    <header class="masthead experience-header">
+      <span class="performance-label">The performance</span>
+      <button id="menuBtn" aria-label="Performance navigation" aria-expanded="false" aria-controls="menu">Menu <i></i></button>
+      <nav id="menu" aria-label="Performance navigation" hidden><button data-go="choose">Compose</button><button data-go="archive">Graveyard</button><a class="story-link" href="../../projects/music-demise.html#project-notes">Project notes ↓</a></nav>
+    </header>
+    <main id="stage" tabindex="-1" aria-label="Performance stage"></main>
+  </section>
+  <article class="case-notes" id="project-notes" aria-labelledby="notes-heading">
+    <h2 id="notes-heading">Project notes</h2>
+    <section class="case-note">
+      <div class="note-copy"><h3>The starting point</h3><div><p>In August 2018, I read a young woman’s Weibo posts after her death. Her accounts of everyday life at university felt so familiar that I could imagine writing them myself. I made an empathy map to set my own reactions alongside what I heard others say. In a focus group, we explored what else a person might leave behind online.</p><p>In <em>Homo Deus</em>, Yuval Noah Harari describes the pursuit of immortality. Reading it, I began to wonder whether the ability to disappear might itself become a luxury.</p></div></div>
+      <figure><a href="../../assets/new/music-2.webp" target="_blank" rel="noopener"><img src="../../assets/new/music-2.webp" width="2000" height="750" loading="lazy" alt="Background research and concept development"></a></figure>
+    </section>
+    <section class="case-note">
+      <div class="note-copy"><h3>An incomplete orchestra</h3><p>A person’s voice is easy to recognise. What about their whistle, their nasal tone, a cry or a heartbeat? I asked visitors to describe these sounds from memory. A clear voice takes the violin’s seat. The seats left empty stand for everything these fragments cannot tell us about a person.</p></div>
+      <figure><a href="../../assets/new/music-3.webp" target="_blank" rel="noopener"><img src="../../assets/new/music-3.webp" width="2000" height="750" loading="lazy" alt="Interaction workflow from sound selection to the final decision"></a></figure>
+    </section>
+    <section class="case-note">
+      <div class="note-copy"><h3>Five recordings, one performance</h3><p>I paired fifteen sounds with fifteen orchestral recordings. The five you choose begin together and end at their own pace. AI balance uses a model trained on these recordings to recognise overlapping sounds and gently lower competing parts. Switch it off at any point to hear the original mix. The melodies, pitch and timing stay the same.</p></div>
+      <dl class="timbre-key" aria-label="Sound choices and their instruments">
+        <div><dt>Voice</dt>
+          <dd>Clear → <span>Violin</span></dd>
+          <dd>Gentle → <span>Viola</span></dd>
+          <dd>Strong → <span>Cello</span></dd>
+          <dd>Deep → <span>Double bass</span></dd>
+        </div>
+        <div><dt>Whistle</dt>
+          <dd>Short → <span>Piccolo</span></dd>
+          <dd>Long → <span>Flute</span></dd>
+        </div>
+        <div><dt>Nasal tone</dt>
+          <dd>Shallow → <span>Oboe</span></dd>
+          <dd>Normal → <span>Clarinet</span></dd>
+          <dd>Deep → <span>Bassoon</span></dd>
+        </div>
+        <div><dt>Cry</dt>
+          <dd>Softly → <span>French horn</span></dd>
+          <dd>Heartbroken → <span>Trumpet</span></dd>
+          <dd>Howling → <span>Trombone</span></dd>
+          <dd>Lowly → <span>Tuba</span></dd>
+        </div>
+        <div><dt>Heartbeat</dt>
+          <dd>Fast → <span>Timpani</span></dd>
+          <dd>Slow → <span>Other percussion</span></dd>
+        </div>
+      </dl>
+      <figure><a href="../../assets/new/music-4.webp" target="_blank" rel="noopener"><img src="../../assets/new/music-4.webp" width="2000" height="750" loading="lazy" alt="Wireframes and the mapping of sounds to instruments"></a></figure>
+    </section>
+    <section class="case-note">
+      <div class="note-copy"><h3>The last sound</h3><div><p>For a while, one instrument may play alone. After it falls silent, the listener decides what should happen to the piece. A kept performance becomes a gravestone in this browser. Select its stone to hear it again or leave applause. Its maker can return and burn it.</p><a class="story-link prototype-film" href="https://youtu.be/bPOidl2O1V4" target="_blank" rel="noopener">Watch the original prototype on YouTube ↗</a></div></div>
+      <figure><a href="../../assets/new/music-5.webp" target="_blank" rel="noopener"><img src="../../assets/new/music-5.webp" width="2000" height="750" loading="lazy" alt="Scenario showing the web experience in use"></a></figure>
+    </section>
+  </article>
+  <footer><a class="story-link" href="../../projects.html">← All projects</a><a class="story-link" href="../../projects/music-demise.html#overview">Back to overview ↑</a></footer>
+  <script src="tracks.js"></script><script src="stage-map.js"></script><script src="contours.js"></script><script src="timbres.js"></script><script src="chamber.js"></script><script src="mix-profiles.js"></script><script src="project.js"></script><script src="app.js"></script>
+</body>
+</html>

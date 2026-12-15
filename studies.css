@@ -1,0 +1,232 @@
+/* Match the introductory spread, light process chapters and dark documentation of Breathing Light. */
+body.project40{--gap:clamp(14px,1.7vw,28px);--row:clamp(28px,3.5vw,62px);--cap:min(66svh,820px);--edge:clamp(24px,4vw,68px);line-height:1.45}
+.project40 :where(h1,h2,h3,h4,p,ul,dl,dd,figure){margin:0}
+.project40 :where(section,article,iframe,div){scroll-margin-top:calc(var(--site-header-height) + 12px);min-width:0}
+.project40 img[hidden]{display:none!important}
+.project40 main figure>img,.project40 main figure>a>img,.project40 main video{display:block;width:auto;max-width:100%;height:auto;max-height:var(--cap);margin-inline:auto;object-fit:contain}
+.project40 .hero-photo{background:none}
+.project40 .hero-photo img{display:block;width:100%;max-height:min(72svh,900px);margin:auto;object-fit:cover;aspect-ratio:1.4}
+.project40 .hero-photo.fullgame img{aspect-ratio:8/5;object-fit:contain;width:auto;max-width:100%;height:auto}
+.project40 .hero-photo.fullgame a{display:block}
+.project40 .hero-text h1{white-space:normal;text-wrap:balance;line-height:1.03!important}
+.project40 .hero-text:has(.subtitle) h1{margin-bottom:6px}
+.project40 .hero-text .subtitle{font-size:clamp(20px,1.9vw,31px);line-height:1.18;letter-spacing:-.03em;margin-bottom:24px;color:#c3c5ce}
+.project40 .hero-text .meta{font-size:clamp(12px,.9vw,14px);letter-spacing:.045em;line-height:1.74;color:#b8bbca}
+.project40 .hero-text .meta a,.project40 .inlineLink,.project40 main .prose a,.project40 .pj-process a,.project40 .instructions a,.project40 .gamebar a,.project40 .pdf-action{text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 50%,transparent);text-underline-offset:.21em}
+.project40 .topline{font-size:12px;letter-spacing:.092em}
+.project40 .topline>span:last-child{text-align:right}
+.under-the-moon .hero-text h1{font-size:clamp(32px,3.35vw,52px)!important;letter-spacing:-.055em}
+.under-the-moon .hero-text .summary{font-size:clamp(20px,1.7vw,27px);margin-bottom:21px}
+.under-the-moon .hero-text .statement p{font-size:clamp(16px,1.29vw,20px)}
+.enceladus .hero-photo img{aspect-ratio:1.48;object-position:54% center}
+.project40 h3,.project40 .pj-pair strong,.project40 h4{font-size:clamp(21px,1.9vw,30px);line-height:1.14;font-weight:500;letter-spacing:-.04em}
+.project40 .outcome-inner,.project40 .recognition-inner{max-width:1600px;margin:auto}
+.project40 .photoBand,.project40 .modelBand{padding-block:12px clamp(36px,5vw,78px);background:black}
+.project40 .metro-title{margin:0 0 20px}
+.project40 .outcome .metro-title h3{font-weight:400;font-size:clamp(26px,2.65vw,42px);letter-spacing:-.05em}
+.project40 .metro-title p{color:#a8afbd;font-size:14px}
+.project40 .outcome{background:#08090d}
+.project40 .outcome .chapter{padding-top:0;border:0;padding-bottom:0}
+.project40 .recognition-column li :is(strong,span){font-size:clamp(14px,1.04vw,17px)}
+.project40 .paper40{background:#fff;--ink:#18202b;--blue:#2e51bd;--muted:#586273;--line:#dee3ec;color:var(--ink);color-scheme:light}
+body.project40 .paper40 .chapter-head{border-color:var(--line)!important}
+body.project40 .paper40 .chapter-head h2{color:var(--ink)!important}
+body.project40 .paper40 .chapter-head p{color:var(--muted)!important}
+.project40 :is(.paper40,.documentation) p{font-size:clamp(16px,1.23vw,19px);line-height:1.49;color:var(--muted)}
+.project40 .documentation{--muted:#c1c4cc;--line:#303137}
+.project40 .documentation .chapter-head p{color:#c1c4cc!important}
+.project40 .chapter-head h2{text-wrap:balance}
+.project40 .chapter-head p{max-width:68ch}
+.project40 .chapter p+p,.project40 .chapter h3+p,.project40 h4+p,.project40 h3+.copy{margin-top:12px}
+.project40 figcaption,.project40 main .note,.project40 main .smallcap,.project40 main .pj-process{font:400 clamp(14px,1vw,16px)/1.45 Arial,Helvetica,sans-serif;letter-spacing:0;color:var(--muted);margin:11px 0 0}
+.project40 .photoBand figcaption{color:#b1b4be}
+.project40 .duo,.project40 .pj-pair,.project40 .twocol,.project40 .shelf,.project40 .essayPair,.project40 .trio,.project40 .zones,.project40 .storylines,.project40 .portraits,.project40 .process40,.project40 .pairedText,.project40 [id=flyby],.project40 .minor,.project40 .note-grid,.project40 .mechanics,.project40 .overview,.project40 .look,.project40 .twilight,.project40 .twilight-prints,.project40 .history-body,.project40 .history-info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--row) var(--gap);align-items:start}
+.project40 :is(.trio,.zones,.storylines,.process40){grid-template-columns:repeat(3,minmax(0,1fr))}
+.project40 .portraits{grid-template-columns:repeat(4,minmax(0,1fr))}
+.project40 figure{min-width:0}
+.project40 figure img:not([hidden]){cursor:zoom-in}
+.project40 :is(.essayPair article,.storylines article) figure{margin-bottom:20px}
+.project40 :is(.shelf,.essayPair,.process40) article,.project40 .shelf>div{border-top:1px solid var(--line);padding-top:20px}
+.project40 .origins article{border:0;padding-top:0}
+.project40 .tag{font-size:12px;text-transform:uppercase;letter-spacing:.09em;margin-bottom:10px;color:var(--blue);font-weight:700}
+.project40 :is(.pairedText,[id=flyby],.overview,.twilight){align-items:center;gap:var(--row);grid-template-columns:minmax(0,1.5fr) minmax(275px,1fr)}
+.project40 .pairedText{grid-template-columns:minmax(0,1fr) minmax(260px,.82fr)}
+.project40 .pairedText .inlineLink{display:inline-block;margin-top:20px;font-size:14px;color:var(--blue)}
+.project40 .mechanics{grid-template-columns:1fr 1.72fr;align-items:center}
+.project40 .mechanics video{width:100%;max-width:500px}
+.project40 :is(.duo,.trio,.essayPair,.twocol,.pairedText,.pj-pair,.storylines,.look,.lightstage,.mechanics,[id=flyby],.overview,.zones,.shaft,.note,.visit40,.process40)+:is(.duo,.trio,.essayPair,.twocol,.pairedText,.pj-pair,.look,.portraits,.shelf,.minor,.feature,.horizon,.zones,.shaft,.twilight,.process40,.note-grid,.reading40){margin-top:var(--row)}
+.project40 .feature img{max-height:70svh}
+.project40 .feature figcaption,.project40 .horizon figcaption{text-align:center}
+.project40 .reading40{margin-top:var(--row);padding-top:28px;border-top:1px solid #333}
+.project40 .reading40:first-child{padding:0;margin:0;border:0}
+.project40 .reading40 ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 var(--row);margin-top:24px}
+.project40 .reading40 a{display:block;padding:16px 0;border-top:1px solid #36373c}
+.project40 .reading40 span{display:block;color:#a9afbe;font-size:14px;margin-bottom:5px}
+.project40 .reading40 b{font-size:17px;font-weight:400}
+.project40 .reading40 a:hover b,.project40 .siblings a:hover{text-decoration:underline;text-underline-offset:.2em}
+.project40 .siblings{margin:auto;padding:38px 0;max-width:1600px;width:calc(100% - var(--edge)*2);display:flex;align-items:baseline;gap:20px;justify-content:space-between;border-top:1px solid #292a30}
+.project40 .siblings span{font-size:14px;color:#a9afbe}
+.project40 .siblings div{display:flex;gap:10px 2.4vw;flex-wrap:wrap}
+.project40 .siblings a{font-size:clamp(18px,1.9vw,27px);letter-spacing:-.04em}
+.project40 .instructions,.project40 .gamebar,.project40 .pj-switchbar{display:flex;align-items:center;justify-content:space-between;gap:12px 25px;flex-wrap:wrap}
+.project40 .instructions p,.project40 .gamebar a,.project40 .instructions a{font-size:15px;line-height:1.5;color:#bec3d0}
+.project40 .instructions p{max-width:84ch}
+.project40 .instructions{margin-top:15px}
+.project40 iframe{display:block;width:100%;border:0}
+#balance{height:min(65svh,760px);min-height:min(390px,74svh);background:#0a0a0e}
+.modelBand .chapter-head{align-items:center}
+.modelBand .chapter-head p{font-size:17px;line-height:1.5}
+.project40 #game{padding-bottom:34px}
+.project40 :is(.gamebar,#game .instructions){width:calc(100% - 2 * var(--edge));max-width:1600px;margin-inline:auto}
+.project40 .gamebar{border-top:1px solid #2a2b30;padding-block:24px}
+.project40 .gamebar h2{font-size:clamp(24px,2.75vw,40px);line-height:1.12;font-weight:400;letter-spacing:-.05em}
+.project40 iframe#play{height:calc(100svh - var(--site-header-height) - 16px);max-height:1050px;background:#060810;scroll-margin-top:calc(var(--site-header-height) + 4px)}
+.project40 .pj-pair figcaption{margin-top:16px}
+.project40 .pj-pair figcaption>span{display:block;font-size:clamp(16px,1.25vw,19px);line-height:1.48}
+.project40 .pj-pair figcaption strong{display:block;margin-bottom:8px;color:var(--ink)}
+.project40 .pj-pair .act-line{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#2e51bd;margin-bottom:8px;font-size:14px}
+.project40 .pj-pair figcaption strong+span{margin-top:6px}
+.project40 .pj-process{border-top:1px solid var(--line);padding-top:14px;margin-top:28px}
+.project40 .note-grid{margin-top:28px}
+.project40 .pj-switchbar{margin-bottom:20px}
+.project40 .pj-switchbar button,.project40 #mist button,.project40 .spectrumbar button{border:1px solid #464a54;background:transparent;font-size:14px;padding:10px 16px;color:#f2f2f2}
+.project40 .pj-switchbar small{color:#b7bdc8;font-size:14px}
+.project40 .pj-switchbar button[aria-pressed=true]{background:#fff;color:#15181d;border-color:#fff}
+.project40 .pj-finish{width:min(100%,calc(151.8svh + var(--gap)));grid-template-columns:1122fr 2103fr;margin-inline:auto}
+.project40 .pj-finish img{width:100%;height:auto;max-height:none;background:none}
+.project40 .early img{width:auto;max-height:52svh}
+.project40 .lightstage{background:#030406}
+#plume,#spectra{width:100%;display:block;height:min(48vw,54svh,670px);background:#050608}
+#spectra{height:min(32vw,42svh,520px)}
+.project40 #mist .controls,.spectrumbar{display:flex;align-items:center;gap:2vw;padding:20px 0;border-top:1px solid #292b31;font-size:14px;flex-wrap:wrap}
+.project40 #mist .control{flex:1}
+.project40 #mist label{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px}
+.project40 #mist input,.spectrumbar input{width:100%;min-width:35px;accent-color:#d8dbe5;display:block;cursor:pointer}
+.project40 .spectrumbar{padding-inline:20px}
+.spectrumbar input{flex:1;accent-color:#e4b981}
+#mist{margin-bottom:var(--row)}
+.project40 .minor,.project40 .look{grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);align-items:start;gap:20px var(--row);margin-bottom:24px}
+.project40 .minor,.project40 .look+.look{border-top:1px solid var(--line);padding-top:26px}
+.project40 .minor+.duo,.project40 .minor+.trio{margin-top:24px}
+.project40 .chapter .minor p,.project40 .look p{margin-top:0}
+.project40 .look p{margin-top:12px}
+.under-the-moon .look .trio,.project40 .portraits{gap:12px}
+.project40 .look img{max-height:53svh}
+.project40 .overview .terrain{position:relative;width:min(100%,80svh);margin:auto}
+.project40 .terrain>img{display:block;width:100%;height:auto;max-height:65svh}
+.project40 .pins a,.project40 .legend span,.project40 .zones h4 span{width:27px;height:27px;display:inline-grid;place-items:center;border-radius:50%;font:500 14px Arial;background:#fff;color:#18202b;box-shadow:0 2px 14px #0003}
+.project40 .pins a{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%)}
+.project40 .legend{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.project40 .legend a,.project40 .zones h4{display:flex;align-items:center;gap:10px}
+.project40 .legend span,.project40 .zones h4 span,.project40 .pins a:hover{background:#203048;color:#fff;box-shadow:none;flex-shrink:0}
+.project40 .zones h4,.project40 .storylines h3{margin-top:18px}
+.project40 .zones h4{font-size:22px}
+.project40 .twilight{grid-template-columns:.92fr 1.38fr;border-top:1px solid var(--line);padding-top:var(--row)}
+.project40 .twilight-prints{gap:10px}
+.project40 .twilight-prints figure img{max-height:69svh}
+.project40 .twilight-prints figcaption{text-align:center}
+.project40 .pdf-action{display:inline-block;margin-top:20px;color:#2e51bd;font-size:16px}
+.project40 .history,.project40 .credits{margin-top:var(--row)}
+.project40 .history-body{grid-template-columns:1fr 2fr;gap:var(--row)}
+.project40 .history-info h4{margin-bottom:14px;font-size:22px}
+.project40 .history-info ul,.project40 .credits ul{padding:0;list-style:none;font-size:16px;color:#b8bfca}
+.project40 .history-info li{margin-top:7px}
+.project40 .credits{border-top:1px solid var(--line);padding-top:30px}
+.project40 .credits ul{display:flex;gap:8px 36px;flex-wrap:wrap;margin-top:14px}
+.project40 .moon-model{--model-height:min(67svh,810px)}
+.project40 .visit40{max-width:min(100%,145svh);margin:auto}
+.project40 .visit40 img{max-height:57svh}
+#enlarge40{background:#08090b;border:0;padding:0;width:100vw;height:100svh;max-height:100svh;max-width:100vw;color:#fff;margin:0}
+#enlarge40::backdrop{background:black}
+#enlarge40[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+.art40{overflow:auto;overscroll-behavior:contain;display:flex}
+.art40 img{margin:auto;max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain;cursor:zoom-in;flex-shrink:0}
+.art40.large img{cursor:zoom-out;max-width:none;max-height:none;width:max(1440px,125vw)}
+.gallerytools,.gallerytools>div{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.gallerytools{padding:12px 4vw 18px;font-size:14px;justify-content:space-between;border-top:1px solid #2c2e32}
+.gallerytools button{border:0;padding:10px 5px;background:none;color:white;font:inherit}
+#cap40{color:#c8cbd0;max-width:64ch}
+html:has(#enlarge40[open]){overflow:hidden}
+@media(min-width:1081px) and (max-height:795px){.project40 .hero-text .summary{font-size:clamp(19px,1.58vw,25px);margin-bottom:17px}.project40 .hero-text .statement p{font-size:17px}.project40 .hero-text .statement{margin-top:16px;padding-top:14px}.project40 .hero-text .subtitle{margin-bottom:16px}.project40 .hero-photo img{max-height:71svh}.project40 .hero{padding-top:0;padding-bottom:38px}.project40 .topline{padding-block:10px 19px}}
+@media(max-width:1080px){.project40 .twilight,.project40 .overview{grid-template-columns:1fr 1fr;gap:25px}.project40 .legend{grid-template-columns:1fr;gap:9px}.project40 .storylines,.project40 .zones{grid-template-columns:1fr 1fr}.project40 .hero-text .summary{font-size:20px;margin-bottom:18px}.project40 .hero-text .statement p{font-size:17px}.project40 .hero-photo img{aspect-ratio:1.15}.project40 .hero-photo.fullgame img{aspect-ratio:auto}.project40.enceladus .hero-photo img{aspect-ratio:1.46}.project40 .history-body{grid-template-columns:1fr 1.6fr}}
+@media(max-width:760px){
+ .project40{--edge:20px;--gap:14px;--row:32px}
+ .project40 .topline{display:grid;gap:5px;font-size:12px;line-height:1.45;letter-spacing:.065em}
+ .project40 .topline>span:last-child{text-align:left}
+ .project40 .hero-text h1,.project40.under-the-moon .hero-text h1{font-size:clamp(32px,8.7vw,46px)!important;line-height:1.04!important;text-wrap:pretty}
+ .project40 .hero-photo img,.project40.enceladus .hero-photo img{aspect-ratio:auto;width:auto;max-width:100%;max-height:62svh;object-fit:contain}
+ .project40 .hero-text .meta{font-size:12px;letter-spacing:.01em}
+ .project40 .hero-text .statement p{font-size:18px}
+ .project40 .subtitle{margin-bottom:19px}
+ .project40 .chapter-head h2{font-size:clamp(34px,8.7vw,46px)}
+ .project40 :is(.shelf,.essayPair,.storylines,.process40,.pairedText,[id=flyby],.minor,.note-grid,.mechanics,.overview,.look,.twilight,.history-body,.reading40 ul){grid-template-columns:1fr}
+ .project40 .minor,.project40 .look{gap:12px}
+ .project40 .minor,.project40 .look+.look{padding-top:20px}
+ .project40 .portrait-strip-title p{margin-top:8px}
+ .project40 .legend{grid-template-columns:1fr 1fr;gap:12px;font-size:14px}
+ .project40 .twilight-prints,.project40 .visit40,.project40 .look .trio{gap:6px}
+ .project40 .look img{max-height:46svh}
+ .project40 .instructions p{font-size:15px}
+ .project40 .siblings{display:block}
+ .project40 .siblings div{margin-top:12px;column-gap:22px}
+ .project40 .gamebar{padding-block:16px}
+ .project40 .gamebar h2{font-size:22px}
+ .project40 .gamebar a{font-size:14px}
+ .project40 #balance{height:min(66svh,530px)}
+ .project40 .spectrumbar{padding:14px;gap:10px}
+ .project40 .spectrumbar label{width:100%}
+ .project40 .spectrumbar button{padding:7px 12px}
+ #plume{height:min(80vw,52svh)}#spectra{height:min(60vw,42svh)}
+ .project40 #mist .controls{display:grid;grid-template-columns:1fr auto;gap:16px}
+ #mist button{grid-area:1/2/3}
+ .project40 .history-info{grid-template-columns:1fr 1fr;gap:22px 12px}
+ .project40 .history-info h4{font-size:19px}.project40 .history-info ul{font-size:14px}
+ .gallerytools{padding:8px 14px 14px;gap:6px;font-size:14px}
+ .gallerytools>div{justify-content:space-between;width:100%;gap:4px}#cap40{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+}
+@media(max-width:620px){
+ .project40 .duo,.project40 .pj-pair,.project40 .twocol,.project40 .zones,.project40 .trio:not(.visit40):not(.look .trio){grid-template-columns:1fr}
+ .project40 .pj-finish{width:100%}.project40 .pj-finish img{max-height:60svh;width:auto}
+ .project40 .portraits{grid-template-columns:1fr 1fr}
+ .project40 .pj-switchbar button{padding:10px 12px}
+ .project40 .recognition-column li :is(strong,span){font-size:14px}
+ .project40 .essayPair :is(.tag,.eyebrow){font-size:12px}
+ .project40 .feature img{max-height:63svh}
+ .project40 .topline br{display:none}
+}
+/* The legacy page used 100vw panels. These panels already sit in an edge-to-edge white wrapper. */
+body.site-ui.project40.photon-journey .paper40 :is(#system,#design,#design-implementation,#production-and-effect-tests){width:auto!important;max-width:none!important;padding-left:0!important;padding-right:0!important;margin-left:0!important;margin-right:0!important}
+html:has(body.project40){scroll-padding-top:0}
+.project40 #viewer{scroll-margin-top:var(--site-header-height)}
+.project40 .pj-pair .act-line{font-variant-numeric:tabular-nums}
+.project40 .pj-pair .act-line span:last-child{font-size:14px}
+.project40 :is(.hero-photo,figure,figure img){border:0;box-shadow:none}
+.project40 .hero-photo img{aspect-ratio:1.33;max-height:72svh}
+.project40.enceladus .hero-photo img{aspect-ratio:1.48}
+.project40 .hero-photo.fullgame img{aspect-ratio:auto}
+.project40 .history .minor h3,.project40 .twilight h3{font-size:clamp(30px,3.1vw,46px);letter-spacing:-.055em}
+.project40 .history .minor p{margin-top:0}
+.project40 .credits h2{font-size:25px;font-weight:400;letter-spacing:-.04em}
+.project40 .interlude{color:#fff}
+.project40 .chapter-head .eyebrow{line-height:1.5}
+.project40 .paper40 .pairedText>div>h3{margin-top:0}
+.project40 .paper40 .essayPair :is(h3,p){text-align:left}
+.project40 .documentation .chapter+.metro-title{margin-top:var(--row)}
+.project40 .storylines figure img{max-height:51svh}
+.project40 .paper40 .garden+.minor{margin-top:var(--row)}
+.project40 .gamebar a{text-decoration:underline;text-underline-offset:4px}
+.project40 .hero-photo a{display:block}
+.project40 .hero-text .meta{font-size:clamp(12px,.89vw,14px)}
+.project40 img:focus-visible{outline:2px solid #809de2;outline-offset:3px}
+@media(max-width:760px){.project40 .hero-photo img,.project40.enceladus .hero-photo img{aspect-ratio:auto;max-height:62svh}}
+@media(min-aspect-ratio: 17/9){.project40 .hero-photo img,.project40.enceladus .hero-photo img{object-fit:contain;height:auto;max-height:72svh}}
+@media(max-width:660px){.project40 .chapter-head .eyebrow{overflow-wrap:anywhere}.project40 .gallerytools>div{align-items:center}.project40 .gallerytools>div button{padding:9px 2px}}
+/* Preserve the size of the original art while an image is waiting to load. */
+.project40 .chapter :is(.pj-pair,.trio,.duo,.twocol,.twilight-prints,.storylines) figure img:not([hidden]){width:100%;object-fit:contain}
+.project40 .chapter .pj-finish figure img:not([hidden]){max-height:66svh}
+.project40 .chapter .pj-pair.early img{max-height:52svh}
+.project40 .chapter .twilight-prints figure img:not([hidden]){max-height:69svh}
+.project40 .chapter .twilight{grid-template-columns:minmax(0,1fr) minmax(0,1.34fr)}
+@media(max-width:760px){.project40 .chapter .twilight{grid-template-columns:1fr}}
+@media(max-width:620px){.project40 .chapter .pj-finish figure img:not([hidden]){width:auto;max-height:62svh}}
+@media(max-width:420px){.project40 .legend{grid-template-columns:1fr}}

@@ -1,0 +1,271 @@
+[
+  {
+    "id": "symphony",
+    "slug": "symphony-framework",
+    "title": "Symphony of the Cosmos",
+    "subtitle": "Translating Planetary Atmospheric Spectra into Sonic and Tactile Experience",
+    "year": "2026",
+    "state": "Published",
+    "status": "SIGGRAPH Asia 2026 Art Papers",
+    "category": "Art–science methodology",
+    "teaser": "A traceable framework for translating planetary spectra into sound and tactile experience.",
+    "contributions": [
+      "Proposed and developed the Planetary Spectral Mapping (PSM) framework and research concept.",
+      "Led the spectral-data translation, interaction design, physical installation, and artistic realization.",
+      "Wrote and developed the paper with academic guidance; the published work is co-authored with Hanxuan Li."
+    ],
+    "authors": [
+      "Rong Shi",
+      "Hanxuan Li"
+    ],
+    "venue": "SIGGRAPH Asia 2026 · Art Papers",
+    "publication_status": "Published · ACM Proceedings",
+    "abstract": "The atmospheres and exospheres of the eight planets contain molecular and atomic species associated with spectral frequencies that are physically measurable yet beyond the range of direct human hearing and touch. This paper presents a Planetary Spectral Mapping (PSM) framework for translating planetary spectral and composition data into coordinated auditory and tactile forms. For molecular species, representative vibrational modes provide the frequency basis, with IR-active fundamental modes prioritized where available; for monatomic species, representative atomic spectral lines are used. A uniform division by 10¹² brings the selected spectral frequencies into a human-perceivable auditory range while preserving proportional relationships across the dataset, and atmospheric proportion by volume determines amplitude where directly comparable composition data are available. Symphony of the Cosmos is presented as a documented artistic implementation of PSM: an immersive interactive installation in which visitors select weighted planet models, activate corresponding element spheres, and encounter planetary data through sound, vibration, physical interaction, and synchronized projected visuals. Across planetary configurations, shared chemical components retain corresponding spectral nodes, creating recurring sonic and tactile structures that support perceptual comparison. Through the development of PSM and its realization in Symphony of the Cosmos, this work contributes a traceable artistic-research approach to planetary data perceptualization.",
+    "abstract_label": "Abstract",
+    "abstract_note": "Abstract transcribed from the SIGGRAPH Asia 2026 Art Papers manuscript.",
+    "affiliations": [
+      [
+        "The Future Laboratory, Tsinghua University, Beijing, China"
+      ],
+      [
+        "Tsinghua University, Beijing, China"
+      ]
+    ]
+  },
+  {
+    "id": "scent",
+    "slug": "scentremix",
+    "title": "ScentRemix",
+    "subtitle": "Exploring Natural-Language Olfactory Editing of Existing Scents",
+    "year": "2027",
+    "state": "Major Revisions",
+    "status": "CHI 2027 · Major Revisions · Not yet accepted",
+    "category": "Olfactory HCI / Product & interaction design",
+    "teaser": "An AI-assisted system for iterative editing of an existing scent through language.",
+    "contributions": [
+      "Led product and interaction design, including physical form design and prototype fabrication.",
+      "Contributed to research conceptualization, hardware design and user studies."
+    ],
+    "authors": [
+      "Chih-Hung Lee",
+      "Yu Zhang",
+      "Hewen Zhang",
+      "Qihan Zhao",
+      "Xiaowan Xu",
+      "Gang Yu",
+      "Rui Zhang",
+      "Rong Shi",
+      "Qi Lu",
+      "Yingqing Xu"
+    ],
+    "venue": "CHI 2027 · ACM CHI Conference on Human Factors in Computing Systems",
+    "publication_status": "Major Revisions · Not yet accepted",
+    "abstract": "Existing olfactory interfaces support selecting, combining, and generating scents, yet editing existing scents remains less explored. We present ScentRemix, an AI-assisted system for iterative, language-guided scent editing that keeps a scent base as a perceptual reference while adding adjustable scent materials. 6 modifiers were refined through consultation with 7 experts. A mixed-methods study with 45 participants examined captured and commercial scent bases across apple, banana, and pineapple using questionnaires, round-level ratings, and semi-structured interviews. Participants formed intentions relative to scent bases and refined requests through smelling successive versions. They distinguished request fulfillment from personal liking and whether retained characteristics were desirable. Participants identified unmet expectations while remaining uncertain about their causes. We propose version relationship as a lens for interpreting edited scents as revisions of their bases. These findings position scent editing as complementary to generation and inform future interfaces supporting modification, comparison, and reuse in everyday and creative activities.",
+    "abstract_label": "Abstract",
+    "abstract_note": "Abstract transcribed from the major-revision manuscript. The author names and affiliations were supplied directly by the project contributor; the uploaded anonymous manuscript does not list authors.",
+    "affiliations": [
+      [
+        "Academy of Arts & Design, Tsinghua University, Beijing, China",
+        "The Future Laboratory, Tsinghua University, Beijing, China"
+      ],
+      [
+        "Academy of Arts & Design, Tsinghua University, Beijing, China",
+        "The Future Laboratory, Tsinghua University, Beijing, China"
+      ],
+      [
+        "The Future Laboratory, Tsinghua University, Beijing, China",
+        "Shanghai Jiaotong University, Shanghai, China"
+      ],
+      [
+        "The Future Laboratory, Tsinghua University, Beijing, China",
+        "Beijing University of Chemical Technology, School of International Education, Beijing, China"
+      ],
+      [
+        "Academy of Arts & Design, Tsinghua University, Beijing, China",
+        "The Future Laboratory, Tsinghua University, Beijing, China"
+      ],
+      [
+        "Academy of Arts & Design, Tsinghua University, Beijing, China",
+        "The Future Laboratory, Tsinghua University, Beijing, China"
+      ],
+      [
+        "The Future Laboratory, Tsinghua University, Beijing, China"
+      ],
+      [
+        "The Future Laboratory, Tsinghua University, Beijing, China"
+      ],
+      [
+        "The Future Laboratory, Tsinghua University, Beijing, China"
+      ],
+      [
+        "Academy of Arts & Design, Tsinghua University, Beijing, China",
+        "The Future Laboratory, Tsinghua University, Beijing, China"
+      ]
+    ]
+  },
+  {
+    "id": "fruit",
+    "slug": "fruit-odor-discrimination",
+    "title": "Fruit Odor Discrimination",
+    "subtitle": "Discrimination of Homologous Fruit Odors and Mixture Ratio Prediction for Scent Recreation",
+    "year": "2026",
+    "state": "Published",
+    "status": "ISOEN 2026",
+    "category": "Scientific visualization / Olfactory sensing",
+    "teaser": "Scientific visualization of an electronic-nose study of closely related fruit odors and mixing ratios.",
+    "contributions": [
+      "Created all paper figures and scientific data visualizations.",
+      "Produced the research videos and all conference presentation materials.",
+      "Visualized the experiment and results; this contribution statement does not claim ownership of the study design or modeling algorithms."
+    ],
+    "authors": [
+      "Chih-Hung Lee",
+      "Yu Zhang",
+      "Guoao Yu",
+      "Rong Shi",
+      "Qi Lu"
+    ],
+    "venue": "ISOEN 2026 · International Symposium on Olfaction and Electronic Nose",
+    "publication_status": "Published",
+    "abstract": "Reliable scent recreation requires sensing systems that distinguish chemically similar odorants and estimate how odor components are mixed. This study investigates eight fruit volatiles using a custom 16-channel metal-oxide-semiconductor electronic nose under a static headspace protocol. Sensor responses are filtered, extracted, and normalized before classification and mixture-ratio prediction. The presentation reports 97.5% pooled out-of-fold accuracy for odor discrimination and investigates binary mixtures using classification and regression approaches. These results support the feasibility of portable, quantitative scent sensing while identifying challenges associated with homologous compounds, limited training data, and asymmetric sensor sensitivity.",
+    "abstract_label": "Research Summary",
+    "abstract_note": "Editorial research summary based on the supplied ISOEN 2026 presentation; an original paper abstract was not provided.",
+    "affiliations": [],
+    "affiliation_note": "Organizations listed for the presentation: Academy of Arts & Design and The Future Laboratory, Tsinghua University, Beijing, China. The slide deck does not specify affiliations per author."
+  },
+  {
+    "id": "covibe",
+    "slug": "covibe-community-feedback",
+    "title": "How Community Feedback Affects Vibe Coding Creative Processes",
+    "subtitle": "CoVibe · Community Feedback and AI-Mediated Application Revision",
+    "year": "Ongoing",
+    "state": "Ongoing research",
+    "status": "CHI 2027 manuscript · Not yet accepted or published",
+    "category": "Collaborative HCI / Human–AI co-creation",
+    "teaser": "How community feedback becomes AI-mediated app revisions across two studies and successive versions.",
+    "contributions": [
+      "Initiated the CoVibe study, formulated the research questions, and specified the platform requirements for community-driven AI-assisted application development.",
+      "Designed and coordinated a formative interview study (n=25) and an eight-day deployment study (n=30); conducted approximately 40% of interviews and independently analyzed the qualitative and behavioral data.",
+      "Led the writing and revision of the first-author manuscript, including directing the content and structure of the system-design section."
+    ],
+    "authors": [],
+    "venue": "CHI 2027 · Anonymous-review-format research manuscript",
+    "publication_status": "Research manuscript · Not yet accepted or published",
+    "abstract": "Vibe Coding allows natural-language community feedback to enter AI-mediated application revision, creating a pathway from social feedback to executable change. We investigate how this pathway can be organized as collaborative work and how participants contribute to and interpret it across application versions. We first conducted formative interviews with 25 participants, identifying challenges around openness, implementation, limited revision opportunities, and contribution traceability. These findings informed CoVibe, a research platform for a bounded feedback-to-revision workflow. We then conducted an approximately eight-day deployment with 30 participants across two revision rounds. Analysis of 253 community contributions, 60 version transitions, platform activity, provenance records, and post-study interviews shows that participants negotiated what was open to change, comments retained social meaning when becoming revision sources, selection bounded materialization, and executable versions made one realization of feedback inspectable while becoming the basis for further participation. We derive implications for collaborative Vibe Coding work.",
+    "abstract_label": "Abstract",
+    "abstract_note": "Abstract verified verbatim against the latest uploaded main.tex. The source uses the CHI 2027 anonymous-review format; it does not establish an acceptance decision.",
+    "affiliations": []
+  },
+  {
+    "id": "collab",
+    "slug": "collaborative-vibe-coding",
+    "title": "Collaborative Vibe Coding in Creative Teams",
+    "subtitle": "A qualitative study of team workflows, communication and coordination",
+    "year": "Ongoing",
+    "state": "Ongoing research",
+    "status": "ACM CSCW follow-up · Working title",
+    "category": "Collaborative HCI / Interview study",
+    "teaser": "Exploring coordination, roles and communication in teams practicing AI-assisted programming.",
+    "contributions": [
+      "Contributed to research framing for a follow-up study on collaborative vibe coding.",
+      "Participated in participant interviews."
+    ],
+    "authors": [],
+    "venue": "ACM CSCW · Follow-up research manuscript",
+    "publication_status": "Ongoing research · Not accepted or published",
+    "abstract": "This qualitative study examines when and why people collaborate during vibe coding, how teams coordinate AI-assisted software creation, and how they adapt to communication and implementation challenges. The manuscript reports semi-structured interviews with 15 participants spanning workplace tasks, client commissions, coursework, personal projects, and hackathons. Its analysis follows collaboration across goal alignment, prompt creation, testing, and feedback. Emerging themes include prototypes as shared communication artifacts, team roles and power relations, negotiation of ownership and authorship, and the difficulties non-programmers face with deployment and verifying AI-generated code. The study proposes considerations for making collaborative vibe coding tools more understandable, inclusive, and accountable.",
+    "abstract_label": "Research Summary",
+    "abstract_note": "Editorial research summary based on the introduction and findings in the supplied anonymous CSCW follow-up draft. Its title is a working title and the source manuscript has no formal abstract.",
+    "affiliations": []
+  },
+  {
+    "id": "infrastructure-mapping",
+    "slug": "infrastructure-mapping",
+    "title": "Examining Data Infrastructure through a Mobile Phone’s Supply Chain",
+    "subtitle": "Cambridge Digital Humanities · Social Data School",
+    "year": "2025",
+    "state": "Group research",
+    "status": "Group research",
+    "category": "Group research",
+    "teaser": "What can a disassembled phone tell us about the geography of digital infrastructure? At the Social Data School, the team traced relationships between devices, raw materials, supply chains and data centres.",
+    "contributions": [
+      "Rong Shi co-developed the research framework and contributed to data integration, interaction design, visualization and the final presentation."
+    ],
+    "authors": [],
+    "venue": "",
+    "publication_status": "",
+    "abstract": "What can a disassembled phone tell us about the geography of digital infrastructure? At the Social Data School, the team traced relationships between devices, raw materials, supply chains and data centres.",
+    "abstract_label": "Research Summary",
+    "abstract_note": "",
+    "affiliations": []
+  },
+  {
+    "id": "scentecho",
+    "slug": "scentecho",
+    "title": "ScentEcho",
+    "subtitle": "Portable scent collection · CHCI 2025",
+    "year": "2025",
+    "state": "Concept film",
+    "status": "Concept film",
+    "category": "Concept film",
+    "teaser": "A product-demonstration film visualizes the concept of portable scent collection.",
+    "contributions": [
+      "Rong Shi directed, storyboarded and produced the AI-generated concept film."
+    ],
+    "authors": [],
+    "venue": "",
+    "publication_status": "",
+    "abstract": "A product-demonstration film visualizes the concept of portable scent collection.",
+    "abstract_label": "Research Summary",
+    "abstract_note": "",
+    "affiliations": []
+  },
+  {
+    "id": "g-minor-universe",
+    "slug": "g-minor-universe",
+    "title": "Creating an Immersion Experience Between the Universe and Music Through New Media Art",
+    "subtitle": "MA Information Experience Design · Royal College of Art",
+    "year": "2022",
+    "state": "MA dissertation",
+    "status": "MA dissertation · June 2022",
+    "category": "Practice-led research",
+    "teaser": "How does a viewer interpret a moving image that fills the room? A study of music, projection and perception through the installation G Minor Universe.",
+    "contributions": [
+      "Rong Shi wrote the dissertation and co-created the case study installation with Weihang Zhu."
+    ],
+    "authors": [
+      "Rong Shi"
+    ],
+    "venue": "Royal College of Art",
+    "publication_status": "MA dissertation",
+    "abstract": "How does a viewer interpret a moving image that fills the room? A study of music, projection and perception through the installation G Minor Universe.",
+    "abstract_label": "Research summary",
+    "abstract_note": "",
+    "affiliations": [
+      "Royal College of Art"
+    ],
+    "pdf": "research-assets/g-minor/Rong_Shi_MA_Dissertation_2022.pdf",
+    "project": "projects/g-minor-universe.html"
+  },
+  {
+    "id": "fashion-trends",
+    "slug": "fashion-trends",
+    "title": "China Fashion Design Trends Report",
+    "subtitle": "Colour, texture and materials in fashion and jewellery",
+    "year": "2020",
+    "state": "Material research",
+    "status": "Material research",
+    "category": "Material research",
+    "teaser": "At the Color Design Research Centre of Beijing Institute of Fashion Technology, Rong Shi researched colour, texture and material use in fashion and jewellery.",
+    "contributions": [
+      "Rong Shi surveyed materials from the preceding five years and contributed to statistical analysis and trend forecasting."
+    ],
+    "authors": [],
+    "venue": "",
+    "publication_status": "",
+    "abstract": "At the Color Design Research Centre of Beijing Institute of Fashion Technology, Rong Shi researched colour, texture and material use in fashion and jewellery.",
+    "abstract_label": "Research Summary",
+    "abstract_note": "",
+    "affiliations": []
+  }
+]

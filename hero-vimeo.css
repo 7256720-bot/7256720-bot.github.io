@@ -1,0 +1,9 @@
+.vimeo-hero{position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;background:#090909}
+.vimeo-hero.mercury-preview{height:100%}
+.vimeo-hero>iframe,.vimeo-hero>.vimeo-still{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;margin:0;border:0;padding:0}
+.vimeo-hero>iframe{opacity:0;transition:opacity .2s}
+.vimeo-hero.show-player>iframe{opacity:1}
+.vimeo-hero.show-player>.vimeo-still{visibility:hidden}
+.vimeo-hero.hero-video{aspect-ratio:auto}
+.vimeo-hero.hero-video>.vimeo-still{object-position:center top}
+.vimeo-hero>.vimeo-open:not([hidden]){position:absolute;z-index:4;right:12px;bottom:12px;padding:8px 12px;background:#101010;color:white;font:14px/1.4 system-ui;text-decoration:none;border-radius:4px}

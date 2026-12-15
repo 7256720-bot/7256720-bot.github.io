@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000"><title>Participatory Ocean Design — Rong Shi</title>
+<meta name="description" content="Sandworms × Eels. A speculative game, cabinet of curiosities and live sand performance co-curated by Rong Shi for World Oceans Day in London, 2022.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../site-unified.css"><style>*{box-sizing:border-box}
+html{scroll-padding-top:86px}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:auto}
+figure,p,h1,h2,h3,dl,dd{margin:0}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid #698beb;outline-offset:4px}
+main{--rail:clamp(24px,4vw,68px);--gap:clamp(7px,.85vw,15px)}
+.wrap{max-width:1600px;margin:auto}
+.hero,.course,.chapter,.credits{padding-inline:var(--rail)}
+.hero{padding-top:14px;padding-bottom:52px}
+.topline{display:flex;justify-content:space-between;gap:18px;color:#abafbd;text-transform:uppercase;letter-spacing:.12em;font-size:11px;line-height:1.45;padding:17px 0 25px}
+.topline span+span{text-align:right}
+.hero-body{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(340px,.75fr);gap:clamp(30px,4vw,78px);align-items:center}
+.hero-text h1{font-size:clamp(34px,3.7vw,61px);font-weight:400;line-height:1.02;letter-spacing:-.065em;margin-bottom:22px}
+.summary{font-size:clamp(20px,2.1vw,31px);line-height:1.28;letter-spacing:-.035em;margin-bottom:26px;max-width:510px}
+.meta,.kicker{font-size:12px;color:#afb2c1;line-height:1.75;letter-spacing:.07em;text-transform:uppercase}
+.statement{margin-top:22px;padding-top:18px;border-top:1px solid #30313b}
+.statement p{font-size:clamp(17px,1.5vw,21px);line-height:1.38;letter-spacing:-.022em;margin-top:10px;max-width:42ch}
+.actions{display:flex;gap:24px;align-items:baseline;flex-wrap:wrap}
+.actions a,.actions button{display:inline-block;font-size:14px;line-height:1.4;margin-top:22px;padding-bottom:5px;border-bottom:1px solid #777}
+.actions :hover{color:#c9d6ff;border-color:currentColor}
+.course{border-top:1px solid #2e3038;padding-block:26px 38px}
+.course .wrap,.credits .wrap{display:grid;grid-template-columns:minmax(180px,230px) 1.1fr 1fr;gap:clamp(20px,2vw,35px)}
+.course h2,.credits h2{font-size:clamp(22px,1.75vw,26px);line-height:1.1;letter-spacing:-.04em;font-weight:400}
+.course h3,.credits h3{font-size:11px;color:#afbdd5;line-height:1.35;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+dl div{display:flex;justify-content:space-between;gap:15px;font-size:14px;line-height:1.38;border-top:1px solid #302f34;padding:7px 0}
+dd{color:#b8c1d0;text-align:right}
+.chapter{padding-block:54px 62px;border-bottom:1px solid #292a30;--accent:#abbffa;--secondary:#c3c7d0;--rule:#353642}
+.light{background:white;color:#18202b;--accent:#2e51bd;--secondary:#505c6e;--rule:#dee3ec;border-color:var(--rule)}
+.chapter-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.72fr);gap:22px 46px;align-items:end;border-bottom:1px solid var(--rule);padding-bottom:24px;margin-bottom:27px}
+.eyebrow{display:block;text-transform:uppercase;color:var(--accent);font-size:12px;letter-spacing:.115em;font-weight:700;margin-bottom:9px}
+.chapter-head h2{font-size:clamp(39px,4.5vw,64px);line-height:1.02;letter-spacing:-.055em;font-weight:400;text-wrap:balance}
+.chapter-head p,.subhead p,.credits p{font-size:clamp(16px,1.22vw,19px);line-height:1.5;color:var(--secondary);max-width:64ch}
+.subhead{display:grid;grid-template-columns:1fr 1.25fr;align-items:baseline;gap:12px 30px;margin:40px 0 20px}
+.subhead h3,.work h3{font-size:clamp(24px,2.3vw,34px);font-weight:400;letter-spacing:-.04em;line-height:1.15}
+.strip{display:flex;align-items:center;gap:var(--gap)}
+.strip+.strip,.work-grid+.work-grid,.teach+.strip{margin-top:var(--gap)}
+.photo{display:block;cursor:zoom-in;flex:var(--ratio) 1 0%;min-width:0;position:relative}
+.photo img{transition:filter .25s}
+.photo:hover img{filter:brightness(.9)}
+.photo:focus-visible{outline-offset:1px}
+.credits{padding-block:38px;--secondary:#c0c3cb}
+.credits p{font-size:15px}
+.credits p+p{margin-top:.9em}
+dialog{position:fixed;inset:0;border:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;background:#070707;color:white;padding:0;overscroll-behavior:contain}
+dialog::backdrop{background:#000d}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+html:has(dialog[open]){overflow:hidden}
+.bar{display:flex;align-items:center;gap:16px;justify-content:space-between;padding:10px max(14px,3vw);font-size:14px;line-height:1.4}
+.bar :is(a,button){min-height:44px;display:inline-flex;align-items:center;justify-content:center;min-width:44px;flex-shrink:0}
+.bar :is(a,button):hover{color:#bacdff}
+.bar small{font-size:14px;color:#b8bfd0;flex:1;font-variant-numeric:tabular-nums}
+.bar p{text-align:center;max-width:72ch}
+.arrow{font-size:26px}
+#stage{overflow:auto;display:flex;align-items:safe center;justify-content:safe center;cursor:zoom-in}
+#stage img{height:100%;object-fit:contain;flex:none}
+#stage.zoomed{cursor:zoom-out;display:block}
+#stage.zoomed img{max-width:none;width:auto;height:auto;margin:auto}
+
+
+@media(max-width:1050px){
+.hero-body{grid-template-columns:minmax(0,1.2fr) minmax(290px,.8fr);gap:28px}
+.course .wrap,.credits .wrap{grid-template-columns:1fr 1fr}
+.course h2,.credits h2{grid-column:1/-1}
+.chapter-head{grid-template-columns:1fr 1fr;gap:20px}
+}
+@media(max-width:760px){
+main{--rail:20px}
+.hero{padding:0 0 37px}
+.topline{font-size:10px;padding:16px 20px}
+.hero-body,.chapter-head,.subhead,.course .wrap,.credits .wrap{grid-template-columns:1fr}
+.hero-body{gap:20px}
+.hero-text{padding-inline:20px}
+.hero-text h1{font-size:clamp(36px,9vw,50px);margin-bottom:12px}
+.summary{margin-bottom:15px}
+.statement{margin-top:16px;padding-top:12px}
+.chapter{padding-block:36px 44px}
+.chapter-head{gap:13px;margin-bottom:18px;padding-bottom:18px}
+.chapter-head h2{font-size:clamp(36px,9vw,50px)}
+.subhead{margin:28px 0 16px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.bar{gap:8px;font-size:13px}
+.bar small{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.photo img{transition:none}}
+.work+.strip{margin-top:var(--gap)}
+@media(min-width:761px){
+
+
+}
+.external{display:inline-block;width:.8em;height:.8em;vertical-align:baseline;margin-left:.1em}
+
+.photo img{aspect-ratio:var(--ratio)}
+.hero .hero-body{grid-template-columns:1.66fr minmax(360px,1fr);gap:clamp(32px,4.3vw,72px)}
+.hero h1{font-weight:400;line-height:.97;font-size:clamp(46px,5.15vw,82px);letter-spacing:-.065em;margin-bottom:17px}
+.hero h1 span{display:block}
+.hero .summary{font-size:clamp(22px,2.05vw,32px);margin-bottom:17px}
+.hero .meta,.topline,.kicker{font-size:12px}
+.hero .statement p{font-size:clamp(16px,1.24vw,20px);letter-spacing:-.012em;line-height:1.48;color:#d6d8df;margin-top:0;max-width:48ch}
+.hero .statement p+p{margin-top:13px}
+.hero .statement{margin-top:18px}
+.hero{padding-bottom:42px}
+.actions{gap:1.3rem}
+.course{padding-block:24px 30px}
+.course .wrap{grid-template-columns: .45fr 1fr 1.12fr}
+.course dl div{line-height:1.35;font-size:14px}
+#film{padding:0 var(--rail) 48px}
+#film .screen{aspect-ratio:16/9;position:relative;background:#0b0c10}
+#film iframe{position:absolute;inset:0;width:100%;height:100%;border:none}
+#film .reel{display:grid;grid-template-columns:1fr .37575fr;gap:var(--gap);align-items:start}
+#film .photo img{width:100%;height:100%;object-fit:cover}
+#film .barline{display:flex;justify-content:space-between;align-items:baseline;gap:12px;color:#bcc0cc;font-size:14px;margin-top:14px}
+#film .barline a{white-space:nowrap;padding-bottom:3px;border-bottom:1px solid #7a7c83}
+.sheet{display:grid;gap:var(--gap)}
+.section-pair{grid-template-columns:1fr 1fr}
+.touch-row{display:grid;grid-template-columns:1.65fr 1fr;align-items:center;gap:clamp(20px,4.8vw,76px);margin-top:38px}
+.writing p,.cab-text p{font-size:clamp(16px,1.23vw,19px);line-height:1.5;color:var(--secondary);max-width:58ch}
+.writing h3,.cab-text h3{font-size:clamp(24px,2.25vw,36px);letter-spacing:-.045em;line-height:1.12;font-weight:400;margin-bottom:14px}
+.materials{display:grid;grid-template-columns:1.18fr 1fr;gap:clamp(20px,3vw,45px);align-items:center}
+.macro{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:var(--gap)}
+.grass,.shore{display:grid;gap:6px;align-content:center}
+.grass{grid-template-columns:repeat(3,1fr)}
+.grass>a:first-child{grid-column:1/4}
+.shore{grid-template-columns:1fr .46fr;grid-template-rows:1fr 1fr}
+.shore>a:first-child{grid-row:span 2}
+.shore>a:nth-child(2){grid-column:span 2;grid-row:3}
+.shore>a:nth-child(2) img{aspect-ratio:3;object-fit:cover}
+.notes{margin-top:25px;border-top:1px solid var(--rule)}
+.notes summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;padding:16px 0;list-style:none;font-size:16px;line-height:1.4}
+.notes summary::-webkit-details-marker{display:none}
+.notes summary:after{content:'+';font-size:23px;color:var(--accent)}
+.notes[open] summary:after{content:'−'}
+.cabinet{display:grid;grid-template-columns:1fr 1.42fr;gap:clamp(28px,4.2vw,72px);align-items:center}
+.cabinet .cab-text{max-width:55ch;margin:clamp(20px,2.4vw,35px) auto}
+.cabinet>div>.photo img{aspect-ratio:2.5;object-fit:cover}
+.cabinet>div>.photo:last-child img{object-position:center 94%}
+.folio{display:grid;gap:clamp(3px,.45vw,9px);grid-template-columns:repeat(5,minmax(0,1fr))}
+.folio .photo{background:#eff2f6}
+.folio .photo img{width:100%}
+.folio .photo:hover img{filter:brightness(1.1)}
+#story .tools,.controls{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.tools{margin:12px 0 0;font-size:14px;line-height:1.45;color:var(--secondary)}
+.tools button,.credits a{border-bottom:1px solid currentColor;padding-bottom:3px}
+.tools button{color:var(--accent);white-space:nowrap}
+.mapping{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+.mapping img{aspect-ratio:16/9;object-fit:cover}
+.closeup{display:grid;grid-template-columns:.76fr 1fr;align-items:center;gap:clamp(26px,4vw,62px);margin-top:38px}
+#show{background:#050506}
+.window{display:grid;grid-template-columns:1fr 1.35fr 1.35fr;align-items:stretch;gap:var(--gap)}
+.window>.photo:first-child{grid-row:span 2}
+.window img{aspect-ratio:1.83;object-fit:cover}
+.window>.photo:first-child img{height:100%;aspect-ratio:var(--ratio)}
+.credits .links{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:14px}
+.credits .wrap{grid-template-columns:.48fr 1fr 1fr}
+#stage:not(.zoomed) img{max-height:100%;object-fit:contain}
+#stage.zoomed img{max-width:none;min-width:100%;max-height:none}
+@media (max-width:1100px){
+ .hero .hero-body{grid-template-columns:1.37fr 1fr;gap:26px}
+ .hero .meta{font-size:11px}
+ .course .wrap,.credits .wrap{grid-template-columns:1fr 1fr}
+ .course h2,.credits h2{grid-column:1/-1}
+ .materials{grid-template-columns:1.3fr 1fr}
+ .cabinet>div>.photo img{aspect-ratio:2.8}
+ .cabinet .cab-text{margin:16px auto}
+}
+@media(max-width:900px){
+ .hero .hero-body{grid-template-columns:1fr 1fr}
+ .hero h1{font-size:43px}
+ .folio{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .cabinet{grid-template-columns:1fr 1.13fr;gap:20px}
+}
+@media(max-width:760px){
+ .hero .hero-body,.course .wrap,.credits .wrap,.materials,.touch-row,.closeup,.cabinet,.section-pair{grid-template-columns:1fr}
+ .hero h1{font-size:clamp(40px,10vw,59px)}
+ .hero .topline{font-size:11px;letter-spacing:.04em;gap:10px;text-wrap:balance}
+ .hero .statement p{max-width:none}
+ #film .reel{display:block}
+ #film .reel>.photo{margin:var(--gap) auto 0;max-width:410px}
+ #film{padding-bottom:30px}
+ #film .barline{font-size:13px;flex-wrap:wrap;margin-top:11px}
+ .touch-row,.closeup{gap:18px;margin-top:26px}
+ .touch-row .writing{grid-row:1}
+ .materials{gap:18px}
+ .macro{width:min(94%,470px);margin:auto}
+ .cabinet>.photo{width:min(100%,440px);margin:auto}
+ .cabinet>div>.photo img{aspect-ratio:var(--ratio)}
+ .mapping{grid-template-columns:repeat(2,1fr)}
+ .window{grid-template-columns:1fr 1fr}
+ .window>.photo:first-child{grid-row:auto;grid-column:span 2;width:min(100%,400px);margin:auto}
+ .window img{height:auto;aspect-ratio:1.65}
+ .window>.photo:first-child img{height:auto}
+ .tools{align-items:start;font-size:13px}
+ .mobile-performance{display:block;margin:var(--gap) auto 0;max-width:410px}
+ .hero{padding-bottom:28px}
+ #stage.zoomed img{min-width:180%}
+}
+@media(min-width:761px){.mobile-performance{display:none}}
+</style><style>
+#empire{--ink:#243fed;position:relative;isolation:isolate;margin:auto;width:100%;aspect-ratio:16/9;max-width:min(1560px,max(860px,calc(177.78svh - 198px)));background:#2568b2;color:#fff;font:16px/1.4 Arial,Helvetica,sans-serif;overflow:hidden;outline:none}
+#empire:fullscreen,#empire.er-wide{position:fixed;inset:0;height:100dvh;width:100%;max-width:none;max-height:none;z-index:10005;margin:0}
+html:has(#empire.er-wide){overflow:hidden}
+#empire *,#empire *:before,#empire *:after{box-sizing:border-box}
+#empire :is(button,input){appearance:none;border:none;border-radius:0;color:inherit;cursor:pointer;margin:0;padding:0;font:inherit;line-height:inherit;letter-spacing:inherit;touch-action:manipulation;background:transparent;text-align:inherit;-webkit-tap-highlight-color:transparent}
+#empire button{transition:color .18s,background-color .18s,box-shadow .2s,transform .23s}
+#empire button:focus-visible,#empire input:focus-visible{outline:3px solid #fff;box-shadow:0 0 0 5px #213ee3;outline-offset:1px}
+#empire svg{display:block;pointer-events:none}
+#empire [hidden]{display:none!important}
+#empire :is(h3,h4,p){margin:0;font:inherit;letter-spacing:inherit;text-transform:none}
+#empire .er-world{position:absolute;inset:0;overflow:hidden;container-type:size;isolation:isolate;--tap:clamp(36px,3.4cqw,52px);--label:clamp(13px,1.37cqw,21px);--shadow:0 1px 12px #01275154}
+#empire :is(.er-scene,.er-thread,.er-surface,.er-shade,.er-dust){position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#empire .er-scene{background-size:cover;background-position:center;opacity:0;transition:opacity .64s ease;z-index:-5}
+#empire .er-scene.er-show{opacity:1;z-index:-4}
+#empire :is([data-view=opening],[data-view=intro],[data-view=roles]) .er-scene.er-show{animation:er-swell 15s ease-in-out infinite alternate}
+#empire .er-shade{z-index:-3}
+#empire :is([data-view=opening],[data-view=intro]) .er-shade{background:radial-gradient(ellipse 62% 38% at 48% 37%,#2261be72,transparent 86%),linear-gradient(120deg,#162c660f 30%,transparent 55%,#d4f9ff33 62%,transparent 70%);background-size:100%,170% 100%;animation:er-light 12s ease-in-out infinite alternate}
+#empire [data-view=map] .er-shade{background:linear-gradient(180deg,#0002,transparent 36%,transparent 62%,#050910ab)}
+#empire [data-view=talk] .er-shade,#empire [data-view=end] .er-shade{background:linear-gradient(to top,#070c207d,transparent 40%)}
+#empire .er-thread{z-index:-2;overflow:visible;fill:none;stroke:#fff;stroke-dasharray:14 16;stroke-width:13;stroke-opacity:.58;animation:er-flow 13s linear infinite}
+#empire .er-wake{stroke-opacity:1;stroke-width:16}
+#empire .er-dust{z-index:-1;overflow:hidden;mask-image:linear-gradient(transparent,#000 30%,#000 85%,transparent)}
+#empire [data-view=map] .er-dust{display:none}
+#empire .er-dust i{position:absolute;background:#fff;border-radius:50%;box-shadow:0 0 6px #fff;opacity:.4;animation:er-bob 10s ease-in-out infinite alternate}
+#empire .er-nav{position:absolute;top:max(env(safe-area-inset-top),3.2cqh);left:max(2cqw,env(safe-area-inset-left));right:max(2cqw,env(safe-area-inset-right));z-index:4;display:flex;align-items:center;pointer-events:none}
+#empire .er-icons{margin-left:auto;display:flex;gap:clamp(4px,.65cqw,11px)}
+#empire .er-nav button{pointer-events:auto;width:var(--tap);height:var(--tap);border-radius:50%;display:grid;place-items:center;backdrop-filter:blur(10px);background:#0310336b;border:1px solid #ffffff70;color:white}
+#empire :is([data-view=opening],[data-view=roles],[data-view=intro]) .er-nav button{background:#ffffffc9;color:var(--ink)}
+#empire .er-nav button:hover{background:var(--ink)!important;color:white!important}
+#empire :is(.er-nav,.er-track) svg{width:1.24em;height:1.24em;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#empire .er-nav svg{width:52%;height:52%}
+#empire .er-live{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+#empire .er-surface{outline:none;pointer-events:auto}
+#empire .er-surface>div{animation:er-in .35s both}
+#empire .er-title{position:absolute;top:40%;width:100%;transform:translateY(-50%);color:white;text-shadow:0 1px 8px #19447440,0 0 35px #005dba45;text-align:center;text-transform:uppercase}
+#empire .er-title h3{font:600 7.12cqw/1.08 Arial,Helvetica,sans-serif;letter-spacing:-.033em}
+#empire .er-title p{margin-top:.22em;font:500 3.92cqw/1.12 Arial,Helvetica,sans-serif;letter-spacing:-.02em}
+#empire [data-view=intro] .er-title{top:48%;cursor:pointer}
+#empire button.er-play{position:absolute;left:50%;top:69%;translate:-50% -50%;padding:.44em 1.22em;border-radius:.43em;border:clamp(2px,.26cqw,4px) solid var(--ink);line-height:1;font-size:clamp(16px,1.78cqw,27px);min-height:44px;font-weight:600;color:var(--ink);background:#ffffffa1;box-shadow:0 0 32px #fff6}
+#empire button.er-play:hover{background:var(--ink);color:#fff;transform:scale(1.06)}
+#empire .er-pin{position:absolute;left:var(--px);top:var(--py);translate:-50% -50%;width:clamp(103px,15.5cqw,260px);display:flex;flex-direction:column;align-items:center;text-align:center}
+#empire .er-pin img{width:86%;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 2px 7px #0f16434f);transition:transform .28s ease}
+#empire .er-pin:hover img,#empire .er-pin:focus-visible img{transform:scale(1.1)}
+#empire .er-pin strong{white-space:nowrap;font-size:clamp(15px,1.75cqw,26px);font-weight:600;line-height:1.15;text-shadow:0 1px 5px #000;margin-top:.48em}
+#empire .er-pin small{white-space:nowrap;font-size:clamp(12px,1.31cqw,21px);text-shadow:0 1px 5px #000;margin-top:.18em}
+#empire .er-maptext{position:absolute;bottom:5%;width:100%;font-weight:600;text-shadow:var(--shadow);font-size:clamp(18px,2.3cqw,38px);letter-spacing:-.025em;text-align:center}
+#empire .er-card{position:absolute;inset:14% 4% 24%;color:var(--ink);display:grid;grid-template-columns:34% 30% 32%;column-gap:2%;align-items:center}
+#empire .er-id h3{font-size:3.18cqw;line-height:1.03;font-weight:600;letter-spacing:-.03em;text-transform:uppercase;white-space:nowrap}
+#empire .er-id h3 span{display:block;font-weight:500;font-size:.78em;line-height:1.36}
+#empire .er-radar{width:100%;margin:2.3cqh auto 0;overflow:visible}
+#empire .er-glyph{width:100%;height:100%;background:currentColor;mask:var(--symbol) center/contain no-repeat;-webkit-mask:var(--symbol) center/contain no-repeat;display:block;pointer-events:none}
+#empire .er-large{height:44cqh;filter:drop-shadow(0 6px 5px #092cc635);animation:er-float 4s ease-in-out infinite alternate}
+#empire .er-profile{background:#ffffffc9;border:1px solid #fff;box-shadow:0 3px 40px #12358315;backdrop-filter:blur(9px);border-radius:1.3cqw;padding:1.8cqw;font-size:clamp(12px,1.24cqw,22px);line-height:1.25;color:#151d44}
+#empire .er-profile h4{font-weight:600;font-size:1.3em;text-transform:uppercase;letter-spacing:-.02em;color:var(--ink)}
+#empire .er-abilities{display:grid;grid-template-columns:repeat(3,1fr);align-items:start;gap:.45em;padding:.87em 0;border-bottom:1px solid #8292fe;margin-bottom:.65em}
+#empire .er-abilities span{display:flex;flex-direction:column;align-items:center;text-align:center;font-size:.9em;font-weight:600;line-height:1.17}
+#empire .er-abilities :is(img,svg){width:75%;max-width:7cqw;aspect-ratio:1;margin-bottom:.58em;object-fit:contain;border-radius:50%;overflow:hidden}
+#empire .er-profile p{margin:.35em 0 1.1em}
+#empire .er-profile label{display:flex;gap:.4em;align-items:center;font-weight:bold}
+#empire .er-profile input{border-radius:.38em;cursor:text;background:#e5ebff;color:#14195a;padding:.59em .6em;line-height:1.2;font:inherit;font-weight:400;width:100%;min-width:0;text-align:left}
+#empire input::placeholder{color:#465d9a;opacity:1}
+#empire .er-choose{position:absolute;bottom:3.7%;left:4%;right:4%;display:flex;gap:3cqw;align-items:center;justify-content:center;color:var(--ink)}
+#empire .er-choose [data-role]{display:flex;align-items:center;justify-content:center;gap:.62em;text-align:left;font-weight:600;font-size:var(--label);color:#182b62}
+#empire [data-role] img{width:min(7.5cqw,12.8cqh);aspect-ratio:1;border-radius:50%;transition:transform .2s}
+#empire [data-role]:hover img{transform:scale(1.05)}
+#empire [data-role][aria-pressed=true]{color:var(--ink)}
+#empire [data-role][aria-pressed=true] img{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--ink),0 2px 20px #1420ff4d}
+#empire .er-ally{background:var(--ink);padding:.8em 1.25em;display:inline-flex;gap:1em;align-items:center;justify-content:center;border-radius:.4em;font-size:var(--label);font-weight:600;color:#fff}
+#empire .er-ally:hover{background:#1029c5}
+#empire .er-ally svg{width:1.36em;stroke:currentColor;stroke-width:1.8;fill:none}
+#empire .er-track{position:absolute;z-index:3;bottom:0;left:0;right:0;min-height:max(45px,8.4cqh);padding:0 max(2.3cqw,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(2.3cqw,env(safe-area-inset-left));display:flex;align-items:center;gap:1cqw;font-size:clamp(13px,1.31cqw,20px);color:white;background:linear-gradient(#00133c00,#01081db3)}
+#empire .er-track button{display:inline-flex;justify-content:center;align-items:center;gap:.42em;min-height:41px;min-width:38px;padding:0 .3em;line-height:1;font-weight:500;text-shadow:0 1px 5px #000}
+#empire .er-track button:hover{color:#c5eeff}
+#empire .er-track button[data-do=auto]{min-width:5.5em}
+#empire .er-track button[data-do=next]{min-width:6em;justify-content:end}
+#empire .er-track input{flex:1;min-width:0;height:39px;display:block;background:linear-gradient(90deg,white var(--progress),#ffffff59 var(--progress)) center/100% 3px no-repeat}
+#empire .er-track input::-webkit-slider-thumb{-webkit-appearance:none;background:white;width:12px;height:12px;border-radius:50%;box-shadow:var(--shadow)}
+#empire .er-track input::-moz-range-thumb{background:white;border:0;width:12px;height:12px;border-radius:50%}
+#empire .er-count{font-size:.91em;font-variant-numeric:tabular-nums;white-space:nowrap;text-shadow:var(--shadow)}
+#empire .er-exchange{position:absolute;inset:0;cursor:pointer}
+#empire .er-cast{position:absolute;inset:0;pointer-events:none}
+#empire .er-actor{position:absolute;bottom:max(9.7cqh,46px);color:#fff;width:13cqw;height:34cqh;filter:drop-shadow(0 3px 5px #110e1661);opacity:.58;transition:opacity .24s;animation:er-float 4s ease-in-out infinite alternate}
+#empire .er-actor.er-W{left:1.8cqw}
+#empire .er-actor.er-E{right:2cqw;bottom:max(12cqh,55px);width:19cqw;height:22cqh;animation-delay:-2s}
+#empire .er-actor.er-active{opacity:1;filter:drop-shadow(0 0 10px #ffffff50) drop-shadow(0 2px 6px #1606156b)}
+#empire .er-dialogue{position:absolute;bottom:max(11.5cqh,52px);left:16.5%;width:61.5%;display:flex;flex-direction:column;align-items:start;font-size:clamp(15px,1.78cqw,28px);color:white}
+#empire .er-dialogue.er-right{align-items:end}
+#empire .er-dialogue.er-together{align-items:center}
+#empire .er-speaker{max-width:100%;padding:.45em 1.35em .38em;border-radius:2em;line-height:1.25;display:block;font-size:.82em;color:white;text-shadow:0 1px 3px #0006;background:#14152285;backdrop-filter:blur(16px);font-weight:600;letter-spacing:.015em;text-transform:uppercase;margin:0 1em .35em;overflow-wrap:anywhere}
+#empire .er-dialogue p{width:100%;line-height:1.44;white-space:pre-line;background:#151119bc;backdrop-filter:blur(12px);padding:.95em 1.15em;border-radius:.52em;text-wrap:pretty;box-shadow:0 4px 30px #0002}
+#empire .er-dialogue.er-together p{text-align:center}
+#empire .er-end{position:absolute;bottom:max(11cqh,55px);width:78%;left:11%;text-align:center;font-size:clamp(15px,1.57cqw,26px);cursor:pointer}
+#empire .er-end h3{font-size:1.7em;line-height:1.23;font-style:italic;letter-spacing:-.02em;text-transform:uppercase;margin-bottom:.27em;text-shadow:0 1px 12px #02133d}
+#empire .er-end p{line-height:1.42;background:#102c91bf;border-radius:.62em;padding:.83em;backdrop-filter:blur(9px);white-space:pre-line}
+#empire .er-end p span{display:block;animation:er-in .65s both}
+#empire .er-tasks{position:absolute;inset:0;pointer-events:none}
+#empire .er-goal{position:absolute;top:12%;width:100%;text-align:center;color:#fff;text-shadow:0 1px 7px #000;font-size:clamp(16px,2.05cqw,34px);font-weight:600;letter-spacing:-.024em;padding:0 3%;text-shadow:0 1px 4px #00173d,0 1px 14px #03091f}
+#empire .er-goal small{display:block;font-size:.73em;letter-spacing:.01em;margin-top:.3em;font-weight:400}
+#empire .er-node{pointer-events:auto;display:grid;place-items:center;position:absolute;translate:-50% -50%;left:var(--x);top:var(--y);width:clamp(44px,5.4cqw,81px);aspect-ratio:1;font-size:clamp(15px,2cqw,30px);border:2px solid white;background:#0b1e5366;color:white;border-radius:50%;box-shadow:0 1px 14px #0005;backdrop-filter:blur(8px)}
+#empire .er-node:disabled{pointer-events:none}
+#empire .er-node.er-ready{background:var(--ink);animation:er-pulse 1.8s infinite}
+#empire .er-node.er-done{color:var(--ink);background:white;box-shadow:0 0 20px #fffd}
+#empire .er-node svg{width:59%;fill:none;stroke:currentColor;stroke-width:2}
+#empire .er-tasks+.er-reminder{position:absolute;bottom:max(11cqh,52px);left:20%;right:20%;text-align:center;font-size:var(--label);background:#07173dbd;padding:.72em 1.2em;border-radius:.8em}
+#empire .er-tasks+.er-reminder strong{display:block;font-size:.85em;text-transform:uppercase;letter-spacing:.055em;margin-bottom:.25em}
+#empire :disabled{cursor:default}
+#empire .er-track button:disabled{opacity:.5}
+#empire.er-rest *{animation-play-state:paused!important}
+@keyframes er-flow{to{stroke-dashoffset:-90}}
+@keyframes er-in{from{opacity:0}to{opacity:1}}
+@keyframes er-swell{from{transform:scale(1.006)}to{transform:scale(1.075) translate(-.8%,.6%)}}
+@keyframes er-light{from{background-position:center,100% 0}to{background-position:center,0% 0}}
+@keyframes er-bob{from{transform:translate(0,6cqh);opacity:.08}to{transform:translate(2cqw,-15cqh);opacity:.72}}
+@keyframes er-float{from{transform:translateY(.65cqh)}to{transform:translateY(-.65cqh)}}
+@keyframes er-pulse{0%,100%{box-shadow:0 0 0 1px #fff9}80%{box-shadow:0 0 0 1.5em #fff0}}
+@media(max-width:760px){#empire{aspect-ratio:unset;height:clamp(570px,min(152vw,100svh - 90px),740px)}}
+@container (max-aspect-ratio: 13/10){
+ #empire .er-nav{left:4%;right:4%;top:max(2.4%,env(safe-area-inset-top))}
+ #empire .er-scene{background-position:51% 50%}
+ #empire [data-view=map] .er-scene{background-position:42% 50%}
+ #empire .er-title{top:37%;text-wrap:balance}
+ #empire .er-title h3{font-weight:600;font-size:min(14cqw,10cqh);line-height:.97;letter-spacing:-.05em}
+ #empire .er-title p{font-size:min(6.2cqw,4.7cqh);margin-top:1em}
+ #empire .er-play{top:67%}
+ #empire .er-thread{stroke-width:8}
+ #empire .er-pin{width:min(35cqw,24cqh)}
+ #empire .er-pin img{width:min(29cqw,19cqh)}
+ #empire .er-pin strong{font-size:clamp(14px,4.3cqw,23px);letter-spacing:-.024em}
+ #empire .er-pin small{font-size:clamp(12px,3.7cqw,20px)}
+ #empire .er-pin[data-map=E]{top:34%;left:26%}
+ #empire .er-pin[data-map=W]{top:63%;left:73%}
+ #empire .er-card{inset:10% 5% 25%;grid-template-columns:53% 43%;grid-template-rows:1fr auto;column-gap:4%;row-gap:1cqh}
+ #empire .er-id h3{font-size:min(5cqw,3.7cqh);line-height:1.15}
+ #empire .er-radar{margin-top:1cqh;max-height:15cqh}
+ #empire .er-radar text{font-size:19px}
+ #empire .er-abilities{padding:.4em 0;margin-bottom:.4em}
+ #empire .er-abilities span{font-size:clamp(11px,2.85cqw,17px)}
+ #empire .er-abilities :is(svg,img){width:6cqh;max-width:11cqw;margin-bottom:.35em}
+ #empire .er-large{height:18cqh}
+ #empire .er-profile{grid-column:1/-1;justify-self:center;border-radius:13px;font-size:clamp(13px,1.95cqh,19px);width:100%;padding:1.7cqh 4%}
+ #empire .er-profile h4{font-size:1em}
+ #empire .er-profile p{margin:.23em 0 .56em}
+ #empire .er-profile input{font-size:16px;padding:.45em .6em}
+ #empire .er-choose{bottom:2.3%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.9cqh 3cqw;left:5%;right:5%}
+ #empire .er-choose [data-role]{width:100%;min-width:0;font-size:clamp(12px,3.5cqw,17px);gap:.68em;line-height:1.15}
+ #empire [data-role] img{width:min(15cqw,8cqh,70px);flex:none}
+ #empire .er-ally{grid-column:1/-1;width:100%;font-size:clamp(14px,2.4cqh,19px);padding:.76em .85em;min-height:42px}
+ #empire .er-track{gap:.5cqw}
+ #empire .er-track button[data-do=auto]{min-width:4.85em}
+ #empire .er-track button[data-do=next]{min-width:5.4em}
+ #empire .er-track button{gap:.15em}
+ #empire .er-track input{margin:0 2%;max-width:none}
+ #empire .er-count{display:none}
+ #empire .er-dialogue{left:4%;width:92%;bottom:max(10cqh,50px);font-size:clamp(15px,min(4.6cqw,2.65cqh),23px)}
+ #empire .er-dialogue p{padding:.9em;line-height:1.38}
+ #empire .er-speaker{margin-inline:.25em}
+ #empire .er-actor{bottom:calc(100% + .7em)!important;height:min(17cqh,27cqw);width:min(17cqh,24cqw);animation:none}
+ #empire .er-actor.er-W{left:0}
+ #empire .er-actor.er-E{right:0;bottom:calc(100% + .4em)!important;width:32cqw;height:12cqh}
+ #empire .er-cast{position:relative;align-self:stretch}
+ #empire .er-end{width:92%;left:4%;bottom:10cqh}
+ #empire .er-end h3{font-size:min(7cqw,4cqh)}
+ #empire .er-goal{top:14%;font-size:clamp(16px,4.6cqw,24px)}
+ #empire .er-tasks+.er-reminder{left:5%;right:5%;font-size:clamp(14px,3.8cqw,18px)}
+}
+@container (min-aspect-ratio: 13/10) and (max-height: 440px){
+ #empire .er-profile{font-size:clamp(10px,3cqh,13px);padding:2.7cqh}
+ #empire .er-card{top:14%;bottom:22%}
+ #empire .er-abilities{padding:.5em 0;margin-bottom:.5em}
+ #empire .er-profile p{margin-bottom:.7em}
+ #empire .er-profile input{padding:.35em;line-height:1}
+ #empire .er-abilities :is(svg,img){width:12cqh;max-height:44px}
+ #empire .er-radar{max-height:32cqh;margin-top:1.2cqh}
+ #empire .er-dialogue{font-size:clamp(13px,3.7cqh,16px)}
+ #empire .er-goal{top:14%}
+ #empire .er-end{font-size:14px}
+ #empire .er-pin img{width:22cqh}
+}
+@media (prefers-reduced-motion:reduce){#empire *,#empire *::before,#empire *::after{animation:none!important;transition:none!important}}
+#game-film{border-top:1px solid var(--rule);padding-top:clamp(24px,3vw,48px);display:grid;grid-template-columns:minmax(220px,.75fr) minmax(0,1.6fr);gap:24px 5vw}
+#game-film h3{font-size:clamp(24px,2.3vw,34px);font-weight:400;letter-spacing:-.04em;line-height:1.15}
+#game-film p{font-size:clamp(16px,1.22vw,19px);line-height:1.5;margin:1em 0;color:var(--secondary);max-width:42ch}
+#game-film .walkthrough-frame{position:relative;aspect-ratio:16/9;background:#071319}
+#game-film iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#game-film a{font-size:14px;color:var(--accent);padding-bottom:3px;border-bottom:1px solid currentColor}
+@media(max-width:700px){#game-film{grid-template-columns:1fr}}
+@container (max-aspect-ratio:13/10){
+ #empire .er-exchange{display:flex;flex-direction:column;justify-content:flex-end;padding:0 4% max(10cqh,50px)}
+ #empire .er-exchange .er-dialogue{position:relative;left:auto;bottom:auto;width:100%}
+ #empire .er-exchange .er-cast{inset:auto;height:0;position:relative;font-size:15px}
+}
+#empire .er-wake{stroke-dasharray:none;stroke-width:5}
+</style><style id="storyboard-layout">
+#storyboard{margin-block:clamp(32px,4vw,64px) clamp(28px,3.5vw,52px);scroll-margin-top:88px}
+#storyboard>header{display:flex;align-items:end;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:24px}
+#storyboard h3{font-size:clamp(24px,2.3vw,34px);font-weight:400;letter-spacing:-.04em;line-height:1.15}
+#storyboard #browse{color:var(--accent);font-size:14px;line-height:1.45;padding:10px 0 4px;border-bottom:1px solid currentColor}
+#storyboard #browse:hover{color:inherit}
+#storyboard .folio{display:block}
+#storyboard .folio>section{border-top:1px solid var(--rule);padding-top:18px}
+#storyboard .folio>section+section{margin-top:clamp(26px,2.8vw,44px)}
+#storyboard h4{font-size:clamp(18px,1.5vw,23px);line-height:1.25;letter-spacing:-.025em;font-weight:400;margin:0 0 15px}
+#storyboard .frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.35vw,22px)}
+#storyboard figure{min-width:0;margin:0}
+#storyboard .photo img{aspect-ratio:var(--ratio);width:100%;height:auto;object-fit:contain}
+#storyboard figcaption{margin-top:10px;font-size:clamp(14px,1.03vw,16px);line-height:1.48;color:var(--secondary);max-width:56ch;text-wrap:pretty}
+#storyboard figcaption span{display:block;color:var(--accent);font-size:12px;font-weight:600;letter-spacing:.025em;margin-bottom:3px}
+@media(max-width:700px){
+ #storyboard .frames{grid-template-columns:1fr;gap:22px}
+ #storyboard>header{margin-bottom:18px}
+ #storyboard figcaption{margin-top:8px}
+}
+</style>
+</head>
+<body class="site-ui site-ocean"><header class="site-header" id="site-top">
+  <div class="site-header-inner">
+    <a class="site-logo" href="../index.html">Rong Shi</a>
+    <nav class="site-primary-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a class="is-active" aria-current="page" href="../projects.html">Projects</a><a href="../research.html">Research</a><a href="../cv.html">CV</a></nav>
+  </div>
+</header><div class="site-return-wrap"><a class="site-return" href="../projects.html">← All projects</a></div>
+<main><section class="hero"><div class="wrap">
+<div class="topline"><span>Participatory design · 2022</span><span>Co-curator / Rong Shi</span></div>
+<div class="hero-body"><a class="photo" style="--ratio:1.33800" href="../assets/ocean23/performance.webp" aria-label="Enlarge image. An audience gathers around a sandbox as two performers trace a route to the sea in projected light."><img src="../assets/ocean23/performance-view.webp" alt="An audience gathers around a sandbox as two performers trace a route to the sea in projected light." width="2961" height="2213" fetchpriority="high" decoding="async"></a>
+<div class="hero-text"><h1>Participatory <span>Ocean Design.</span></h1>
+<p class="summary">Sandworms × Eels</p>
+<div class="meta">Royal College of Art · London<br>Game design / Installation / Live performance</div>
+<div class="statement"><p>What would an archaeologist find if sandworms and eels had built a civilisation together?</p>
+<p>I co-curated the Participatory Ocean Design exhibition for World Oceans Day. We imagined a future in which rising water threatens both species. The worms build shelters, and the eels guide them back to sea.</p>
+<p>Visitors could piece together the story from objects in a cabinet, play as one of the two species and watch the journey unfold across a bed of sand.</p></div>
+<div class="actions"><a href="#empire">Play the game</a><a href="#film">Watch the film</a></div></div></div></div></section>
+<section class="course"><div class="wrap"><h2>Exhibition.</h2>
+<div><h3>Public programme</h3><dl><div><dt>UN World Oceans Day</dt><dd>June 2022</dd></div><div><dt>Ocean Leisure</dt><dd>London &amp; online</dd></div></dl></div>
+<div><h3>Installation</h3><dl><div><dt>Cabinet of curiosities</dt><dd>190 H × 160 W × 50 D cm</dd></div><div><dt>Materials</dt><dd>Oil paintings, glass test tubes, sand, shells, plants and stones</dd></div></dl></div>
+</div></section>
+<section id="film" aria-label="Project film"><div class="wrap"><div class="reel"><div class="screen">
+<iframe src="https://player.vimeo.com/video/1255161832?autoplay=1&amp;muted=1&amp;loop=1&amp;playsinline=1&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Participatory Ocean Design project film"></iframe></div><a class="photo" style="--ratio:0.66800" href="../assets/ocean23/live.webp" aria-label="Enlarge image. Performers shape channels in the sand beneath a moving projection."><img src="../assets/ocean23/live-view.webp" alt="Performers shape channels in the sand beneath a moving projection." width="1503" height="2250" loading="lazy" decoding="async"></a></div>
+<div class="barline"><span>Project film · Sandworms × Eels · 01:24</span><a href="https://vimeo.com/1255161832" target="_blank" rel="noopener">Watch on Vimeo <svg class="external" aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M1 11 11 1 M2 1H11V10"/></svg></a></div></div></section>
+<section class="chapter light" id="fieldwork"><div class="wrap"><header class="chapter-head"><div><span class="eyebrow">Research / Fieldwork</span><h2>How a worm builds</h2></div><p>The sand mason worm builds a protective tube from grains of sand and fragments of shell. We took this small act of construction as the starting point for an imagined architecture. What might a colony build together?</p></header>
+<div class="materials"><div>
+<div class="strip"><a class="photo" style="--ratio:1.77778" href="../assets/ocean23/study-428.webp" aria-label="Enlarge image. A body wrapped in a translucent material follows the contours of a path."><img src="../assets/ocean23/study-428.webp" alt="A body wrapped in a translucent material follows the contours of a path." width="608" height="342" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.77907" href="../assets/ocean23/study-429.webp" aria-label="Enlarge image. Testing how grass adheres to a wrapping as a participant rolls across the ground."><img src="../assets/ocean23/study-429.webp" alt="Testing how grass adheres to a wrapping as a participant rolls across the ground." width="612" height="344" loading="lazy" decoding="async"></a></div>
+<div class="strip collected"><a class="photo" style="--ratio:0.56305" href="../assets/ocean23/study-430.webp" aria-label="Enlarge image. Dry, cracked earth."><img src="../assets/ocean23/study-430.webp" alt="Dry, cracked earth." width="192" height="341" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:0.56105" href="../assets/ocean23/study-431.webp" aria-label="Enlarge image. A glass sample tube at the field site."><img src="../assets/ocean23/study-431.webp" alt="A glass sample tube at the field site." width="193" height="344" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:0.56232" href="../assets/ocean23/study-432.webp" aria-label="Enlarge image. Gathering material beside the water."><img src="../assets/ocean23/study-432.webp" alt="Gathering material beside the water." width="194" height="345" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:0.56232" href="../assets/ocean23/study-433.webp" aria-label="Enlarge image. Collecting samples along the shoreline."><img src="../assets/ocean23/study-433.webp" alt="Collecting samples along the shoreline." width="194" height="345" loading="lazy" decoding="async"></a></div>
+</div><div class="macro"><div class="grass"><a class="photo" style="--ratio:1.50360" href="../assets/ocean23/study-416.webp" aria-label="Enlarge image. Light passing through the grass-covered prototype."><img src="../assets/ocean23/study-416.webp" alt="Light passing through the grass-covered prototype." width="418" height="278" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:0.66667" href="../assets/ocean23/study-417.webp" aria-label="Enlarge image. Grass fragments caught in the surface."><img src="../assets/ocean23/study-417.webp" alt="Grass fragments caught in the surface." width="132" height="198" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:0.66667" href="../assets/ocean23/study-418.webp" aria-label="Enlarge image. Fibres on the prototype."><img src="../assets/ocean23/study-418.webp" alt="Fibres on the prototype." width="132" height="198" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:0.66667" href="../assets/ocean23/study-419.webp" aria-label="Enlarge image. Interior of the grass tube."><img src="../assets/ocean23/study-419.webp" alt="Interior of the grass tube." width="132" height="198" loading="lazy" decoding="async"></a></div>
+<div class="shore"><a class="photo" style="--ratio:0.66667" href="../assets/ocean23/study-422.webp" aria-label="Enlarge image. A hollow form coated with sand."><img src="../assets/ocean23/study-422.webp" alt="A hollow form coated with sand." width="420" height="630" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.51136" href="../assets/ocean23/study-423.webp" aria-label="Enlarge image. Interior ridges of the sand form."><img src="../assets/ocean23/study-423.webp" alt="Interior ridges of the sand form." width="133" height="88" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:0.66834" href="../assets/ocean23/study-424.webp" aria-label="Enlarge image. Grains embedded in the surface."><img src="../assets/ocean23/study-424.webp" alt="Grains embedded in the surface." width="133" height="199" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:0.66834" href="../assets/ocean23/study-425.webp" aria-label="Enlarge image. Layers inside the tube."><img src="../assets/ocean23/study-425.webp" alt="Layers inside the tube." width="133" height="199" loading="lazy" decoding="async"></a></div></div></div>
+<div class="subhead"><h3>Collecting a surface</h3><p>We wrapped a participant in a translucent layer and tested what it picked up as they rolled across the ground. Grass left long strands. Sand formed a granular skin. The material on each tube recorded where the body had been.</p></div>
+<div class="touch-row"><div class="strip"><a class="photo" style="--ratio:1.77922" href="../assets/ocean23/study-411.webp" aria-label="Enlarge image. A sequence of tubular models from a single unit to a cluster."><img src="../assets/ocean23/study-411.webp" alt="A sequence of tubular models from a single unit to a cluster." width="548" height="308" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.33462" href="../assets/ocean23/study-412.webp" aria-label="Enlarge image. A cluster of clear, branching tubes."><img src="../assets/ocean23/study-412.webp" alt="A cluster of clear, branching tubes." width="347" height="260" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:0.74806" href="../assets/ocean23/study-413.webp" aria-label="Enlarge image. Transparent models on a reflective surface."><img src="../assets/ocean23/study-413.webp" alt="Transparent models on a reflective surface." width="193" height="258" loading="lazy" decoding="async"></a></div>
+<div class="writing"><h3>From tube to colony</h3><p>We bent and joined clear tubes to study how individual shelters could share walls and passages. These small structures became models for the sandworms’ settlements.</p></div></div>
+<details class="notes"><summary>Research boards · Architecture and shell construction</summary>
+<div class="sheet section-pair"><a class="photo" style="--ratio:2.41104" href="../assets/ocean23/study-414.webp" aria-label="Enlarge image. Architecture research board on how individual units form a larger structure."><img src="../assets/ocean23/study-414.webp" alt="Architecture research board on how individual units form a larger structure." width="786" height="326" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:2.27826" href="../assets/ocean23/study-415.webp" aria-label="Enlarge image. Research board on shell fragments and sand as building materials."><img src="../assets/ocean23/study-415.webp" alt="Research board on shell fragments and sand as building materials." width="786" height="345" loading="lazy" decoding="async"></a></div></details>
+</div></section>
+<section class="chapter light" id="cabinet"><div class="wrap"><header class="chapter-head"><div><span class="eyebrow">Exhibition design / Artefacts</span><h2>A cabinet of curiosities</h2></div><p>We used oil paintings to record turning points in the alliance. Visitors could compare portraits with maps and trace the growth of a settlement through architectural models. The specimens held a different history, written in the materials the worms found on the seabed.</p></header>
+<div class="cabinet"><a class="photo" style="--ratio:0.68667" href="../assets/ocean23/cabinet.webp" aria-label="Enlarge image. The full cabinet with maps, glass specimen tubes, paintings and models of sandworm settlements."><img src="../assets/ocean23/cabinet-view.webp" alt="The full cabinet with maps, glass specimen tubes, paintings and models of sandworm settlements." width="1236" height="1800" loading="lazy" decoding="async"></a>
+<div><a class="photo" style="--ratio:1.77657" href="../assets/ocean23/models.webp" aria-label="Enlarge image. Sand-covered architectural models in front of a rack of material samples."><img src="../assets/ocean23/models-view.webp" alt="Sand-covered architectural models in front of a rack of material samples." width="1471" height="828" loading="lazy" decoding="async"></a>
+<div class="cab-text"><h3>Evidence of a changing sea</h3><p>Inside the glass tubes, coarse stones give way to fine sand, organic matter and eventually plastic. In the fiction, each new material lets the worms build differently. The arrival of plastic also marks a human presence in their world.</p></div>
+<a class="photo" style="--ratio:1.49758" href="../assets/ocean23/exhibit.webp" aria-label="Enlarge image. A folded book and small architectural models displayed next to the cabinet."><img src="../assets/ocean23/exhibit-view.webp" alt="A folded book and small architectural models displayed next to the cabinet." width="1240" height="828" loading="lazy" decoding="async"></a></div></div>
+</div></section>
+<section class="chapter light" id="story"><div class="wrap"><header class="chapter-head"><div><span class="eyebrow">Interactive game / Thames Estuary, 2027</span><h2>Empire Revival</h2></div><p>What can a single eel offer an entire colony of sand mason worms? The worms can build tunnels, but only the eel can sense a route back to sea. Choose a species to hear its side of the negotiation as marine heatwaves threaten the journey.</p></header>
+<section id="empire" aria-label="Empire Revival, interactive game" tabindex="-1">
+ <div class="er-world" data-view="opening">
+  <div class="er-scene" aria-hidden="true"></div><div class="er-scene" aria-hidden="true"></div>
+  <div class="er-shade" aria-hidden="true"></div>
+  <svg class="er-thread" viewBox="0 0 1000 562.5" preserveAspectRatio="none" aria-hidden="true">
+   <path class="er-trail" d="M-20 285 H1020" pathLength="1000"/>
+   <path class="er-wake" d="" pathLength="1000"/>
+  </svg>
+  <div class="er-dust" aria-hidden="true"></div>
+  <div class="er-nav">
+    <button type="button" data-do="return" hidden aria-label="Back" title="Back"></button>
+    <div class="er-icons">
+      <button type="button" data-do="reset" title="Start over" aria-label="Start over" hidden></button>
+      <button type="button" data-do="audio" title="Turn sound on" aria-label="Turn sound on" aria-pressed="false"></button>
+      <button type="button" data-do="expand" title="Full screen" aria-label="Full screen"></button>
+    </div>
+  </div>
+  <div class="er-surface" tabindex="-1"></div>
+  <div class="er-track" hidden>
+   <button type="button" data-do="prev" aria-label="Previous line" title="Previous line"></button>
+   <button type="button" data-do="auto" aria-pressed="false">Auto</button>
+   <input type="range" aria-label="Story position" min="0" max="29" value="0" step="1">
+   <span class="er-count"></span>
+   <button type="button" data-do="next">Next</button>
+  </div>
+  <span role="status" class="er-live" aria-live="polite" aria-atomic="true"></span>
+ </div>
+</section>
+<section id="storyboard" aria-labelledby="storyboard-heading">
+<header><div><span class="eyebrow">Original web game / 2022</span>
+<h3 id="storyboard-heading">Storyboard</h3></div>
+<button id="browse" type="button">View full size</button></header>
+<div class="folio">
+<section><h4>The Thames in 2027</h4><div class="frames">
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-01.webp" aria-label="Enlarge image. Empire Revival — 2027 Oceanic Threats. Title screen."><img src="../assets/ocean23/game-01.webp" alt="Empire Revival — 2027 Oceanic Threats. Title screen." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption>Empire Revival opens on a rising tide.</figcaption></figure>
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-02.webp" aria-label="Enlarge image. Choosing a habitat on a map of the Thames."><img src="../assets/ocean23/game-02.webp" alt="Choosing a habitat on a map of the Thames." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption>Four habitats trace the Thames from London to the sea.</figcaption></figure>
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-03.webp" aria-label="Enlarge image. Selecting a habitat from the map."><img src="../assets/ocean23/game-03.webp" alt="Selecting a habitat from the map." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption>The player pairs Tidal City with Mudflat Shore.</figcaption></figure>
+</div></section>
+<section><h4>Choosing an ally</h4><div class="frames">
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-04.webp" aria-label="Enlarge image. Twelve species available for an alliance."><img src="../assets/ocean23/game-04.webp" alt="Twelve species available for an alliance." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption>The original game offered twelve species.</figcaption></figure>
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-05.webp" aria-label="Enlarge image. Pairing a European eel with a sand mason worm."><img src="../assets/ocean23/game-05.webp" alt="Pairing a European eel with a sand mason worm." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption>A European eel joins forces with a sand mason worm.</figcaption></figure>
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-10.webp" aria-label="Enlarge image. Sand mason worm profile, habitat and abilities."><img src="../assets/ocean23/game-10.webp" alt="Sand mason worm profile, habitat and abilities." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption><span>Sand mason worm</span>“Life is short, architecture is eternal!”</figcaption></figure>
+</div></section>
+<section><h4>An encounter on the mudflats</h4><div class="frames">
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-09.webp" aria-label="Enlarge image. The story begins."><img src="../assets/ocean23/game-09.webp" alt="The story begins." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption>The worms speak first.</figcaption></figure>
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-08.webp" aria-label="Enlarge image. A painted shoreline opens the story."><img src="../assets/ocean23/game-08.webp" alt="A painted shoreline opens the story." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption><span>Sand mason worms</span>“Long are the tunnels. Longer is the untunneled.”</figcaption></figure>
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-07.webp" aria-label="Enlarge image. The sand mason worms build a shelter."><img src="../assets/ocean23/game-07.webp" alt="The sand mason worms build a shelter." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption><span>Sand mason worms</span>“Please move. We are building here.”</figcaption></figure>
+</div></section>
+<section><h4>A navigator and a colony of builders</h4><div class="frames">
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-06.webp" aria-label="Enlarge image. The European eel offers the worms protection."><img src="../assets/ocean23/game-06.webp" alt="The European eel offers the worms protection." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption><span>European eel</span>“I know you need protection too, little worms.”</figcaption></figure>
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-11.webp" aria-label="Enlarge image. The eel describes its sense of direction."><img src="../assets/ocean23/game-11.webp" alt="The eel describes its sense of direction." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption><span>European eel</span>“I am the map. I can feel a magnetic pull…”</figcaption></figure>
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-12.webp" aria-label="Enlarge image. The worms move grains of sand."><img src="../assets/ocean23/game-12.webp" alt="The worms move grains of sand." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption><span>Sand mason worms</span>“If we expand our world… perhaps…”</figcaption></figure>
+</div></section>
+<section><h4>Through the tunnels</h4><div class="frames">
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-13.webp" aria-label="Enlarge image. The two species begin their journey."><img src="../assets/ocean23/game-13.webp" alt="The two species begin their journey." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption><span>Sand mason worms</span>“You’d better let us get on with moving these grains, then.”</figcaption></figure>
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-14.webp" aria-label="Enlarge image. Eels move through the underwater tunnels."><img src="../assets/ocean23/game-14.webp" alt="Eels move through the underwater tunnels." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption><span>Worms and eels</span>“Long are the tunnels. Longer is the untunneled…”</figcaption></figure>
+<figure><a class="photo" style="--ratio:1.76821" href="../assets/ocean23/game-15.webp" aria-label="Enlarge image. The alliance reaches the end of the journey."><img src="../assets/ocean23/game-15.webp" alt="The alliance reaches the end of the journey." width="1068" height="604" loading="lazy" decoding="async"></a><figcaption>The tunnels shelter 70% of the population. Marine heatwaves lie ahead.</figcaption></figure>
+</div></section>
+</div></section>
+<section id="game-film" aria-labelledby="recording-heading">
+<div><span class="eyebrow">2022 / 05:39</span><h3 id="recording-heading">Original gameplay</h3><p>Watch the first encounter between the sand mason worms and the European eel in the 2022 game.</p><a href="https://vimeo.com/1255083382" target="_blank" rel="noopener">Watch on Vimeo ↗</a></div>
+<div class="walkthrough-frame"><iframe title="Empire Revival — original gameplay, 2022" loading="lazy" src="https://player.vimeo.com/video/1255083382?playsinline=1&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div></section>
+</div></section>
+<section class="chapter light" id="projection"><div class="wrap"><header class="chapter-head"><div><span class="eyebrow">Projection mapping / Live performance</span><h2>A route back to sea</h2></div><p>At the opening, two performers shaped the sand by hand. Projected lines crossed the ridges and slipped into the channels, tracing the path of the eels as they guided the sandworms back to the ocean.</p></header>
+<div class="mapping"><a class="photo" style="--ratio:1.78118" href="../assets/ocean23/sand-441.webp" aria-label="Enlarge image. Preparing the shallow sandbox."><img src="../assets/ocean23/sand-441.webp" alt="Preparing the shallow sandbox." width="814" height="457" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.78118" href="../assets/ocean23/sand-440.webp" aria-label="Enlarge image. Drawing channels in the sand."><img src="../assets/ocean23/sand-440.webp" alt="Drawing channels in the sand." width="814" height="457" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.77632" href="../assets/ocean23/sand-442.webp" aria-label="Enlarge image. Calibrating the projection against the surface of the sandbox."><img src="../assets/ocean23/sand-442.webp" alt="Calibrating the projection against the surface of the sandbox." width="810" height="456" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.78118" href="../assets/ocean23/sand-444.webp" aria-label="Enlarge image. Testing bands of light across the sand."><img src="../assets/ocean23/sand-444.webp" alt="Testing bands of light across the sand." width="814" height="457" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.78118" href="../assets/ocean23/sand-443.webp" aria-label="Enlarge image. Mapping colour across the relief."><img src="../assets/ocean23/sand-443.webp" alt="Mapping colour across the relief." width="814" height="457" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.83986" href="../assets/ocean23/sand-445.webp" aria-label="Enlarge image. A hand moving through a pink and blue projection."><img src="../assets/ocean23/sand-445.webp" alt="A hand moving through a pink and blue projection." width="1080" height="587" loading="lazy" decoding="async"></a></div>
+<div class="closeup"><div class="writing"><h3>Drawing with light</h3><p>A hand could break a line of light or push sand into its path. As the performers moved the grains, the same projected image fell across a different landscape.</p></div><a class="photo" style="--ratio:1.78176" href="../assets/ocean23/sand-439.webp" aria-label="Enlarge image. Parallel lines of light bending over the ridges of the sand."><img src="../assets/ocean23/sand-439.webp" alt="Parallel lines of light bending over the ridges of the sand." width="547" height="307" loading="lazy" decoding="async"></a></div>
+<div class="mobile-performance"></div>
+</div></section>
+<section class="chapter " id="show"><div class="wrap"><header class="chapter-head"><div><span class="eyebrow">Public engagement / London</span><h2>Ocean Leisure</h2></div><p>For World Oceans Day, we brought the cabinet, prototypes and game into the window of Ocean Leisure near Trafalgar Square. During the exhibition, £1 from each online or in-store purchase went to the Galapagos Conservation Trust.</p></header>
+<div class="window"><a class="photo" style="--ratio:0.66766" href="../assets/ocean23/display.webp" aria-label="Enlarge image. The cabinet illuminated in the exhibition space."><img src="../assets/ocean23/display-view.webp" alt="The cabinet illuminated in the exhibition space." width="1121" height="1679" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.77657" href="../assets/ocean23/visitors.webp" aria-label="Enlarge image. A conversation with visitors in front of the cabinet."><img src="../assets/ocean23/visitors-view.webp" alt="A conversation with visitors in front of the cabinet." width="1471" height="828" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.77657" href="../assets/ocean23/touch.webp" aria-label="Enlarge image. Visitors examining the material samples."><img src="../assets/ocean23/touch-view.webp" alt="Visitors examining the material samples." width="1471" height="828" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.77632" href="../assets/ocean23/gathering.webp" aria-label="Enlarge image. Audience members gathering for the opening."><img src="../assets/ocean23/gathering-view.webp" alt="Audience members gathering for the opening." width="1755" height="988" loading="lazy" decoding="async"></a><a class="photo" style="--ratio:1.77632" href="../assets/ocean23/venue.webp" aria-label="Enlarge image. Visitors moving through the exhibition."><img src="../assets/ocean23/venue-view.webp" alt="Visitors moving through the exhibition." width="1755" height="988" loading="lazy" decoding="async"></a></div>
+</div></section>
+<section class="credits"><div class="wrap"><h2>Credits.</h2><div><h3>Project team</h3><p>Rong Shi, Amy Cutler, Devanshi Rungta, Liao Xirui, Li Tingyu and Finbar Marcel.</p></div>
+<div><h3>Support</h3><p>Funded by the British Academy through its Shared Understandings of a Sustainable Future programme.</p>
+<div class="links"><a href="https://www.instagram.com/p/Ce_0d1mM07S/" target="_blank" rel="noopener">Exhibition photographs <svg class="external" aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M1 11 11 1 M2 1H11V10"/></svg></a></div></div></div></section>
+<div class="site-detail-next-wrap"><a class="v6-next site-detail-next" href="g-minor-universe.html"><span>NEXT PROJECT</span><strong>G Minor Universe <span aria-hidden="true">↗</span></strong></a></div>
+</main><footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-main">
+      <div class="site-footer-brand">
+        <a class="site-footer-name" href="../index.html">Rong Shi</a>
+        <span>© 2026 Rong Shi. All rights reserved.</span>
+      </div>
+      <nav class="site-footer-nav" aria-label="Footer navigation"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../research.html">Research</a><a href="../cv.html">CV</a><a href="mailto:rongshi@network.rca.ac.uk">Email</a></nav>
+    </div>
+
+    <div class="site-footer-bottom"><a href="#site-top">Back to top ↑</a></div>
+  </div>
+</footer><dialog id="viewer" aria-label="Photograph viewer"><div class="bar"><small id="counter"></small><button id="zoom">Actual size</button><a id="original" target="_blank" rel="noopener">Open HD <svg class="external" aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M1 11 11 1 M2 1H11V10"/></svg></a><button data-close>Close</button></div>
+<div id="stage"><img id="large" alt=""></div>
+<div class="bar"><button class="arrow" aria-label="Previous image" id="prev">←</button><p id="legend" aria-live="polite"></p><button class="arrow" aria-label="Next image" id="next">→</button></div></dialog>
+
+<script>(()=>{
+ const q=s=>document.querySelector(s), photos=[...document.querySelectorAll('a.photo')], box=q('#viewer'), stage=q('#stage'), view=q('#large'), zoom=q('#zoom');
+
+ const live=q('#film .reel>.photo'), phone=matchMedia('(max-width:760px)');
+ function layout(){(phone.matches?q('.mobile-performance'):q('#film .reel')).append(live)}
+ layout();
+ if(phone.addEventListener)phone.addEventListener('change',layout);
+ else phone.addListener(layout);
+ let links=photos;
+ if(typeof box.showModal!=='function')return;
+ let current=0, token=0;
+ function scale(on,x=.5,y=.5){
+   stage.classList.toggle('zoomed',on);
+   zoom.textContent=on?'Fit to screen':'Actual size';
+   stage.scrollLeft=on?view.offsetWidth*x-stage.clientWidth/2:0;
+   stage.scrollTop=on?view.offsetHeight*y-stage.clientHeight/2:0;
+ }
+ function show(i){
+   current=(i+links.length)%links.length;
+   const link=links[current], img=link.querySelector('img'),id=++token;
+   view.src=img.currentSrc||img.src;view.alt=img.alt;
+   q('#counter').textContent=(current+1)+' / '+links.length;
+   q('#legend').textContent=img.alt;
+   q('#original').href=link.href;zoom.disabled=true;
+   scale(false);
+   const hd=new Image();
+   hd.onload=()=>{if(id===token){view.src=hd.src;zoom.disabled=false}};
+   hd.src=link.href;
+ }
+ photos.forEach(a=>a.addEventListener('click',e=>{
+  if(e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;
+  e.preventDefault();links=[...document.querySelectorAll(a.closest('.folio')?'.folio a.photo':'a.photo')];
+  box.showModal();show(links.indexOf(a));box.querySelector('[data-close]').focus();
+ }));
+ q('#browse').onclick=()=>q('#story a.photo').click();
+ q('#prev').onclick=()=>show(current-1);q('#next').onclick=()=>show(current+1);
+ box.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current+(e.key==='ArrowLeft'?-1:1))}
+ });
+ zoom.onclick=()=>scale(!stage.classList.contains('zoomed'));
+ view.onclick=e=>{
+  if(zoom.disabled)return;
+  const r=view.getBoundingClientRect(),s=Math.min(r.width/view.naturalWidth,r.height/view.naturalHeight);
+  scale(!stage.classList.contains('zoomed'),.5+(e.clientX-r.x-r.width/2)/(s*view.naturalWidth),.5+(e.clientY-r.y-r.height/2)/(s*view.naturalHeight));
+ };
+ let start;
+ stage.addEventListener('touchstart',e=>{start=e.touches.length===1?e.touches[0]:null},{passive:true});
+ stage.addEventListener('touchend',e=>{
+  if(!start||stage.classList.contains('zoomed'))return;
+  const dx=e.changedTouches[0].clientX-start.clientX,dy=e.changedTouches[0].clientY-start.clientY;
+  if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*2)show(current+(dx>0?-1:1));
+  start=null;
+ },{passive:true});
+ document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+ box.onclose=()=>{token++;view.removeAttribute('src')};
+
+})();</script><script>
+(()=>{
+'use strict';
+const files={"bg-01": "../assets/empire/bg-01.webp", "bg-02": "../assets/empire/bg-02.webp", "bg-04": "../assets/empire/bg-04.webp", "bg-06": "../assets/empire/bg-06.webp", "bg-07": "../assets/empire/bg-07.webp", "bg-08": "../assets/empire/bg-08.webp", "bg-11": "../assets/empire/bg-11.webp", "bg-12": "../assets/empire/bg-12.webp", "bg-13": "../assets/empire/bg-13.webp", "bg-14": "../assets/empire/bg-14.webp", "bg-15": "../assets/empire/bg-15.webp", "worm": "../assets/empire/worm.png", "eel": "../assets/empire/eel.png", "habitat-1": "../assets/empire/habitat-1.png", "habitat-3": "../assets/empire/habitat-3.png", "species-09": "../assets/empire/species-09.png", "species-02": "../assets/empire/species-02.png", "skill-1": "../assets/empire/skill-1.png", "skill-2": "../assets/empire/skill-2.png", "skill-3": "../assets/empire/skill-3.png"}, cues=[[53, 1, "", "THE STORY BEGINS……"], [57, 8, "W", "Long are the tunnels. Longer is the untunneled. No tunnel reaches the end of the untunneled. The untunneled goes on further than we can go in many days."], [77, 8, "E", "Hello, tiny underling beings. Please don’t go. I know you are afraid of me. But please don’t go."], [86, 8, "E", "I have come seeking help. I have seen your brethren cementing new pathways while I went by on my world-famous passage through this land."], [102, 8, "W", "But we have never heard of you."], [108, 7, "W", "Please move. We are building here."], [111, 7, "E", "I am a pilgrim of the Sargasso, and I am asking for your aid."], [118, 7, "W", "Please move. This site is under construction."], [124, 6, "E", "I come in need. The problems I face are now so much greater than me that I can only seek help from beings that are so much smaller than me. I know you need protection too, little worms."], [140, 6, "W", "As tube dwellers, we have survived the worst, but our density beds will not survive forever."], [152, 6, "E", "I can sense your unease. I have burrowed for survival like you, but I can sense the changes in the water here too."], [163, 6, "E", "To the west, the world has a strange odour, back where my other selves were trapped. Did you see the silver carcasses below the barriers?"], [175, 6, "W", "It is strange to see such a pathetic grand beast. But can you really aid our colony?"], [184, 11, "E", "I am the map. I can feel a magnetic pull… I can keep my bearings like no other. Can’t you feel the future sea calling?"], [196, 11, "E", "I can’t share all my generational secrets, but I and my other selves offer to guide you."], [205, 11, "E", "The combination of my compass and your architectures, we can create deliberate travel pathways which will not be destroyed this time."], [215, 11, "E", "I will be your sign system and navigator, and also your warning system."], [223, 11, "E", "I will change my orientation and depth according to the nature of the tides. I sense it all."], [233, 12, "W", "If we expand our world… perhaps…"], [238, 12, "E", "I only ask that you preserve my bridgeways through the world."], [246, 12, "E", "I only know that I must go with both the drift and the stream always when called, and I cannot perish with all my selves in that rotten, patchy stillness."], [261, 12, "E", "Objects come adrift from their past, lost, a memory tracing place."], [270, 13, "W", "You’d better let us get on with moving these grains, then."], [280, 13, "E", "Something tells me that the beauty of the future will be worth it."], [288, 14, "B", "Long are the tunnels. Longer is the untunneled…"], [295, 14, "B", "Long are the tunnels. Longer is the untunneled…"], [302, 14, "B", "Long are the tunnels. Longer is the untunneled…"], [310, 15, "", "You have survived the inundations as two species together, for now."], [318, 15, "", "70% of your population have managed to create a life in the tunnels."], [328, 15, "", "But even greater threats await you in the marine heatwaves of the deeper…"]];
+const el=document.getElementById('empire'), q=s=>el.querySelector(s), op=n=>q('[data-do="'+n+'"]');
+const world=q('.er-world'), surface=q('.er-surface'), track=q('.er-track'), scrub=q('.er-track input');
+const trail=q('.er-trail'), wake=q('.er-wake'), scenes=[...el.querySelectorAll('.er-scene')];
+const limit=cues.length-1;
+const roles={
+ W:{name:'Sand Mason Worm',land:'Mudflat Shore',home:'Mudflat',glyph:'worm',medal:'species-09',pin:'habitat-3',motto:'Life is short, architecture is eternal!',skills:['Building','Diving','Modifying metabolic rates'],test:22},
+ E:{name:'European Eel',land:'Tidal City',home:'Tidal City',glyph:'eel',medal:'species-02',pin:'habitat-1',motto:'We’ll get there in the end!',skills:['Magnetic field sensing','Detecting tide movement','Mapping'],test:13}
+};
+const paths={
+  back:'M20 12H4m7-7-7 7 7 7', right:'M4 12h16m-7-7 7 7-7 7',prev:'m15 5-7 7 7 7',next:'m9 5 7 7-7 7',
+  play:'M6 4v16l13-8Z',pause:'M8 5v14M16 5v14',reset:'M3 10a9 9 0 1 1 2 8M3 4v6h6',
+  mute:'M3 9h4l5-4v14l-5-4H3zM17 10l5 5m0-5-5 5',sound:'M2 9h4l5-4v14l-5-4H2zM15 8q4 4 0 8m3-11q7 7 0 14',
+  expand:'M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6',shrink:'M4 9h5V4m6 0v5h5m0 6h-5v5m-6 0v-5H4', check:'m4 12 5 5L20 6'
+};
+function icon(n){return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[n]+'"/></svg>'}
+function img(k){return '<img src="'+files[k]+'" alt="" draggable="false">'}
+function glyph(r){return '<span class="er-glyph" style="--symbol:url(&quot;'+files[roles[r].glyph]+'&quot;)" aria-hidden="true"></span>'}
+function announce(s){q('.er-live').textContent=s}
+function label(control,x){control.title=x;control.setAttribute('aria-label',x)}
+function focus(elm=surface){elm.focus({preventScroll:true})}
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let role='W', names={W:'',E:''}, line=-1, mode='opening', art=0, visible=true, progress=0, cleared=false;
+let introPaused=false, auto=false, timer=0, due=0, remaining=0, audio=false, context=null;
+const baseline='M-20 285 H1020';
+const trails={2:'M-20 285 H210 C370 285 480 345 632 345 S900 262 1020 285',4:'M-20 285 H304 Q520 285 525 -24',6:'M-20 288 H259 Q516 288 516 599 M516 599 Q516 288 810 288 H1020',11:'M517 -20 Q517 290 755 290 H1020',12:'M-20 287 H505 C723 287 815 160 900 176 L1020 190',13:'M-20 292 H1020'};
+function backdrop(id){
+ if(id===art)return;
+ const old=scenes.find(s=>s.classList.contains('er-show')), now=old===scenes[0]?scenes[1]:scenes[0];
+ now.style.backgroundImage='url("'+files['bg-'+String(id).padStart(2,'0')]+'")';
+ now.classList.add('er-show');old?.classList.remove('er-show');
+ art=id;
+}
+function set(view,id,text){
+ mode=view;world.dataset.view=view;backdrop(id);trail.setAttribute('d',view==='opening'?'M-20 309 H1020':trails[id]||baseline);
+ wake.setAttribute('d','');op('return').hidden=!['map','roles'].includes(view);op('reset').hidden=['opening','map'].includes(view);
+ track.hidden=line<0;
+ const relocate=surface.contains(document.activeElement)||el.contains(document.activeElement)&&document.activeElement.closest('[hidden]');
+ surface.innerHTML=text;
+ if(relocate)focus();
+}
+function pauseFilms(){
+ for(const f of document.querySelectorAll('#film iframe,#game-film iframe'))f.contentWindow?.postMessage(JSON.stringify({method:'pause'}),'https://player.vimeo.com')
+}
+function chime(pitch=0){
+ if(!audio||document.hidden||!visible)return;
+ try {
+  if(!context)context=new (window.AudioContext||window.webkitAudioContext)();
+  if(context.state==='suspended')context.resume().catch(()=>{});
+  const at=context.currentTime, f=[293.66,440,392,587.33,659.25][pitch%5];
+  [1,2.006].forEach((ratio,j)=>{
+    const osc=context.createOscillator(),gain=context.createGain();
+    osc.type='sine';osc.frequency.setValueAtTime(f*ratio*1.02,at);osc.frequency.exponentialRampToValueAtTime(f*ratio,at+.19);
+    gain.gain.setValueAtTime(.0001,at);gain.gain.exponentialRampToValueAtTime(j?.012:.057,at+.04);gain.gain.exponentialRampToValueAtTime(.0001,at+1.64);
+    osc.connect(gain);gain.connect(context.destination);osc.start(at);osc.stop(at+1.68)
+  });
+ }catch{audio=false;soundLabel()}
+}
+function soundLabel(){op('audio').innerHTML=icon(audio?'sound':'mute');label(op('audio'),audio?'Mute sound':'Turn sound on');op('audio').setAttribute('aria-pressed',String(audio))}
+function sizeLabel(){const big=document.fullscreenElement===el||el.classList.contains('er-wide');op('expand').innerHTML=icon(big?'shrink':'expand');label(op('expand'),big?'Exit full screen':'Full screen')}
+async function expand(){
+ if(document.fullscreenElement===el)await document.exitFullscreen();
+ else if(el.classList.contains('er-wide'))el.classList.remove('er-wide');
+ else {try{await el.requestFullscreen()}catch{el.classList.add('er-wide')}}
+ sizeLabel();
+}
+function opening(){
+ stop();auto=false;line=-1;cleared=false;names={W:'',E:''};progress=0;
+ set('opening',1,'<div class="er-title"><h3>EMPIRE REVIVAL</h3><p>-2027 OCEANIC THREATS-</p></div><button type="button" class="er-play" data-do="play">PLAY</button>');
+ announce('Empire Revival. Play.');
+}
+function map(){
+ stop();line=-1;auto=false;pauseFilms();
+ set('map',2,['E','W'].map(r=>{
+  const a=roles[r];
+  return '<button type="button" class="er-pin" data-map="'+r+'" style="--px:'+(r==='W'?63.2:22.5)+'%;--py:'+(r==='W'?58:45)+'%">'+img(a.pin)+'<strong>'+a.land+'</strong><small>'+a.name+'</small></button>'
+ }).join('')+'<div class="er-maptext">Choose your habitat</div>');
+ announce('Choose your habitat. Tidal City, European Eel. Mudflat Shore, Sand Mason Worm.')
+}
+function radar(eel){
+ function pts(values){return values.map((v,i)=>{const t=i*Math.PI*2/5;return (180+78*v*Math.sin(t)).toFixed(1)+','+(116-78*v*Math.cos(t)).toFixed(1)}).join(' ')}
+ const rows=[1,.8,.6,.4,.2].map(v=>'<polygon points="'+pts(Array(5).fill(v))+'" fill="#ffffff47" stroke="#425afa" stroke-width="2"/>').join('');
+ return '<svg class="er-radar" viewBox="0 0 360 230" aria-label="Species abilities" role="img">'+rows+
+ '<polygon points="'+pts(eel?[1,.77,.42,.55,1]:[1,.78,.2,.2,.45])+'" fill="#2b44ff9c" stroke="#3859ff" stroke-width="2"/><g font-family="Arial" fill="#0b192d" font-size="16" font-weight="600" text-anchor="middle"><text x="180" y="22">'+(eel?'Navigation':'Hands-on ability')+'</text><text x="317" y="100">Adaptability</text><text x="245" y="211">Defensive</text><text x="110" y="211">Damage</text><text x="57" y="100">Mobility</text></g></svg>'
+}
+function chart(i){
+ const mark=['<circle cx="50" cy="50" r="32"/><path d="M50 13v9m37 28h-9M50 87v-9M13 50h9"/><path fill="#fff" d="M68 25 56 55 32 75l12-30Z"/><path fill="#30475c" d="M32 75 44 45l12 10Z"/>','<path d="M8 68Q29 49 50 68t42 0M8 53Q29 34 50 53t42 0M8 38Q29 19 50 38t42 0"/><circle cx="63" cy="26" r="9"/>','<path d="M17 24 39 17 61 25 83 18V75L61 83 39 75 17 82ZM39 17v58m22-50v58"/><path stroke-dasharray="3 5" d="M25 61Q29 36 52 51T73 34"/><circle cx="73" cy="32" r="4"/>'][i];
+ return '<svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="oceanSkill'+i+'" x2=".9" y2="1"><stop stop-color="'+['#e08366','#1677a1','#699697'][i]+'"/><stop offset="1" stop-color="#172638"/></linearGradient></defs><circle cx="50" cy="50" r="50" fill="url(#oceanSkill'+i+')"/><g fill="none" stroke="white" stroke-width="2.1">'+mark+'</g></svg>'
+}
+
+function profile(r){
+ stop();auto=false;line=-1;role=r;cleared=false;progress=0;
+ const a=roles[r], eel=r==='E';
+ set('roles',4,'<div class="er-card"><div class="er-id"><h3>'+a.name+'<span>From '+a.home+'</span></h3>'+radar(eel)+'</div><div class="er-large">'+glyph(r)+'</div>'+
+  '<div class="er-profile"><h4>Skills</h4><div class="er-abilities">'+a.skills.map((s,i)=>'<span>'+(eel?chart(i):img('skill-'+(i+1)))+s+'</span>').join('')+
+  '</div><h4>Manifesto</h4><p>'+a.motto+'</p><label><input maxlength="16" type="text" autocomplete="off" spellcheck="false" placeholder="Character name (optional)" aria-label="Name your '+a.name+' (optional)"></label></div></div>'+
+  '<div class="er-choose" role="group" aria-label="Choose your species">'+['W','E'].map(k=>'<button type="button" data-role="'+k+'" aria-pressed="'+(r===k)+'">'+img(roles[k].medal)+roles[k].name+'</button>').join('')+
+  '<button type="button" class="er-ally" data-do="begin">Form an alliance '+icon('right')+'</button></div>');
+ const input=q('.er-profile input');input.value=names[r];input.oninput=()=>{names[r]=input.value};
+ input.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();input.blur();begin()}};
+ announce(a.name+' from '+a.home+'. '+a.motto+' Your ally is the '+roles[eel?'W':'E'].name+'.')
+}
+function begin(){
+ names[role]=names[role].trim();pauseFilms();auto=false;cleared=false;show(0);
+}
+const partnerName=r=>r==='B'?'Sand Mason Worms and Eels':roles[r].name;
+function speaker(r){return partnerName(r)+(r===role?' · '+(names[role]||'You'):'')}
+function exchange(r){
+ let cast=['W','E'].filter(k=>k==='W'||line>1).map(k=>'<div class="er-actor er-'+k+(r===k||r==='B'?' er-active':'')+'">'+glyph(k)+'</div>').join('');
+ return '<div class="er-exchange" data-do="advance"><div class="er-cast" aria-hidden="true">'+cast+'</div>'+
+ '<div class="er-dialogue '+(r==='E'?'er-right':r==='B'?'er-together':'')+'"><span class="er-speaker"></span><p></p></div></div>';
+}
+function show(i){
+ stop();introPaused=false;line=Math.min(limit,Math.max(0,i));
+ const [,id,r,t]=cues[line];
+ if(!line){
+   set('intro',1,'<div class="er-title" data-do="advance"><h3>'+t+'</h3></div>');announce(t);
+ }else if(r){
+   set('talk',id,exchange(r));
+   q('.er-speaker').textContent=speaker(r);
+   q('.er-dialogue p').textContent=r==='B'?cues.slice(24,line+1).map(x=>x[3]).join('\n'):t;
+   announce(speaker(r)+'. '+t)
+ }else{
+   set('end',15,'<div class="er-end" data-do="advance"><h3>Congratulations!</h3><p>'+cues.slice(27,line+1).map(x=>'<span>'+x[3]+'</span>').join('')+'</p></div>');announce(t);
+ }
+ if(line===limit)auto=false;
+ const after=cues[line+1]?.[1];
+ if(after&&after!==id){const pre=new Image();pre.src=files['bg-'+String(after).padStart(2,'0')]}
+ chime(r==='E'?1:r==='W'?0:3);controls();schedule()
+}
+function controls(){
+ scrub.value=line;scrub.style.setProperty('--progress',100*line/limit+'%');
+ scrub.setAttribute('aria-valuetext','Line '+(line+1)+' of '+cues.length);
+ q('.er-count').textContent=String(line+1).padStart(2,'0')+' / '+cues.length;
+ op('auto').hidden=line===limit;op('auto').setAttribute('aria-pressed',String(auto));op('auto').innerHTML=icon(auto?'pause':'play')+(auto?'Pause':'Auto');
+ const next=op('next');next.disabled=false;
+ if(mode==='task')next.innerHTML='Skip '+icon('next');
+ else if(line===limit)next.innerHTML='Replay '+icon('reset');
+ else if(line===roles[role].test&&!cleared)next.innerHTML=(role==='W'?'Build':'Guide')+' '+icon('next');
+ else next.innerHTML=(line===0?'Begin':cues[line+1]?.[2]===role&&cues[line][2]!==role?'Reply':'Next')+' '+icon('next');
+}
+const tasks={
+ W:{title:'Build the tunnel',tip:'Place the grains in order to connect the two banks.',nodes:[[18,55],[40,46],[61,43],[82,53]],d:'M-20 309 H180 Q320 289 400 259 Q485 229 610 242 Q730 249 820 298 L1020 300'},
+ E:{title:'Trace the magnetic field',tip:'Follow the signals in order to guide the colony.',nodes:[[81,55],[60,48],[48,36],[21,42]],d:'M1020 309 H810 Q650 301 600 270 Q538 229 480 203 Q376 172 210 236 L-20 257'}
+};
+function task(){
+ stop();progress=0;
+ const a=tasks[role];set('task',cues[line][1],'<div class="er-tasks"><div class="er-goal">'+a.title+'<small>'+a.tip+'</small></div>'+
+ a.nodes.map(([x,y],j)=>'<button type="button" class="er-node" style="--x:'+x+'%;--y:'+y+'%" data-join="'+j+'" aria-label="'+(role==='W'?'Place grain ':'Follow signal ')+(j+1)+'" disabled>'+(j+1)+'</button>').join('')+
+ '</div><div class="er-reminder"><strong>'+partnerName(role)+'</strong>“'+cues[line][3]+'”</div>');
+ trail.setAttribute('d',a.d);controls();refreshTask(false);announce(a.title+'. '+a.tip);schedule()
+}
+function refreshTask(byKeyboard){
+ const a=tasks[role];
+ q('.er-tasks').querySelectorAll('.er-node').forEach((b,j)=>{
+   b.disabled=j!==progress;b.classList.toggle('er-ready',j===progress);b.classList.toggle('er-done',j<progress);
+   if(j<progress)b.innerHTML=icon('check');
+   if(j===progress&&byKeyboard)focus(b)
+ });
+ wake.setAttribute('d',progress?'M'+a.nodes.slice(0,progress).map(([x,y])=>[x*10,y*5.625].join(' ')).join(' L'):'');
+}
+function join(j,keyboard=false){
+ if(mode!=='task'||j!==progress)return;
+ stop();progress++;chime(progress);refreshTask(keyboard);
+ if(progress===tasks[role].nodes.length){
+  cleared=true;announce(role==='W'?'The tunnel is complete.':'The route is clear.');
+  q('.er-goal').textContent=role==='W'?'The tunnel is complete.':'The route is clear.';
+ }
+ schedule()
+}
+function stop(){clearTimeout(timer);timer=remaining=due=0}
+function schedule(){
+ clearTimeout(timer);timer=0;
+ if(line<0||line>=limit||!visible||document.hidden)return;
+ let wait=0;
+ if(mode==='task'){if(cleared)wait=850;else if(auto)wait=1070}
+ else if(auto||(line===0&&!introPaused))wait=(cues[line+1][0]-cues[line][0])*1000;
+ if(!wait)return;
+ wait=remaining||wait;remaining=0;due=performance.now()+wait;
+ timer=setTimeout(()=>{timer=0;if(mode==='task'&&!cleared)join(progress);else advance(true)},wait)
+}
+function advance(timed=false){
+ if(!timed)auto=false;
+ if(line===limit){opening();return}
+ if(mode==='task'){show(line+1)}
+ else if(line===roles[role].test&&!cleared)task();
+ else show(line+1)
+}
+function back(){
+ auto=false;
+ if(mode==='roles')map();
+ else if(mode==='map')opening();
+ else if(mode==='task')show(line);
+ else if(line>0)show(line-1);
+ else if(line===0)profile(role)
+}
+function autoSwitch(){
+ if(line<0||line===limit)return;
+ auto=!auto;introPaused=line===0&&!auto;stop();controls();if(auto)pauseFilms();
+ if(line!==0||auto)schedule()
+}
+function availability(){
+ const rest=!visible||document.hidden;
+ el.classList.toggle('er-rest',rest);
+ if(rest){if(timer)remaining=Math.max(1,due-performance.now());clearTimeout(timer);timer=0}
+ else if(!timer)schedule()
+}
+el.addEventListener('click',e=>{
+ const b=e.target.closest('[data-do],[data-role],[data-map],[data-join]');
+ if(!b||b.disabled)return;
+ const d=b.dataset;
+ if(d.map||d.role){
+  chime(2);profile(d.map||d.role);
+  if(d.role&&e.detail===0)focus(q('[data-role="'+role+'"]'));return
+ }
+ if(d.join!=null){join(+d.join,e.detail===0);return}
+ switch(d.do){
+ case 'play':chime(0);map();break;
+ case 'return':case 'prev':back();break;
+ case 'begin':begin();break;
+ case 'next':case 'advance':advance();break;
+ case 'auto':autoSwitch();break;
+ case 'reset':opening();break;
+ case 'expand':expand();break;
+ case 'audio':audio=!audio;if(audio){pauseFilms();chime(3)}soundLabel();break;
+ }
+});
+scrub.addEventListener('input',()=>{auto=false;show(+scrub.value)});
+el.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&el.classList.contains('er-wide')){expand();return}
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target.matches('input'))return;
+ const interactive=e.target.closest('button');
+ if(e.key==='ArrowLeft'&&mode!=='opening'){e.preventDefault();back();return}
+ if(mode==='roles'&&e.key==='ArrowRight'){e.preventDefault();profile(role==='E'?'W':'E');return}
+ if((!interactive&&[' ','Enter'].includes(e.key))||e.key==='ArrowRight'){
+  e.preventDefault();
+  if(mode==='opening')map();
+  else if(mode==='map')focus(q('[data-map=E]'));
+  else if(mode==='roles')begin();
+  else if(mode==='task'&&!cleared)join(progress,true);
+  else advance()
+ }
+});
+document.addEventListener('visibilitychange',availability);
+document.addEventListener('fullscreenchange',sizeLabel);
+if('IntersectionObserver'in window)new IntersectionObserver(([e])=>{visible=e.isIntersecting&&e.intersectionRatio>.08;availability()},{threshold:[0,.08,.12]}).observe(el);
+if(!reduced.matches){
+ const dust=q('.er-dust');
+ for(let j=0;j<54;j++){
+  const dot=document.createElement('i'),s=1+Math.random()*2.65;
+  dot.style.cssText='width:'+s+'px;height:'+s+'px;top:'+Math.random()*108+'%;left:'+Math.random()*100+'%;animation-duration:'+(6+Math.random()*10)+'s;animation-delay:-'+Math.random()*18+'s';dust.append(dot)
+ }
+}
+op('reset').innerHTML=icon('reset');op('return').innerHTML=icon('back');op('prev').innerHTML=icon('prev');
+sizeLabel();soundLabel();opening()
+})();
+</script></body></html>

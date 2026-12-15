@@ -1,0 +1,38 @@
+
+.archive-story{max-width:1120px;margin:auto;padding:clamp(20px,5vw,72px);line-height:1.55}
+.archive-story h1{font-size:clamp(2.4rem,6vw,5.5rem);line-height:1.03;letter-spacing:-.045em;max-width:20ch;margin:.3em 0}
+.archive-story header{margin:3rem 0}.archive-story header>p:last-child{font-size:clamp(1.12rem,2vw,1.45rem);max-width:65ch}
+.archive-story section{display:grid;grid-template-columns:minmax(130px,1fr) minmax(0,2.5fr);gap:1rem;border-top:1px solid #8886;padding:1.4rem 0}
+.archive-story section>*{margin:0}.archive-story h2{font-size:1.18rem}.archive-story figure{margin:2rem 0}.archive-story img{display:block;width:auto;max-width:100%;max-height:82vh;margin:auto}.archive-story figcaption{margin-top:.6rem;font-size:.9rem}
+.archive-story .related{display:block;margin:1.2rem 0;text-decoration:underline}.archive-story [hidden]{display:none!important}
+@media(max-width:600px){.archive-story section{display:block}.archive-story h2{margin-bottom:.6rem}}
+
+/* Keep long project names and descriptions readable across the shared page grid. */
+.archive-story h1 {
+  font-size: clamp(2.1rem, 5vw, 4.5rem);
+  max-width: 28ch;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+.archive-story header { margin-block: clamp(1.75rem, 4vw, 3.5rem); }
+.archive-story section p { max-width: 72ch; }
+.archive-story figure:has(img) {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+}
+.archive-story figure > a { display: block; }
+.archive-story figcaption { color: #bcbcbc; }
+@media (max-width: 600px) {
+  .archive-story figure { margin-block: 1.5rem; }
+  .archive-story header > p:first-child { font-size: .875rem; }
+  .archive-story section { padding-block: 1.1rem; }
+}
+
+@media (max-width: 600px) {
+  body.site-ui .site-primary-nav { gap: clamp(2px, 1.4vw, 8px) !important; }
+  body.site-ui .site-primary-nav a {
+    justify-content: center; min-width: 33px; min-height: 44px;
+    padding-inline: 4px !important; font-size: 12px !important;
+  }
+}

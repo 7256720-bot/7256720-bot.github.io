@@ -1,0 +1,289 @@
+/* Under the Moon · Rong Shi */
+*,*::before,*::after{box-sizing:border-box}
+:root{--gap:clamp(14px,1.65vw,26px);--space:clamp(44px,5vw,78px);--chapter:clamp(29px,3.3vw,52px);--boundary:#303033;--ink2:#c2c2c6;--sub:#aaaab1;--amber:#efc18b;--frame-fit:min(61svh,max(128px,100svh - 174px))}
+body.moon{line-height:1.48}
+.moon :where(h1,h2,h3,h4,figure,p,ul){margin:0}
+.moon :is(h1,h2,h3,h4){font-weight:400;line-height:1.05;text-wrap:balance}
+.moon main h2{font-size:clamp(35px,3.94vw,61px);letter-spacing:-.057em}
+.moon main h3{font-size:clamp(25px,2.5vw,38px);letter-spacing:-.047em}
+.moon a{color:inherit;text-decoration:none}
+.moon img{display:block;width:100%;height:auto;border:0}
+.moon button{appearance:none;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0;border-radius:0}
+.moon [hidden]{display:none!important}
+.moon :focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.moon .rail{max-width:var(--site-max-width);padding-inline:var(--site-gutter);margin-inline:auto}
+.moon :is(.kicker,.topline,.upcoming>span){display:block;font-size:clamp(11px,.8vw,13px);letter-spacing:.11em;text-transform:uppercase;line-height:1.56;color:var(--sub)}
+.moon .kicker{margin-bottom:13px}
+.moon .topline{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:4px 0 22px}
+.moon.solo .topline{padding-top:clamp(24px,2.8vw,42px)}
+.moon .topline span:last-child{text-align:right}
+.moon .hero-body{display:grid;grid-template-columns:minmax(0,1.63fr) minmax(355px,1fr);gap:clamp(24px,3.7vw,60px);align-items:center}
+.moon .hero-text h1{font-size:clamp(33px,3.86vw,61px);letter-spacing:-.064em;white-space:nowrap;line-height:1.01;margin-bottom:clamp(14px,1.4vw,22px)}
+.moon .hero-text{padding-bottom:14px}
+.moon .hero-text>p{font-size:clamp(15px,1.15vw,18px);letter-spacing:-.01em;line-height:1.49;color:#c6c6c9;text-wrap:pretty}
+.moon .hero-text>p+p{margin-top:.82em}
+.moon .hero-text .summary{font-size:clamp(21px,1.9vw,30px);color:#f0f0f2;line-height:1.22;letter-spacing:-.034em;text-wrap:balance}
+.moon .upcoming{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid var(--boundary);margin-top:clamp(17px,1.5vw,24px);padding-top:15px}
+.moon .upcoming>span{font-size:clamp(10px,.77vw,12px);letter-spacing:.085em;color:#ccc}
+.moon .upcoming p{font-size:clamp(13px,1.02vw,16px);line-height:1.45;color:#ddd;text-align:right}
+.moon .photo{min-width:0}
+.moon .enlarge{display:block;cursor:zoom-in;margin-inline:auto}
+.moon main .photo img{display:block;object-fit:contain;height:auto;max-width:100%;width:100%;max-height:61vh;max-height:var(--frame-fit);transition:filter .24s ease}
+.moon .enlarge:hover img{filter:brightness(1.065)}
+.moon .hero-photo{max-width:min(100%,calc(1.5 * var(--frame-fit)));width:100%;justify-self:center}
+.moon .photo figcaption,.moon .smallcap{display:block;color:var(--sub)!important;letter-spacing:.002em!important;text-transform:none!important;margin-top:10px;font:400 clamp(12px,.94vw,14px)/1.42 Arial,sans-serif!important}
+.moon .duo,.moon .trio,.moon .zones,.moon .storylines,.moon .portraits{display:grid;gap:var(--gap);grid-template-columns:repeat(2,minmax(0,1fr))}
+.moon :is(.trio,.zones,.storylines){grid-template-columns:repeat(3,minmax(0,1fr))}
+.moon .views{padding-block:clamp(22px,2.8vw,44px) var(--chapter)}
+.moon .views img{max-height:min(48svh,var(--frame-fit))!important}
+.moon .views .photo{width:min(100%,72svh);justify-self:center}
+.moon .contents{display:grid;grid-template-columns:1fr 1fr 1.25fr;column-gap:clamp(16px,3.9vw,58px);padding-bottom:clamp(30px,3vw,52px)}
+.moon .contents a,.moon .legend a{display:flex;align-items:baseline;gap:1.1em;padding:15px 0;font-size:clamp(15px,1.24vw,19px);letter-spacing:-.02em;line-height:1.35;border-top:1px solid var(--boundary);color:#ededee}
+.moon :is(.contents,.legend) a span,.moon .zones h4 span{color:var(--amber);letter-spacing:.06em;font-size:.77em;font-variant-numeric:tabular-nums}
+.moon :is(.contents,.legend) a:hover{border-color:var(--amber)}
+.moon .light{background:#fff;color:#101010;--boundary:#d4d4d4;--ink2:#313134;--sub:#5d5d61}
+.moon .dark{background:#000;color:#f4f4f5}
+.moon .chapter{padding-block:var(--space)}
+.moon .chapter+.chapter,.moon .credits{border-top:1px solid var(--boundary)}
+.moon .lead,.moon .minor,.moon .credits{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,66px);align-items:start}
+.moon .lead,.moon .minor{margin-bottom:var(--chapter)}
+.moon .minor:not(:first-child){margin:var(--space) 0 var(--chapter);padding-top:var(--chapter);border-top:1px solid var(--boundary)}
+.moon .copy,.moon .minor p,.moon .zones-intro p,.moon .looktext p,.moon .storylines p,.moon .zones p{font-size:clamp(16px,1.25vw,19px);line-height:1.52;letter-spacing:-.012em;color:var(--ink2);text-wrap:pretty;max-width:63ch}
+.moon .copy p+p{margin-top:.77em}
+.moon .horizon{margin:var(--chapter) auto 0;width:min(100%,121svh)}
+.moon #settlement .trio img{height:min(19vw,32svh,var(--frame-fit))}
+.moon #settlement figcaption{border-top:1px solid var(--boundary);padding-top:11px}
+.moon .overview{display:grid;grid-template-columns:minmax(0,1.38fr) minmax(340px,1fr);gap:clamp(25px,4vw,66px);align-items:center}
+.moon .terrain{width:min(100%,calc(1.291 * var(--frame-fit)));position:relative;margin:auto}
+.moon .terrain img{aspect-ratio:1536/1189}
+.moon .pins a{width:clamp(26px,2.42vw,37px);aspect-ratio:1;position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);border-radius:50%;border:1px solid #e5e5e7;background:#0a0a0fe0;color:white;display:grid;place-items:center;line-height:1;box-shadow:0 2px 10px #0008;font-size:clamp(13px,1vw,17px)}
+.moon .pins a:is(:hover,:focus-visible){color:#181818;background:var(--amber)}
+.moon .zones-intro h3{font-size:clamp(32px,3.4vw,52px);letter-spacing:-.05em}
+.moon .zones-intro p{margin:1.1em 0 1.7em;max-width:46ch}
+.moon .legend{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
+.moon .legend a{gap:.82em;font-size:clamp(14px,1.11vw,17px);padding:13px 0}
+.moon .zones{margin-top:var(--chapter);row-gap:var(--chapter)}
+.moon .zones article,.moon .storylines article{min-width:0}
+.moon .zones article:target h4{color:var(--amber)}
+.moon .zones img,.moon .storylines img,.moon #ecology img,.moon #installation img{height:min(16.5vw,34svh,var(--frame-fit));object-fit:contain}
+.moon .zones img{background:#080808}
+.moon .zones h4,.moon .storylines h3{font-size:clamp(21px,1.78vw,28px);line-height:1.12;letter-spacing:-.035em;margin:18px 0 10px}
+.moon .zones h4 span{margin-right:.8em;font-size:.65em}
+.moon .zones p,.moon .looktext p,.moon .storylines p{font-size:clamp(15px,1.105vw,17px);max-width:48ch}
+.moon .shaft{margin-top:var(--space);padding-top:var(--chapter);border-top:1px solid var(--boundary)}
+.moon .shaft .trio img{height:min(30vw,47svh,var(--frame-fit))}
+.moon .shaft figcaption{text-align:center}
+.moon #ecology .duo img,.moon #installation .duo img{height:min(24.5vw,45svh,var(--frame-fit));object-fit:contain}
+.moon #ecology .duo .photo a{background:#000}
+.moon #installation .duo:first-of-type+.duo img{background:transparent}
+.moon #installation .duo img{height:auto;max-height:min(44svh,var(--frame-fit))}
+.moon #installation .duo .photo{align-self:center}
+.moon .look{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2.85fr);gap:clamp(16px,3.5vw,55px);border-top:1px solid var(--boundary);padding-block:var(--chapter);align-items:center}
+.moon .look:last-child{padding-bottom:0}
+.moon .look h3{font-size:clamp(22px,2.05vw,32px);margin:0 0 16px}
+.moon .look .photo img{height:min(34vw,49svh,var(--frame-fit))}
+.moon .look .trio{gap:clamp(9px,1vw,18px)}
+.moon .portraits{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:var(--space);border-top:1px solid var(--boundary);padding-top:var(--chapter)}
+.moon .portraits img{max-height:min(40svh,var(--frame-fit))!important}
+.moon .portraits+p{text-align:center;margin-top:21px}
+.moon .moon-model{--model-height:clamp(280px,55svh,620px)}
+.moon .credits{padding-block:clamp(32px,4vw,64px) 32px}
+.moon.solo .credits{padding-bottom:var(--space)}
+.moon .credits h2{font-size:clamp(24px,2.16vw,34px);letter-spacing:-.044em}
+.moon .credits ul{padding:0;list-style:none;color:#bbb;font-size:clamp(14px,1.1vw,17px);line-height:1.6}
+.moon .credits li+li{margin-top:.3rem}
+.moon #lightbox{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:100vw;height:100dvh;max-height:100%;max-width:100%;background:rgba(5,5,6,.99);color:white;border:0;padding:0 clamp(12px,2.7vw,46px);overflow:hidden}
+.moon #lightbox::backdrop{background:#000}
+.moon #lightbox[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.moon .viewerbar{display:flex;align-items:center;gap:clamp(8px,1.7vw,24px);padding:9px 0;min-height:65px;font-size:14px}
+.moon #vzoom{margin-left:auto}
+.moon #count{font-size:13px;color:#bbb;white-space:nowrap}
+.moon .viewerbar button{min-height:44px;min-width:44px}
+.moon .viewerbar button:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:6px}
+.moon #vprev,.moon #vnext{font-size:23px}
+.moon .viewerimage{overflow:auto;overscroll-behavior:contain;cursor:zoom-in}
+.moon .viewerimage img{width:100%;height:100%;object-fit:contain;display:block}
+.moon .viewerimage.big{cursor:zoom-out}
+.moon .viewerimage.big img{width:max(150%,min(1300px,280vw));height:auto;max-width:none}
+.moon #vlabel{font-size:clamp(13px,1vw,16px);padding:18px 0 24px;color:#c7c7c7}
+html:has(#lightbox[open]){overflow:hidden}
+@media (min-width:1100px) and (max-height:810px){
+ .moon .hero-text h1{margin-bottom:14px}
+ .moon .hero-text>p{font-size:clamp(15px,1.08vw,17px);line-height:1.42}
+ .moon .hero-text .summary{font-size:clamp(21px,1.8vw,28px)}
+ .moon .hero-text>p+p{margin-top:10px}
+ .moon .upcoming{margin-top:16px;padding-top:13px}
+}
+@media(max-width:1100px){
+ .moon .hero-body{grid-template-columns:minmax(0,1.22fr) minmax(338px,1fr);gap:3.4vw}
+ .moon .hero-text h1{font-size:4vw}
+ .moon .hero-text>p{line-height:1.45}
+ .moon .hero-text .summary{line-height:1.2}
+ .moon .upcoming{display:block}
+ .moon .upcoming p{margin-top:6px;text-align:left}
+ .moon .overview{grid-template-columns:1.16fr 1fr;gap:3vw}
+ .moon .legend{column-gap:12px}
+ .moon .look{grid-template-columns:minmax(0,1fr) minmax(0,2.5fr)}
+ .moon .contents{grid-template-columns:1fr 1fr}
+}
+@media(min-width:761px) and (max-width:980px){
+ .moon .hero-body{align-items:start;display:contents}
+ .moon .intro{display:grid;grid-template-columns:1fr 1fr;align-items:start;column-gap:3.2vw}
+ .moon .intro .topline,.moon .intro .contents{grid-column:1/-1}
+ .moon .hero-text{grid-column:2;grid-row:2/4}
+ .moon .hero-photo{grid-column:1;grid-row:2}
+ .moon .views{grid-column:1;grid-row:3;align-self:start;padding:14px 0 35px}
+ .moon .views figcaption{font-size:11px!important}
+ .moon .zones{grid-template-columns:1fr 1fr}
+ .moon .zones img{height:min(24.6vw,34svh,var(--frame-fit))}
+}
+@media(max-width:760px){
+ .moon .topline{font-size:10px;letter-spacing:.07em;padding:0 0 16px}
+ .moon .intro .hero-body,.moon .lead,.moon .minor,.moon .credits,.moon .overview,.moon .look{grid-template-columns:100%;gap:20px}
+ .moon .hero-photo{width:100%}
+ .moon .hero-text{padding:4px 0 0}
+ .moon .hero-text h1{font-size:clamp(35px,8.6vw,54px);margin-bottom:16px}
+ .moon .hero-text>p{font-size:16px;line-height:1.52}
+ .moon .hero-text .summary{font-size:clamp(22px,4.9vw,27px);line-height:1.23;max-width:35ch;text-wrap:pretty}
+ .moon .upcoming{display:flex}
+ .moon .upcoming p{text-align:right;margin-top:0}
+ .moon .contents{gap:0 16px}
+ .moon .contents a{font-size:14px;gap:9px;padding:13px 0}
+ .moon .kicker{margin-bottom:9px}
+ .moon .zones,.moon .storylines{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .moon .zones img,.moon .storylines img{height:min(24vw,35svh,var(--frame-fit))}
+ .moon .overview{gap:23px}
+ .moon .overview .terrain{width:min(100%,62svh,var(--frame-fit))}
+ .moon .zones-intro p{margin:12px 0 21px}
+ .moon .zones h4,.moon .storylines h3{margin:14px 0 8px}
+ .moon .zones p,.moon .storylines p{font-size:15px}
+ .moon .look .photo img{height:min(48vw,43svh,var(--frame-fit))}
+ .moon .look h3{margin-bottom:10px}
+ .moon .looktext p{max-width:62ch}
+ .moon .moon-model{--model-height:min(55svh,540px);margin-inline:calc(-1 * var(--site-gutter));width:calc(100% + 2 * var(--site-gutter))}
+ .moon .viewerbar{gap:7px}
+}
+@media(max-width:560px){
+ .moon .topline{font-size:9px;gap:8px;letter-spacing:.055em}
+ .moon .duo,.moon .zones,.moon .storylines{grid-template-columns:100%;row-gap:24px}
+ .moon .views{padding-block:30px 32px}
+ .moon .views .photo{width:100%}
+ .moon .contents{grid-template-columns:1fr}
+ .moon .contents a{font-size:16px;gap:15px}
+ .moon #settlement .trio{grid-template-columns:100%;gap:20px}
+ .moon #settlement .photo{display:grid;grid-template-columns:1.65fr 1fr;gap:14px;align-items:center;padding-top:18px;border-top:1px solid var(--boundary)}
+ .moon #settlement .trio img{height:min(32vw,var(--frame-fit))}
+ .moon #settlement figcaption{margin:0;padding:0;border:0}
+ .moon .zones img,.moon .storylines img,.moon #ecology .duo img,.moon #installation .duo img{height:auto;max-height:min(40svh,var(--frame-fit))}
+ .moon .pins a{width:clamp(23px,6.1vw,29px)}
+ .moon .legend a{font-size:14px}
+ .moon .shaft .trio{grid-template-columns:1fr 1fr}
+ .moon .shaft .trio .photo:first-child{grid-column:1/-1}
+ .moon .shaft .trio img{height:min(37vw,33svh,var(--frame-fit))}
+ .moon .shaft .trio .photo:first-child img{height:min(68vw,43svh,var(--frame-fit))}
+ .moon .portraits{grid-template-columns:1fr 1fr}
+}
+@media(max-width:365px){
+ .moon .topline{font-size:8px}
+ .moon .upcoming{display:block}
+ .moon .upcoming p{text-align:left;margin-top:4px}
+ .moon .legend a,.moon .viewerbar{font-size:12px}
+ .moon #count{font-size:11px}
+}
+@media(max-height:500px){
+ .moon .moon-model{--model-height:64svh}
+ .moon .overview .terrain{min-width:210px}
+ .moon .pins a{width:18px;font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.moon *{transition:none!important;animation:none!important}}
+/* Separate project type and credit, including on compact screens. */
+.moon .intro .topline{display:flex;align-items:flex-start;justify-content:space-between}
+.moon .intro .topline>span{max-width:49%;text-wrap:balance}
+.moon .intro .topline>span:last-child{text-align:right}
+.moon .intro .hero-text .summary{text-wrap:balance}
+@media(max-width:560px){
+ .moon .intro .topline{font-size:10px;letter-spacing:.055em}
+ .moon .intro .topline>span{max-width:45%}
+ .moon .intro .topline>span:last-child{max-width:43%}
+}
+
+/* Collaboration and original exhibition drawings */
+.moon .hero-text .collaboration{font-size:clamp(14px,1.06vw,16px);line-height:1.38;color:#bcbcbf;margin:0 0 clamp(15px,1.4vw,21px)}
+.moon .collaboration strong{font-weight:400;color:#f2f2f2;white-space:nowrap}
+.moon .intro .hero-text h1{margin-bottom:10px}
+.moon .twilight,.moon .history{border-top:1px solid var(--boundary);padding-top:var(--space)}
+.moon .twilight{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.52fr);gap:clamp(28px,5vw,74px);margin-top:var(--space);align-items:center}
+.moon .twilight h3{font-size:clamp(31px,3.25vw,50px);margin-bottom:clamp(18px,2vw,32px)}
+.moon .twilight .copy{max-width:49ch;font-size:clamp(15px,1.13vw,18px)}
+.moon .twilight-prints{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap);width:min(100%,840px,calc(71svh + var(--gap)));justify-self:center}
+.moon main .twilight-prints .photo img{max-height:none}
+.moon .twilight-prints .photo figcaption{border-top:1px solid var(--boundary);padding-top:10px}
+.moon .pdf-action,.moon .model-details summary{display:flex;align-items:center;justify-content:space-between;gap:18px;cursor:pointer;min-height:48px;border-top:1px solid #777;border-bottom:1px solid #777;padding:13px 0;font-size:clamp(16px,1.2vw,19px);line-height:1.4;color:#fafafa;letter-spacing:-.02em;transition:border-color .2s,color .2s}
+.moon .pdf-action{margin-top:clamp(21px,2vw,32px);max-width:29em}
+.moon .pdf-size{display:inline-block;margin-left:.7em;font-size:.8em;letter-spacing:0;color:#bbb}
+.moon .pdf-action>span:last-child{font-size:1.23em;line-height:1}
+.moon :is(.pdf-action,.model-details summary):is(:hover,:focus-visible){color:var(--amber);border-color:currentColor}
+.moon .viewerimage.big img[src*="/twilight-"]{width:max(1900px,150%)}
+
+/* The film sequence, the instrument and a visitor's view */
+.moon .original-sequences{padding-top:var(--chapter);margin-top:var(--chapter);border-top:1px solid var(--boundary);align-items:end}
+.moon .original-sequences .photo{justify-self:center;width:min(100%,67svh)}
+.moon .portraits{padding-top:var(--chapter);border:0;margin-top:0}
+.moon #installation .sphere-studies{width:min(100%,calc(154svh + var(--gap)));margin-inline:auto}
+.moon #installation .sphere-studies .photo img{width:100%;height:auto;max-height:none}
+.moon #installation .installation-process .photo img{height:min(16.8vw,31svh);object-fit:contain}
+.moon #installation .installation-process a{background:#000}
+.moon .human-view{width:min(100%,calc(1.5 * var(--frame-fit)));margin-inline:auto}
+.moon .model-details{margin:var(--chapter) auto 0}
+.moon .model-details summary{list-style:none;font-size:clamp(18px,1.7vw,24px);padding-block:18px;letter-spacing:-.027em}
+.moon .model-details summary::-webkit-details-marker{display:none}
+.moon .model-details summary span{display:grid;place-items:center;width:24px;height:24px}
+.moon .model-details summary span::before,.moon .model-details summary span::after{content:"";grid-area:1/1;width:18px;height:1.5px;background:currentColor}
+.moon .model-details summary span::after{transform:rotate(90deg)}
+.moon .model-details[open] summary span::after{display:none}
+.moon .model-details[open] summary{margin-bottom:var(--gap)}
+
+/* Film poster, exhibition history and television coverage */
+.moon .history{padding-bottom:var(--space)}
+.moon .history-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,4.2vw,66px);align-items:center}
+.moon .history-poster{justify-self:center;width:min(100%,calc(.6853 * var(--frame-fit)))}
+.moon .history-info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap);align-items:start}
+.moon .history-info h4{font-size:clamp(18px,1.5vw,23px);line-height:1.25;letter-spacing:-.025em}
+.moon .history-info ul{list-style:none;padding:0;color:var(--ink2);font-size:clamp(14px,1.04vw,16px);line-height:1.45;letter-spacing:-.01em;margin-top:12px}
+.moon .history-info li+li{margin-top:5px}
+.moon .history-info .photo{align-self:end}
+.moon .history-info .enlarge{width:min(100%,48svh)}
+@media(max-width:980px){
+ .moon .twilight{grid-template-columns:100%;gap:var(--chapter)}
+ .moon .twilight-text{display:grid;grid-template-columns:1fr 1.32fr;column-gap:4vw;align-items:start}
+ .moon .twilight-text .kicker,.moon .twilight-text h3,.moon .twilight-text .pdf-action{grid-column:1}
+ .moon .twilight-text .copy{grid-area:1/2/5/3}
+ .moon .twilight-text .pdf-action{margin-top:10px}
+ .moon .twilight-prints{max-width:680px}
+ .moon .history-body{grid-template-columns:minmax(0,.8fr) minmax(0,2fr);align-items:start}
+ .moon .history-info{gap:21px 18px}
+}
+@media(max-width:760px){
+ .moon .twilight-text{display:block}
+ .moon .twilight-text .copy{max-width:64ch;font-size:16px}
+ .moon .twilight-text .pdf-action{margin-top:23px}
+ .moon .history-body{grid-template-columns:100%}
+ .moon .history-poster{width:min(100%,39svh,315px)}
+ .moon .history-info h4{font-size:18px}
+}
+@media(max-width:560px){
+ .moon .twilight-prints{grid-template-columns:100%;width:min(100%,39svh,340px);gap:30px}
+ .moon .twilight-prints .photo figcaption{padding-top:0;border:0}
+ .moon #installation .installation-process,.moon .history-info{grid-template-columns:100%;gap:26px}
+ .moon #installation .installation-process .photo img{height:auto;max-height:42svh}
+ .moon .history-info .photo{width:min(100%,63svh);margin-inline:auto}
+ .moon .history-info .enlarge{width:100%}
+ .moon .history-info ul{font-size:15px}
+}
+
+.moon #ecology .atmosphere{grid-template-columns:1.78fr .873fr 2.4fr;padding-top:var(--chapter)}
+.moon #ecology .atmosphere img{height:auto;max-height:min(33svh,var(--frame-fit))}
+@media(max-width:700px){
+ .moon #ecology .atmosphere{grid-template-columns:1.78fr .873fr;row-gap:24px}
+ .moon #ecology .atmosphere .photo:last-child{grid-column:1/-1}
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-offline>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14120f">
+  <title>The Grave of Symphony — Rong Shi</title>
+
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="project.css">
+</head>
+<body class="project-edition">
+  <header class="masthead project-header">
+    <div class="portfolio-nav"><a href="#overview">Rong Shi</a></div>
+    <a class="story-link" href="#project-notes">Project notes</a>
+  </header>
+    <section class="cover" id="overview" aria-label="Project overview">
+      <div class="cover-art"><img src="assets/grave-cover.jpg" alt="A wooden cross with paper remnants hanging from its horizontal beam." fetchpriority="high"></div>
+      <div class="cover-copy">
+        <p class="medium">Web design · Information experience design</p>
+        <h1>The Grave<br><em>of</em> Symphony</h1>
+        <p class="description">What happens to the traces we leave online after we die? In 2018, I found the everyday posts of a young woman who had died. Her words were still there. I wondered who could decide when they should disappear.</p>
+        <p class="description process">Describe your voice, whistle, nasal tone, cry and heartbeat. Each choice brings one of fifteen original recordings into the orchestra. AI can balance their volumes as they play. When the last sound fades, give the piece a gravestone or let it burn.</p>
+        <div class="home-actions"><button class="btn primary" data-go="choose">Make your symphony</button><button class="link" data-go="archive">Visit the graveyard</button></div>
+      </div>
+    </section>
+  <section class="interactive-screen" id="experience" aria-label="Interactive symphony">
+    <header class="masthead experience-header">
+      <span class="performance-label">The performance</span>
+      <button id="menuBtn" aria-label="Performance navigation" aria-expanded="false" aria-controls="menu">Menu <i></i></button>
+      <nav id="menu" aria-label="Performance navigation" hidden><button data-go="choose">Compose</button><button data-go="archive">Graveyard</button><a class="story-link" href="#project-notes">Project notes ↓</a></nav>
+    </header>
+    <main id="stage" tabindex="-1" aria-label="Performance stage"></main>
+  </section>
+  <article class="case-notes" id="project-notes" aria-labelledby="notes-heading">
+    <h2 id="notes-heading">Project notes</h2>
+    <section class="case-note">
+      <div class="note-copy"><h3>The starting point</h3><p>In 2018, I came across the Weibo posts of a young woman who had died. She had written about ordinary moments at university, much like the ones I shared online. I could still encounter those moments after her death. I began to wonder whether the traces we leave behind should have an ending of their own.</p></div>
+      <figure><a href="../../assets/new/music-2.webp" target="_blank" rel="noopener"><img src="../../assets/new/music-2.webp" width="2000" height="750" loading="lazy" alt="Background research and concept development"></a></figure>
+    </section>
+    <section class="case-note">
+      <div class="note-copy"><h3>An incomplete orchestra</h3><p>I chose five sounds I felt I could recognise in myself: a speaking voice, a whistle, a nasal tone, a cry and a heartbeat. Visitors describe each from memory. A clear voice takes the violin’s seat. The seats left empty stand for everything these fragments cannot tell us about a person.</p></div>
+      <figure><a href="../../assets/new/music-3.webp" target="_blank" rel="noopener"><img src="../../assets/new/music-3.webp" width="2000" height="750" loading="lazy" alt="Interaction workflow from sound selection to the final decision"></a></figure>
+    </section>
+    <section class="case-note">
+      <div class="note-copy"><h3>Five recordings, one performance</h3><p>I paired fifteen sounds with fifteen orchestral recordings. The five you choose begin together and end at their own pace. AI balance uses a model trained on these recordings to recognise overlapping sounds and gently lower competing parts. Switch it off at any point to hear the original mix. The melodies, pitch and timing stay the same.</p></div>
+      <figure><a href="../../assets/new/music-4.webp" target="_blank" rel="noopener"><img src="../../assets/new/music-4.webp" width="2000" height="750" loading="lazy" alt="Wireframes and the mapping of sounds to instruments"></a></figure>
+    </section>
+    <section class="case-note">
+      <div class="note-copy"><h3>The last sound</h3><p>For a while, one instrument may play alone. After it falls silent, the listener decides what should happen to the piece. A kept performance becomes a gravestone in this browser. Select its stone to hear it again or leave applause. Its maker can return and burn it.</p></div>
+      <figure><a href="../../assets/new/music-5.webp" target="_blank" rel="noopener"><img src="../../assets/new/music-5.webp" width="2000" height="750" loading="lazy" alt="Scenario showing the web experience in use"></a></figure>
+    </section>
+  </article>
+  <footer><a class="story-link" href="#overview">Back to overview ↑</a></footer>
+  <script src="tracks.js"></script><script src="stage-map.js"></script><script src="contours.js"></script><script src="timbres.js"></script><script src="chamber.js"></script><script src="mix-profiles.js"></script><script src="project.js"></script><script src="app.js"></script>
+</body>
+</html>
